@@ -1,4 +1,11 @@
 {
-  "generated": "2026-12-13",
-  "packages": []
+  "generated": "2026-12-14",
+  "packages": [
+    {
+      "name": "mogud/dotenv",
+      "vers": "0.1.0",
+      "git": "https://github.com/mogud/dotenv",
+      "description": "Lightweight, zero-dependency .env parser and loader for Lin."
+    }
+  ]
 }
