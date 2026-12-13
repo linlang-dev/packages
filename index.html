@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lin Package Index — mogud/lin-index</title>
+  <meta name="description" content="Official owner/name static package registry for the Lin programming language." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23087CFA'/%3E%3Cstop offset='55%25' stop-color='%237F52FF'/%3E%3Cstop offset='100%25' stop-color='%23FF318C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2309090b'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Cpath d='M20 18v28h24' fill='none' stroke='%23ffffff' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='44' cy='20' r='4.5' fill='%23FF318C'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --bg-card: #121217;
+      --bg-code: #0d0d11;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-hover: rgba(127, 82, 255, 0.45);
+      --text: #f4f4f6;
+      --muted: #a1a1aa;
+      --accent: #7f52ff;
+      --grad: linear-gradient(135deg, #087cfa 0%, #7f52ff 55%, #ff318c 100%);
+    }
+    [data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-code: #f1f5f9;
+      --border: rgba(15, 23, 42, 0.1);
+      --border-hover: rgba(127, 82, 255, 0.5);
+      --text: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Plus Jakarta Sans", "Noto Sans SC", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    a { color: inherit; text-decoration: none; }
+    code, pre { font-family: "JetBrains Mono", monospace; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; }
+    .pill-tag {
+      font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+      background: rgba(127, 82, 255, 0.16); color: #a78bfa; border: 1px solid rgba(127, 82, 255, 0.35);
+    }
+    .nav { display: flex; align-items: center; gap: 18px; font-size: 14px; color: var(--muted); }
+    .nav a:hover { color: var(--text); }
+    .actions { display: flex; align-items: center; gap: 8px; }
+    .btn {
+      font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: transparent; color: var(--text); transition: .15s ease;
+    }
+    .btn:hover { border-color: var(--border-hover); }
+    .btn-primary {
+      background: var(--grad); border: none; color: #fff; padding: 9px 18px;
+    }
+    .hero { padding: 56px 0 36px; text-align: center; }
+    .hero h1 { font-size: clamp(30px, 5vw, 46px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+    .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero p { max-width: 640px; margin: 14px auto 26px; color: var(--muted); font-size: 16px; }
+    .search-wrap {
+      max-width: 620px; margin: 0 auto 14px; position: relative;
+    }
+    .search-input {
+      width: 100%; padding: 14px 18px 14px 44px; font-size: 15px; font-family: inherit;
+      border-radius: 14px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text);
+      outline: none; transition: border-color .15s;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .search-icon {
+      position: absolute; left: 15px; top: 50%; transform: translateY(-50%);
+      color: var(--muted); pointer-events: none;
+    }
+    .stats-bar {
+      display: flex; justify-content: center; gap: 22px; flex-wrap: wrap;
+      font-size: 13px; color: var(--muted); margin-top: 10px;
+    }
+    .stats-bar strong { color: var(--text); }
+    .section { padding: 20px 0 42px; }
+    .section-title { font-size: 18px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; }
+    .pkg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+      transition: border-color .15s;
+    }
+    .card:hover { border-color: var(--border-hover); }
+    .pkg-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+    .pkg-name { font-family: "JetBrains Mono", monospace; font-weight: 600; font-size: 15px; }
+    .pkg-ver { font-family: "JetBrains Mono", monospace; font-size: 12px; color: #38bdf8; }
+    .pkg-desc { font-size: 14px; color: var(--muted); margin-bottom: 12px; min-height: 22px; }
+    .pkg-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .copy-snippet {
+      font-family: "JetBrains Mono", monospace; font-size: 12px; padding: 5px 10px;
+      background: var(--bg-code); border: 1px solid var(--border); border-radius: 8px;
+      color: var(--text); cursor: pointer;
+    }
+    .empty-box {
+      text-align: center; padding: 36px 24px; border: 1px dashed var(--border); border-radius: 16px;
+      background: var(--bg-card);
+    }
+    .empty-box h3 { font-size: 18px; margin-bottom: 8px; }
+    .empty-box p { color: var(--muted); max-width: 520px; margin: 0 auto 18px; font-size: 14px; }
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    pre {
+      background: var(--bg-code); border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px 14px; overflow-x: auto; font-size: 12.5px; margin-top: 10px; color: var(--text);
+    }
+    footer {
+      border-top: 1px solid var(--border); padding: 24px 0; margin-top: 24px;
+      color: var(--muted); font-size: 13px;
+    }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 680px) { .nav { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
+          <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#087CFA"/><stop offset="55%" stop-color="#7F52FF"/><stop offset="100%" stop-color="#FF318C"/></linearGradient></defs>
+          <rect width="64" height="64" rx="15" fill="#131317" stroke="url(#bg)" stroke-width="2.5"/>
+          <path d="M20 18v28h24" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="44" cy="20" r="4.5" fill="#FF318C"/>
+        </svg>
+        <span>Lin Index</span>
+        <span class="pill-tag">owner/name</span>
+      </a>
+      <nav class="nav">
+        <a href="https://mogud.github.io/lin/" data-i18n="nav.home">Lin Website</a>
+        <a href="https://mogud.github.io/lin/guide/index.html" data-i18n="nav.guide">Guide</a>
+        <a href="https://mogud.github.io/lin/docs/index.html" data-i18n="nav.docs">API Docs</a>
+        <a href="https://github.com/mogud/lin-index" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+      <div class="actions">
+        <button id="langBtn" class="btn" type="button">中文</button>
+        <button id="themeBtn" class="btn" type="button">☀</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 data-i18n="hero.title">Static Package Registry for <span class="grad-text">Lin</span></h1>
+      <p data-i18n="hero.sub">Zero-backend, GitHub-Pages-hosted package index with <code>owner/name</code> namespaces — no name squatting, instant HTTPS resolution, and full offline mirror support.</p>
+      <div class="search-wrap">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="searchInput" class="search-input" type="search" placeholder="Search packages (e.g. alice/log)..." />
+      </div>
+      <div class="stats-bar">
+        <span><strong id="pkgCount">0</strong> <span data-i18n="stats.pkgs">packages indexed</span></span>
+        <span><strong data-i18n="stats.proto">Protocol:</strong> <code>lin-sparse-index-v1</code></span>
+        <span><strong data-i18n="stats.url">Endpoint:</strong> <code>https://mogud.github.io/lin-index</code></span>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <span data-i18n="sec.packages">Indexed Packages</span>
+        <a class="btn" href="https://github.com/mogud/lin-index/pulls" target="_blank" rel="noopener" data-i18n="btn.submit">+ Publish via PR</a>
+      </div>
+      <div id="pkgContainer"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-title"><span data-i18n="sec.quickstart">Quick Start &amp; Publishing</span></div>
+      <div class="guide-grid">
+        <div class="card">
+          <h3 data-i18n="g1.title">1. Add a Dependency in lin.toml</h3>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:6px" data-i18n="g1.desc">Use <code>owner/name</code> shorthand (imports as short name) or assign a package-level alias when using two same-name packages.</p>
+          <pre><code>[dependencies]
+"alice/log" = "1.2.0"
+bob_log = { pkg = "bob/log", version = "2.0.0" }</code></pre>
+        </div>
+        <div class="card">
+          <h3 data-i18n="g2.title">2. Fetch &amp; Lock</h3>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:6px" data-i18n="g2.desc">Lin fetches <code>&lt;owner&gt;/&lt;name&gt;</code> JSONL directly over HTTPS and pins the exact commit SHA in <code>lin.lock</code>.</p>
+          <pre><code>lin fetch
+lin build</code></pre>
+        </div>
+        <div class="card">
+          <h3 data-i18n="g3.title">3. Publish a Package via PR</h3>
+          <p style="font-size:13.5px;color:var(--muted);margin-top:6px" data-i18n="g3.desc">Add a JSONL line to <code>&lt;owner&gt;/&lt;name&gt;</code> in <code>mogud/lin-index</code> and open a PR — CI validates format automatically.</p>
+          <pre><code>{"name":"alice/log","vers":"1.2.0","git":"https://github.com/alice/log.git","rev":"&lt;sha&gt;","subdir":""}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>Lin Package Index · Apache-2.0</span>
+      <div>
+        <a href="config.json">config.json</a> ·
+        <a href="index.json">index.json</a> ·
+        <a href="https://github.com/mogud/lin-index" target="_blank" rel="noopener">mogud/lin-index</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const I18N = {
+      en: {
+        "nav.home": "Lin Website",
+        "nav.guide": "Guide",
+        "nav.docs": "API Docs",
+        "hero.title": 'Static Package Registry for <span class="grad-text">Lin</span>',
+        "hero.sub": 'Zero-backend, GitHub-Pages-hosted package index with <code>owner/name</code> namespaces — no name squatting, instant HTTPS resolution, and full offline mirror support.',
+        "search.placeholder": "Search packages (e.g. alice/log)...",
+        "stats.pkgs": "packages indexed",
+        "stats.proto": "Protocol:",
+        "stats.url": "Endpoint:",
+        "sec.packages": "Indexed Packages",
+        "btn.submit": "+ Publish via PR",
+        "empty.title": "No community packages published yet",
+        "empty.desc": "The registry is live and ready! Publish the first Lin package by opening a Pull Request on mogud/lin-index.",
+        "empty.cta": "Publish First Package ↗",
+        "empty.noMatch": "No matching packages found.",
+        "sec.quickstart": "Quick Start & Publishing",
+        "g1.title": "1. Add a Dependency in lin.toml",
+        "g1.desc": 'Use <code>owner/name</code> shorthand (imports as short name) or assign a package-level alias when using two same-name packages.',
+        "g2.title": "2. Fetch & Lock",
+        "g2.desc": 'Lin fetches <code>&lt;owner&gt;/&lt;name&gt;</code> JSONL directly over HTTPS and pins the exact commit SHA in <code>lin.lock</code>.',
+        "g3.title": "3. Publish a Package via PR",
+        "g3.desc": 'Add a JSONL line to <code>&lt;owner&gt;/&lt;name&gt;</code> in <code>mogud/lin-index</code> and open a PR — CI validates format automatically.',
+        "btn.copied": "Copied!"
+      },
+      zh: {
+        "nav.home": "Lin 官网",
+        "nav.guide": "使用手册",
+        "nav.docs": "API 文档",
+        "hero.title": '<span class="grad-text">Lin</span> 静态包索引',
+        "hero.sub": '基于 GitHub Pages 的零后端静态包注册表，原生采用 <code>owner/name</code> 命名空间——杜绝包名抢注，极速 HTTPS 拉取，并支持企业内网离线镜像。',
+        "search.placeholder": "搜索包名或描述（如 alice/log）...",
+        "stats.pkgs": "个已收录包",
+        "stats.proto": "协议：",
+        "stats.url": "默认地址：",
+        "sec.packages": "已收录包列表",
+        "btn.submit": "+ 通过 PR 发布新包",
+        "empty.title": "暂未收录社区包",
+        "empty.desc": "索引服务已就绪！前往 mogud/lin-index 提交 Pull Request 即可发布第一个 Lin 包。",
+        "empty.cta": "发布第一个包 ↗",
+        "empty.noMatch": "未找到匹配的包。",
+        "sec.quickstart": "快速使用与发包指南",
+        "g1.title": "1. 在 lin.toml 中声明依赖",
+        "g1.desc": '使用 <code>owner/name</code> 简写（源码直接按短名导入）；遇到同名库冲突时用包级别名区分。',
+        "g2.title": "2. 拉取并锁定版本",
+        "g2.desc": 'Lin 直接通过 HTTPS 拉取 <code>&lt;owner&gt;/&lt;name&gt;</code> JSONL 并将精确 commit SHA 写入 <code>lin.lock</code>。',
+        "g3.title": "3. 通过 PR 发布包",
+        "g3.desc": '在 <code>mogud/lin-index</code> 中添加 <code>&lt;owner&gt;/&lt;name&gt;</code> JSONL 行并提 PR，CI 自动校验并发布。',
+        "btn.copied": "已复制!"
+      }
+    };
+
+    let lang = localStorage.getItem("lin-index-lang") || ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
+    let theme = localStorage.getItem("lin-index-theme") || "dark";
+    let allPackages = [];
+
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.getElementById("themeBtn").textContent = theme === "dark" ? "☀" : "☾";
+    }
+    function t(key) { return (I18N[lang] && I18N[lang][key]) || I18N.en[key] || key; }
+    function applyLang() {
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.getElementById("langBtn").textContent = lang === "zh" ? "EN" : "中文";
+      document.getElementById("searchInput").placeholder = t("search.placeholder");
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        el.innerHTML = t(el.getAttribute("data-i18n"));
+      });
+      renderPackages();
+    }
+    function esc(s) { return String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+    function renderPackages() {
+      const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+      const box = document.getElementById("pkgContainer");
+      document.getElementById("pkgCount").textContent = String(allPackages.length);
+      if (allPackages.length === 0) {
+        box.innerHTML = `<div class="empty-box"><h3>${t("empty.title")}</h3><p>${t("empty.desc")}</p><a class="btn btn-primary" href="https://github.com/mogud/lin-index#publishing-a-package" target="_blank" rel="noopener">${t("empty.cta")}</a></div>`;
+        return;
+      }
+      const hits = allPackages.filter((p) => !q || (p.name || "").toLowerCase().includes(q) || (p.description || "").toLowerCase().includes(q));
+      if (hits.length === 0) {
+        box.innerHTML = `<div class="empty-box"><p style="margin:0">${t("empty.noMatch")}</p></div>`;
+        return;
+      }
+      box.innerHTML = `<div class="pkg-grid">${hits.map((p) => {
+        const snippet = `"${p.name}" = "${p.vers}"`;
+        return `<div class="card">
+          <div class="pkg-head">
+            <a class="pkg-name" href="${esc(p.git || '#')}" target="_blank" rel="noopener">${esc(p.name)}</a>
+            <span class="pkg-ver">v${esc(p.vers)}</span>
+          </div>
+          <div class="pkg-desc">${esc(p.description || "")}</div>
+          <div class="pkg-foot">
+            <button class="copy-snippet" type="button" data-copy="${esc(snippet)}">${esc(snippet)}</button>
+            <a class="btn" href="${esc(p.name)}" target="_blank" rel="noopener">JSONL</a>
+          </div>
+        </div>`;
+      }).join("")}</div>`;
+      box.querySelectorAll(".copy-snippet").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const text = btn.getAttribute("data-copy");
+          navigator.clipboard.writeText(text).then(() => {
+            const orig = btn.textContent;
+            btn.textContent = t("btn.copied");
+            setTimeout(() => { btn.textContent = orig; }, 1200);
+          });
+        });
+      });
+    }
+
+    document.getElementById("langBtn").addEventListener("click", () => {
+      lang = lang === "zh" ? "en" : "zh";
+      localStorage.setItem("lin-index-lang", lang);
+      applyLang();
+    });
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      theme = theme === "dark" ? "light" : "dark";
+      localStorage.setItem("lin-index-theme", theme);
+      applyTheme();
+    });
+    document.getElementById("searchInput").addEventListener("input", renderPackages);
+
+    applyTheme();
+    applyLang();
+    fetch("./index.json")
+      .then((r) => (r.ok ? r.json() : { packages: [] }))
+      .then((data) => { allPackages = Array.isArray(data.packages) ? data.packages : []; renderPackages(); })
+      .catch(() => { allPackages = []; renderPackages(); });
+  </script>
+</body>
+</html>
