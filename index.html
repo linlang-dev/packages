@@ -114,9 +114,12 @@
     .empty-box h3 { font-size: 18px; margin-bottom: 8px; }
     .empty-box p { color: var(--muted); max-width: 520px; margin: 0 auto 18px; font-size: 14px; }
     .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .guide-grid .card { display: flex; flex-direction: column; }
+    .guide-grid .card p { margin-bottom: 14px; }
     pre {
       background: var(--bg-code); border: 1px solid var(--border); border-radius: 10px;
-      padding: 12px 14px; overflow-x: auto; font-size: 12.5px; margin-top: 10px; color: var(--text);
+      padding: 12px 14px; font-size: 12px; line-height: 1.55; margin-top: auto; color: var(--text);
+      white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word;
     }
     footer {
       border-top: 1px solid var(--border); padding: 24px 0; margin-top: 24px;
