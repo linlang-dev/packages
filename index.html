@@ -195,8 +195,8 @@
 
     /* Stats Strip */
     .stats-strip {
-      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px;
-      max-width: 820px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+      max-width: 100%; margin: 0 auto;
     }
     .stat-card {
       padding: 14px 18px; text-align: left; display: flex; flex-direction: column; gap: 4px;
@@ -206,13 +206,15 @@
       color: var(--muted); text-transform: uppercase;
     }
     .stat-val {
-      font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-size: 15px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
-    .stat-val code { font-size: 12.5px; font-weight: 600; color: #38bdf8; word-break: break-all; }
+    .stat-val.compact { justify-content: flex-start; gap: 6px; }
+    .stat-val code { font-size: 12.5px; font-weight: 600; color: #38bdf8; white-space: nowrap; }
     [data-theme="light"] .stat-val code { color: #0284c7; }
     .mini-copy {
-      font-family: var(--mono); font-size: 11px; padding: 2px 7px; border-radius: 6px;
+      font-family: var(--mono); font-size: 11px; padding: 3px 8px; border-radius: 6px;
       border: 1px solid var(--border); background: transparent; color: var(--muted); cursor: pointer;
+      white-space: nowrap; flex-shrink: 0;
     }
     .mini-copy:hover { color: var(--text); border-color: var(--border-hi); }
 
@@ -393,11 +395,11 @@
       <div class="stats-strip">
         <div class="spotlight stat-card">
           <span class="stat-kicker" data-i18n="stats.k1">INDEXED PACKAGES</span>
-          <div class="stat-val"><span id="pkgCount">0</span> <span style="font-size:12.5px;color:var(--muted);font-weight:500" data-i18n="stats.v1">owner/name entries</span></div>
+          <div class="stat-val compact"><span id="pkgCount">0</span> <span style="font-size:12.5px;color:var(--muted);font-weight:500" data-i18n="stats.v1">owner/name entries</span></div>
         </div>
         <div class="spotlight stat-card">
           <span class="stat-kicker" data-i18n="stats.k2">REGISTRY PROTOCOL</span>
-          <div class="stat-val"><code>lin-sparse-index-v1</code></div>
+          <div class="stat-val"><a href="https://github.com/mogud/lin-index/blob/main/PROTOCOL.md" target="_blank" rel="noopener"><code>lin-sparse-index-v1 ↗</code></a></div>
         </div>
         <div class="spotlight stat-card">
           <span class="stat-kicker" data-i18n="stats.k3">DEFAULT ENDPOINT</span>
@@ -477,6 +479,7 @@
     <div class="container footer-inner">
       <span>Lin Package Index · Apache-2.0</span>
       <div class="footer-links">
+        <a href="https://github.com/mogud/lin-index/blob/main/PROTOCOL.md" target="_blank" rel="noopener">PROTOCOL.md</a>
         <a href="config.json">config.json</a>
         <a href="index.json">index.json</a>
         <a href="https://github.com/mogud/lin-index" target="_blank" rel="noopener">mogud/lin-index</a>
