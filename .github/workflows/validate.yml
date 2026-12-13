@@ -1,0 +1,65 @@
+name: Validate Index
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate sparse index entries
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+
+          def bucket_path(name: str) -> str:
+              n = len(name)
+              if n == 1: return f"1/{name}"
+              if n == 2: return f"2/{name}"
+              if n == 3: return f"3/{name[0]}/{name}"
+              return f"{name[:2]}/{name[2:4]}/{name}"
+
+          ignored = {".git", ".github", "README.md", "LICENSE", "config.json", ".nojekyll"}
+          errors = []
+          checked = 0
+          for root, dirs, files in os.walk("."):
+              dirs[:] = [d for d in dirs if d not in {".git", ".github"}]
+              for fn in files:
+                  rel = os.path.relpath(os.path.join(root, fn), ".").replace("\\", "/")
+                  if rel in ignored:
+                      continue
+                  expected = bucket_path(fn)
+                  if rel != expected:
+                      errors.append(f"{rel}: wrong bucket path (expected {expected})")
+                      continue
+                  seen_vers = set()
+                  with open(rel, "r", encoding="utf-8") as f:
+                      for lineno, raw in enumerate(f, 1):
+                          line = raw.strip()
+                          if not line:
+                              continue
+                          try:
+                              obj = json.loads(line)
+                          except Exception as e:
+                              errors.append(f"{rel}:{lineno}: invalid JSON: {e}")
+                              continue
+                          if obj.get("name") != fn:
+                              errors.append(f"{rel}:{lineno}: name mismatch ({obj.get('name')} != {fn})")
+                          vers = obj.get("vers", "")
+                          if not vers:
+                              errors.append(f"{rel}:{lineno}: missing 'vers'")
+                          elif vers in seen_vers:
+                              errors.append(f"{rel}:{lineno}: duplicate version {vers}")
+                          seen_vers.add(vers)
+                          if not obj.get("git") and not obj.get("path"):
+                              errors.append(f"{rel}:{lineno}: must specify 'git' or 'path'")
+                          checked += 1
+          if errors:
+              for e in errors:
+                  print("ERROR:", e, file=sys.stderr)
+              sys.exit(1)
+          print(f"Validated {checked} index entries OK.")
+          PY
