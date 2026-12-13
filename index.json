@@ -2,10 +2,28 @@
   "generated": "2026-12-14",
   "packages": [
     {
+      "name": "mogud/ansi",
+      "vers": "0.1.0",
+      "git": "https://github.com/mogud/ansi",
+      "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping for Lin."
+    },
+    {
       "name": "mogud/dotenv",
       "vers": "0.1.0",
       "git": "https://github.com/mogud/dotenv",
       "description": "Lightweight, zero-dependency .env parser and loader for Lin."
+    },
+    {
+      "name": "mogud/semver",
+      "vers": "0.1.0",
+      "git": "https://github.com/mogud/semver",
+      "description": "Pure-Lin SemVer 2.0.0 parser, comparator, and version constraint matcher."
+    },
+    {
+      "name": "mogud/uuid",
+      "vers": "0.1.0",
+      "git": "https://github.com/mogud/uuid",
+      "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser."
     }
   ]
 }
