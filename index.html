@@ -11,31 +11,31 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none'%3E%3Cdefs%3E%3ClinearGradient id='v' x1='14' y1='10' x2='26' y2='54' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%2329A8FF'/%3E%3Cstop offset='100%25' stop-color='%23007ACC'/%3E%3C/linearGradient%3E%3ClinearGradient id='h' x1='30' y1='48' x2='50' y2='48' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%23005A9E'/%3E%3Cstop offset='100%25' stop-color='%23007ACC'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='14' y='10' width='12' height='44' rx='2' fill='url(%23v)'/%3E%3Crect x='30' y='42' width='20' height='12' rx='2' fill='url(%23h)'/%3E%3C/svg%3E" />
   <style>
     :root {
-      --bg: #09090b;
-      --surface: rgba(18, 18, 23, 0.78);
-      --surface-solid: #121217;
-      --ide-bg: #14151a;
-      --ide-chrome: #1c1d24;
-      --border: rgba(255, 255, 255, 0.09);
-      --border-hi: rgba(127, 82, 255, 0.55);
-      --text: #f4f4f5;
-      --muted: #a1a1aa;
-      --jb-blue: #087cfa;
-      --jb-purple: #7f52ff;
-      --jb-pink: #ff318c;
+      --bg: #090b0f;
+      --surface: rgba(16, 19, 26, 0.8);
+      --surface-solid: #11141b;
+      --ide-bg: #11141c;
+      --ide-chrome: #181c26;
+      --border: rgba(255, 255, 255, 0.085);
+      --border-hi: rgba(41, 168, 255, 0.52);
+      --text: #f4f6f9;
+      --muted: #94a3b8;
+      --accent: #29a8ff;
+      --accent-mid: #007acc;
+      --accent-deep: #005a9e;
       --jb-green: #34d399;
-      --grad: linear-gradient(135deg, #087cfa 0%, #7f52ff 55%, #ff318c 100%);
+      --grad: linear-gradient(135deg, #29a8ff 0%, #007acc 100%);
       --mono: "JetBrains Mono", "Consolas", "SFMono-Regular", ui-monospace, monospace;
       --sans: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
     }
     [data-theme="light"] {
       --bg: #f8fafc;
-      --surface: rgba(255, 255, 255, 0.85);
+      --surface: rgba(255, 255, 255, 0.88);
       --surface-solid: #ffffff;
-      --ide-bg: #0f1117;
-      --ide-chrome: #181b24;
+      --ide-bg: #0f131b;
+      --ide-chrome: #171c28;
       --border: rgba(15, 23, 42, 0.1);
-      --border-hi: rgba(127, 82, 255, 0.5);
+      --border-hi: rgba(0, 122, 204, 0.5);
       --text: #0f172a;
       --muted: #475569;
     }
@@ -70,23 +70,18 @@
         linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
     }
     .jb-orb {
-      position: absolute; border-radius: 999px; filter: blur(130px); opacity: 0.34;
-      animation: orbDrift 18s ease-in-out infinite alternate;
+      position: absolute; border-radius: 999px; filter: blur(140px); opacity: 0.24;
+      animation: orbDrift 20s ease-in-out infinite alternate;
     }
-    [data-theme="light"] .jb-orb { opacity: 0.16; }
+    [data-theme="light"] .jb-orb { opacity: 0.12; }
     .jb-orb-blue {
-      width: 580px; height: 580px; top: -240px; left: -120px;
-      background: radial-gradient(circle, var(--jb-blue), transparent 70%);
+      width: 600px; height: 600px; top: -260px; left: -100px;
+      background: radial-gradient(circle, var(--accent), transparent 70%);
     }
-    .jb-orb-purple {
-      width: 540px; height: 540px; top: -150px; right: 8%;
-      background: radial-gradient(circle, var(--jb-purple), transparent 70%);
-      animation-delay: -6s;
-    }
-    .jb-orb-pink {
-      width: 440px; height: 440px; bottom: -180px; right: -100px;
-      background: radial-gradient(circle, var(--jb-pink), transparent 70%);
-      animation-delay: -12s;
+    .jb-orb-deep {
+      width: 540px; height: 540px; top: -180px; right: 4%;
+      background: radial-gradient(circle, var(--accent-mid), transparent 70%);
+      animation-delay: -7s;
     }
     @keyframes orbDrift {
       0% { transform: translate3d(0, 0, 0) scale(1); }
@@ -109,10 +104,10 @@
     .ver-pill {
       font-family: var(--mono); font-size: 11px; font-weight: 600;
       padding: 2px 8px; border-radius: 999px;
-      background: rgba(127, 82, 255, 0.15); color: #a78bfa;
-      border: 1px solid rgba(127, 82, 255, 0.35);
+      background: rgba(41, 168, 255, 0.12); color: #60c5ff;
+      border: 1px solid rgba(41, 168, 255, 0.3);
     }
-    [data-theme="light"] .ver-pill { color: #6d28d9; background: rgba(127, 82, 255, 0.1); }
+    [data-theme="light"] .ver-pill { color: #005a9e; background: rgba(0, 122, 204, 0.08); border-color: rgba(0, 122, 204, 0.25); }
     .nav { display: flex; align-items: center; gap: 22px; font-size: 14px; font-weight: 500; color: var(--muted); }
     .nav a { transition: color .15s; }
     .nav a:hover { color: var(--text); }
@@ -124,12 +119,12 @@
       border: 1px solid var(--border); background: transparent; color: var(--text);
       transition: border-color .15s, background .15s, transform .15s;
     }
-    .btn:hover { border-color: var(--border-hi); background: rgba(127, 82, 255, 0.08); }
+    .btn:hover { border-color: var(--border-hi); background: rgba(41, 168, 255, 0.09); }
     .btn-primary {
       background: var(--grad); border: none; color: #fff;
-      padding: 10px 20px; box-shadow: 0 8px 28px rgba(127, 82, 255, 0.28);
+      padding: 10px 20px; box-shadow: 0 8px 24px rgba(0, 122, 204, 0.28);
     }
-    .btn-primary:hover { transform: translateY(-1px); background: var(--grad); box-shadow: 0 12px 32px rgba(127, 82, 255, 0.4); }
+    .btn-primary:hover { transform: translateY(-1px); background: var(--grad); box-shadow: 0 12px 30px rgba(0, 122, 204, 0.38); }
 
     /* Spotlight Cards */
     .spotlight {
@@ -142,7 +137,7 @@
     }
     .spotlight::before {
       content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
-      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(127, 82, 255, 0.14), transparent 60%);
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(41, 168, 255, 0.12), transparent 60%);
       transition: opacity .25s;
     }
     .spotlight:hover { border-color: var(--border-hi); }
@@ -168,15 +163,20 @@
       max-width: 660px; margin: 18px auto 30px; color: var(--muted); font-size: 16.5px;
     }
     .hero-lead code {
-      background: rgba(127, 82, 255, 0.14); border: 1px solid rgba(127, 82, 255, 0.28);
+      background: rgba(41, 168, 255, 0.12); border: 1px solid rgba(41, 168, 255, 0.26);
       padding: 1px 6px; border-radius: 6px; font-size: 0.9em; color: var(--text);
     }
 
     /* Command Search */
     .search-shell {
       max-width: 680px; margin: 0 auto 24px; position: relative;
-      border-radius: 16px; padding: 1px; background: var(--grad);
-      box-shadow: 0 18px 50px rgba(8, 124, 250, 0.14), 0 8px 30px rgba(127, 82, 255, 0.16);
+      border-radius: 16px; padding: 1px; background: linear-gradient(135deg, rgba(41, 168, 255, 0.55), rgba(0, 122, 204, 0.35));
+      box-shadow: 0 14px 40px rgba(0, 122, 204, 0.14);
+      transition: box-shadow .2s, background .2s;
+    }
+    .search-shell:focus-within {
+      background: var(--grad);
+      box-shadow: 0 16px 46px rgba(41, 168, 255, 0.22);
     }
     .search-inner {
       display: flex; align-items: center; gap: 12px;
@@ -225,9 +225,9 @@
     }
     .section-kicker {
       font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.12em;
-      text-transform: uppercase; color: #a78bfa; display: block; margin-bottom: 4px;
+      text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 4px;
     }
-    [data-theme="light"] .section-kicker { color: #6d28d9; }
+    [data-theme="light"] .section-kicker { color: var(--accent-mid); }
     .section-head h2 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
 
     /* Package Grid */
@@ -247,9 +247,43 @@
     .copy-snippet {
       font-family: var(--mono); font-size: 12px; padding: 6px 10px;
       background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border); border-radius: 8px;
-      color: var(--text); cursor: pointer; transition: border-color .15s;
+      color: var(--text); cursor: pointer; transition: border-color .15s, background .15s;
     }
+    [data-theme="light"] .copy-snippet { background: rgba(15, 23, 42, 0.035); }
     .copy-snippet:hover { border-color: var(--border-hi); }
+
+    /* Package Detail Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 60;
+      background: rgba(5, 8, 15, 0.62); backdrop-filter: blur(8px);
+      display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      width: 100%; max-width: 560px; max-height: 82vh; overflow-y: auto;
+      background: var(--surface-solid); border: 1px solid var(--border); border-radius: 18px;
+      padding: 22px 24px; box-shadow: 0 28px 80px rgba(0, 0, 0, 0.45);
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .modal-title { font-family: var(--mono); font-size: 18px; font-weight: 800; }
+    .modal-desc { font-size: 14px; color: var(--muted); margin-top: 4px; }
+    .modal-close {
+      background: transparent; border: 1px solid var(--border); color: var(--muted);
+      width: 30px; height: 30px; border-radius: 8px; cursor: pointer; font-size: 15px; flex-shrink: 0;
+    }
+    .modal-close:hover { color: var(--text); border-color: var(--border-hi); }
+    .ver-list { display: flex; flex-direction: column; gap: 8px; }
+    .ver-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      padding: 10px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: rgba(255, 255, 255, 0.025);
+    }
+    [data-theme="light"] .ver-row { background: rgba(15, 23, 42, 0.025); }
+    .ver-meta { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12.5px; }
+    .ver-sha { color: var(--muted); font-size: 11.5px; }
+    .ver-sha:hover { color: var(--accent); }
+    .modal-foot { display: flex; align-items: center; justify-content: flex-end; gap: 10px; padding-top: 4px; border-top: 1px solid var(--border); }
 
     /* Empty State */
     .empty-box {
@@ -259,7 +293,7 @@
     .empty-icon {
       width: 52px; height: 52px; border-radius: 14px;
       display: grid; place-items: center;
-      background: rgba(127, 82, 255, 0.14); border: 1px solid rgba(127, 82, 255, 0.3); color: #a78bfa;
+      background: rgba(41, 168, 255, 0.12); border: 1px solid rgba(41, 168, 255, 0.3); color: var(--accent);
     }
     .empty-box h3 { font-size: 20px; font-weight: 700; }
     .empty-box p { color: var(--muted); max-width: 520px; font-size: 14.5px; margin-bottom: 6px; }
@@ -286,7 +320,7 @@
       padding: 5px 11px; border-radius: 8px; border: none; cursor: pointer;
       background: transparent; color: #a1a1aa; transition: .15s;
     }
-    .ide-tab.active { background: rgba(127, 82, 255, 0.22); color: #fff; }
+    .ide-tab.active { background: rgba(41, 168, 255, 0.2); color: #fff; }
     .ide-tab:hover:not(.active) { color: #e4e4e7; }
     .ide-copy {
       font-family: var(--mono); font-size: 11.5px; padding: 4px 10px; border-radius: 7px;
@@ -319,9 +353,9 @@
       font-family: var(--mono); font-size: 12px; font-weight: 700;
       width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
       display: grid; place-items: center;
-      background: rgba(127, 82, 255, 0.15); color: #a78bfa; border: 1px solid rgba(127, 82, 255, 0.3);
+      background: rgba(41, 168, 255, 0.12); color: var(--accent); border: 1px solid rgba(41, 168, 255, 0.3);
     }
-    [data-theme="light"] .pillar-num { color: #6d28d9; }
+    [data-theme="light"] .pillar-num { color: var(--accent-mid); background: rgba(0, 122, 204, 0.08); }
     .pillar-card h3 { font-size: 15px; font-weight: 700; margin-bottom: 3px; }
     .pillar-card p { font-size: 13.5px; color: var(--muted); }
 
@@ -346,8 +380,7 @@
 <body>
   <div class="jb-backdrop" aria-hidden="true">
     <div class="jb-orb jb-orb-blue"></div>
-    <div class="jb-orb jb-orb-purple"></div>
-    <div class="jb-orb jb-orb-pink"></div>
+    <div class="jb-orb jb-orb-deep"></div>
     <div class="jb-grid"></div>
   </div>
 
@@ -502,6 +535,23 @@
     </div>
   </footer>
 
+  <div id="pkgModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div id="modalTitle" class="modal-title"></div>
+          <div id="modalDesc" class="modal-desc"></div>
+        </div>
+        <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Close">×</button>
+      </div>
+      <div id="modalVersions" class="ver-list"></div>
+      <div class="modal-foot">
+        <a id="modalJsonlLink" class="btn" href="#" target="_blank" rel="noopener">JSONL ↗</a>
+        <a id="modalGitLink" class="btn btn-primary" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
   <script>
     const I18N = {
       en: {
@@ -521,6 +571,9 @@
         "btn.submit": "+ Publish via PR",
         "btn.copy": "Copy",
         "btn.copied": "Copied!",
+        "btn.versions": "Versions",
+        "modal.loading": "Loading versions...",
+        "modal.failed": "Failed to load version history.",
         "empty.title": "Registry Ready — Be the First to Publish",
         "empty.desc": "mogud/lin-index is live on GitHub Pages. Fork the repo, add your owner/name JSONL file, and open a Pull Request to list the first Lin package.",
         "empty.cta": "Publish First Package ↗",
@@ -554,6 +607,9 @@
         "btn.submit": "+ 通过 PR 发布新包",
         "btn.copy": "复制",
         "btn.copied": "已复制!",
+        "btn.versions": "版本历史",
+        "modal.loading": "正在加载版本历史...",
+        "modal.failed": "加载版本历史失败。",
         "empty.title": "索引服务已就绪，欢迎发布第一个包",
         "empty.desc": "mogud/lin-index 已上线 GitHub Pages。Fork 仓库、添加 owner/name JSONL 文件并提交 PR，CI 自动校验合入即生效。",
         "empty.cta": "发布第一个包 ↗",
@@ -648,7 +704,7 @@
           <div class="pkg-desc">${esc(p.description || "")}</div>
           <div class="pkg-foot">
             <button class="copy-snippet" type="button" data-copy="${esc(snippet)}">${esc(snippet)}</button>
-            <a class="btn" href="${esc(p.name)}" target="_blank" rel="noopener">JSONL ↗</a>
+            <button class="btn open-versions" type="button" data-pkg="${esc(p.name)}">${t("btn.versions")}</button>
           </div>
         </div>`;
       }).join("")}</div>`;
@@ -662,7 +718,70 @@
           });
         });
       });
+      box.querySelectorAll(".open-versions").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const pkgName = btn.getAttribute("data-pkg");
+          const pkg = allPackages.find((x) => x.name === pkgName);
+          if (pkg) openPkgModal(pkg);
+        });
+      });
     }
+
+    function openPkgModal(pkg) {
+      const modal = document.getElementById("pkgModal");
+      const list = document.getElementById("modalVersions");
+      document.getElementById("modalTitle").textContent = pkg.name;
+      document.getElementById("modalDesc").textContent = pkg.description || "";
+      document.getElementById("modalJsonlLink").href = pkg.name;
+      document.getElementById("modalGitLink").href = pkg.git || ("https://github.com/" + pkg.name);
+      list.innerHTML = `<div style="color:var(--muted);font-size:13px">${t("modal.loading")}</div>`;
+      modal.classList.add("open");
+      fetch("./" + pkg.name)
+        .then((r) => { if (!r.ok) throw new Error(); return r.text(); })
+        .then((raw) => {
+          const rows = raw.split(/\r?\n/).map((l) => l.trim()).filter(Boolean).map((l) => JSON.parse(l)).reverse();
+          if (rows.length === 0) {
+            list.innerHTML = `<div style="color:var(--muted);font-size:13px">${t("modal.failed")}</div>`;
+            return;
+          }
+          list.innerHTML = rows.map((r) => {
+            const snip = `"${pkg.name}" = "${r.vers}"`;
+            const sha = r.rev ? String(r.rev).slice(0, 7) : "";
+            const repoUrl = String(r.git || pkg.git || "").replace(/\.git$/, "");
+            const shaHtml = sha && repoUrl
+              ? `<a class="ver-sha" href="${esc(repoUrl)}/commit/${esc(r.rev)}" target="_blank" rel="noopener">${esc(sha)} ↗</a>`
+              : (sha ? `<span class="ver-sha">${esc(sha)}</span>` : "");
+            return `<div class="ver-row">
+              <div class="ver-meta">
+                <span class="pkg-ver">v${esc(r.vers)}</span>
+                ${shaHtml}
+              </div>
+              <button class="copy-snippet" type="button" data-copy="${esc(snip)}">${esc(snip)}</button>
+            </div>`;
+          }).join("");
+          list.querySelectorAll(".copy-snippet").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              const text = btn.getAttribute("data-copy");
+              navigator.clipboard.writeText(text).then(() => {
+                const orig = btn.textContent;
+                btn.textContent = t("btn.copied");
+                setTimeout(() => { btn.textContent = orig; }, 1200);
+              });
+            });
+          });
+        })
+        .catch(() => {
+          list.innerHTML = `<div style="color:var(--muted);font-size:13px">${t("modal.failed")}</div>`;
+        });
+    }
+
+    function closePkgModal() {
+      document.getElementById("pkgModal").classList.remove("open");
+    }
+    document.getElementById("modalCloseBtn").addEventListener("click", closePkgModal);
+    document.getElementById("pkgModal").addEventListener("click", (e) => {
+      if (e.target.id === "pkgModal") closePkgModal();
+    });
 
     // Mouse-tracking spotlight effect (matching Lin official site)
     document.addEventListener("pointermove", (e) => {
@@ -673,8 +792,12 @@
       });
     });
 
-    // Keyboard shortcut '/' to focus search
+    // Keyboard shortcuts: '/' to focus search, 'Escape' to close modal
     document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closePkgModal();
+        return;
+      }
       if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
         e.preventDefault();
         document.getElementById("searchInput").focus();
