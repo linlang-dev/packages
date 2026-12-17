@@ -16,7 +16,10 @@ jobs:
           import json, os, re, sys
 
           ident_re = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
-          ignored = {".git", ".github", "README.md", "PROTOCOL.md", "LICENSE", "config.json", "index.html", "index.json", ".nojekyll"}
+          ignored = {
+              ".git", ".github", "README.md", "PROTOCOL.md", "LICENSE", ".nojekyll",
+              "config.json", "index.json", "index.html", "index.css", "index.js", "parcels.png",
+          }
           errors = []
           checked = 0
 
