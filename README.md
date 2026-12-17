@@ -28,10 +28,7 @@ You can also edit the root dependency table directly and run `lin fetch`.
 
 ## Publish a library
 
-1. Use a public GitHub repository. Set `origin` to that repository. Commit a root `lin.toml` and the sources. The package name must equal the lowercase repository name. The description and license are optional. All dependencies must be available from the public index, including target-specific dependencies.
-2. Run `lin publish --dry-run` from a clean checkout. This checks the manifest, Git state and tags, runs type checking and tests, and leaves tags untouched. Commit any resulting changes to `lin.lock` before publishing.
-3. Run `lin publish`. It uses your Git credentials to push just the version tag, for example `0.1.0`. If you already publish through CI, pushing that exact tag on the tested commit has the same effect.
-4. **Once per repository**, follow the CLI link to [request registration](https://github.com/mogud/lin-index/issues/new?title=Register%20owner%2Fname&body=https%3A%2F%2Fgithub.com%2Fowner%2Fname). A maintainer reviews the repository and registers it. Future releases only need new tags. Leave existing tags in place and publish fixes under a new version.
+For a repository named `demo`, the root `lin.toml` can look like this.
 
 ```toml
 [package]
@@ -41,6 +38,11 @@ entry = "src"
 description = "A small Lin library"
 license = "Apache-2.0"
 ```
+
+1. Use a public GitHub repository. Set `origin` to that repository. Commit a root `lin.toml` and the sources. The package name must equal the lowercase repository name. The description and license are optional. All dependencies must be available from the public index, including target-specific dependencies.
+2. Run `lin publish --dry-run` from a clean checkout. This checks the manifest, Git state and tags, runs type checking and tests, and leaves tags untouched. Commit any resulting changes to `lin.lock` before publishing.
+3. Run `lin publish` to repeat the checks and push only the version tag, for example `0.1.0`, using your Git credentials. If you already publish through CI, pushing that exact tag on the tested commit has the same effect.
+4. **Once per repository**, follow the CLI link to [request registration](https://github.com/mogud/lin-index/issues/new?title=Register%20owner%2Fname&body=https%3A%2F%2Fgithub.com%2Fowner%2Fname). A maintainer reviews the repository and registers it. Future releases only need new tags. Leave existing tags in place and publish fixes under a new version.
 
 ## Maintainers
 
@@ -58,13 +60,13 @@ python3 -B .github/index.py sync --dry-run
 
 ## Lin 包索引
 
-[浏览包](https://mogud.github.io/lin-index/) · [索引协议](PROTOCOL.md#chinese)
+[浏览包](https://mogud.github.io/lin-index/) · [Lin](https://github.com/mogud/lin) · [索引协议](PROTOCOL.md#chinese)
 
-每个包对应一个公开 GitHub 仓库，用 `owner/name` 标识。访问远端包需要 Git 和 curl，无需单独的注册表账号。
+每个包用 `owner/name` 标识，对应一个公开的 GitHub 仓库。GitHub Pages 提供可搜索的包目录和每个包的版本记录。安装远端依赖需要 Git 和 curl，无需单独注册账号。
 
 ### 使用依赖
 
-开发版 0.12.0-dev 支持在包含 `lin.toml` 的项目中执行以下命令。
+从 Lin 0.12.0-dev 开始，可以在包含 `lin.toml` 的项目目录中执行以下命令。
 
 ```sh
 lin search uuid
@@ -75,15 +77,43 @@ lin update
 lin remove uuid
 ```
 
-`lin add` 默认选择最高稳定版，写入 `^` 兼容约束。需要精确版本或别名时可用 `lin add mogud/uuid --version 0.1.0 --as ids`。也可以在 `[dependencies]` 下写入 `"mogud/uuid" = "0.1.0"` 并执行 `lin fetch`。将 `lin.lock` 提交到版本库，忽略 `.lin/`。锁匹配时 `lin fetch` 无需读取索引，`lin update` 会在约束内更新版本。
+`lin add` 默认选择最高稳定版，写入 `^` 兼容约束。需要精确版本和导入别名时，使用 `lin add mogud/uuid --version 0.1.0 --as ids`。将 `lin.lock` 提交到版本库，忽略 `.lin/`。锁定信息匹配时，`lin fetch` 会跳过索引查询。需要在约束内升级时，执行 `lin update`。
+
+也可以直接编辑项目根目录下 `lin.toml` 的依赖表，再运行 `lin fetch`。
+
+```toml
+[dependencies]
+"mogud/uuid" = "0.1.0"
+```
 
 ### 发布与登记
 
-1. 将 `origin` 指向公开的 GitHub 仓库。在仓库根目录提交上例中的 `lin.toml` 和源码。包名使用仓库名的小写形式。描述和许可证可选。所有依赖，包括特定平台的依赖，都要能从公共索引解析。
-2. 保持工作区干净，执行 `lin publish --dry-run`。命令检查清单、Git 状态与版本标签，并执行类型检查和测试，不创建或推送标签。如果检查生成了 `lin.lock` 改动，请先提交。
-3. 执行 `lin publish`，使用当前 Git 凭据推送与版本号同名的标签，例如 `0.1.0`。已有 CI 也可以直接给通过验证的提交打同样的标签。
-4. 每个仓库只需按命令输出的链接[申请登记](https://github.com/mogud/lin-index/issues/new?title=Register%20owner%2Fname&body=https%3A%2F%2Fgithub.com%2Fowner%2Fname)一次。审核通过后，后续版本只需推送新标签。已发布的版本固定到原提交，修复请发新版本。
+以名为 `demo` 的仓库为例，根目录的 `lin.toml` 可以这样写。
 
-维护者核实仓库归属和首次发布后，在 [Sync packages](https://github.com/mogud/lin-index/actions/workflows/sync.yml) 的 `main` 分支运行工作流，在 `register` 填写审核过的 `owner/name`。留空会检查全部已登记包。计划每 15 分钟运行，排队和 Pages 部署可能延后。仓库连续 60 天无活动时，GitHub 可能停用定时工作流。
+```toml
+[package]
+name = "demo"
+version = "0.1.0"
+entry = "src"
+description = "A small Lin library"
+license = "Apache-2.0"
+```
 
-同步只读取元数据与标签提交中的清单，不运行包代码。仓库或所有者 ID 变化、历史标签被移动或删除时，暂停该包的新版本收录，交由维护者核实。请勿通过 PR 修改登记表或生成的版本文件。
+1. 将 `origin` 指向公开的 GitHub 仓库，提交根目录的 `lin.toml` 和源码。包名必须与仓库名的小写形式一致。描述和许可证可选。所有依赖，包括特定平台的依赖，都必须能从公共索引解析。
+2. 确认工作区干净后执行 `lin publish --dry-run`。命令会检查清单、Git 状态和版本标签，执行类型检查和测试，不创建或推送标签。如果检查导致 `lin.lock` 变化，请在发布前提交这些改动。
+3. 执行 `lin publish`。命令会再次检查，随后使用当前 Git 凭据，只推送与版本号同名的标签，例如 `0.1.0`。如果已有发布 CI，也可以直接为通过测试的提交推送同名标签。
+4. **每个仓库只需登记一次**。按命令输出的链接[申请登记](https://github.com/mogud/lin-index/issues/new?title=Register%20owner%2Fname&body=https%3A%2F%2Fgithub.com%2Fowner%2Fname)，由维护者审核并登记仓库。后续版本只需推送新标签。请保留已有标签，修复已发布版本时使用新版本号。
+
+### 维护者操作
+
+收到申请后，核实仓库归属和首次发布的版本。打开 [Sync packages](https://github.com/mogud/lin-index/actions/workflows/sync.yml)，在 `main` 分支选择 **Run workflow**，将审核过的 `owner/name` 填入 `register`。留空会检查全部已登记包。定时任务每 15 分钟运行一次，实际时间受 GitHub 排队和服务可用性影响。仓库连续 60 天无活动时，GitHub 可能停用定时工作流。
+
+同步只读取 GitHub 元数据和标签所指提交中的清单，不执行包代码。仓库或所有者的 ID 变化、历史标签被移动或删除时，工作流会暂停收录该包的新版本。请查看警告并人工核实归属。PR 不能直接修改登记表或生成的版本数据。
+
+本地只读校验需要 Python 3.11 或更高版本，以及已登录的 GitHub CLI。
+
+```sh
+python3 -B -m unittest discover -s .github -p 'test_*.py'
+python3 -B .github/index.py verify
+python3 -B .github/index.py sync --dry-run
+```
