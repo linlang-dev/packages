@@ -20,9 +20,25 @@ function save(key, value) {
 let language = [params.get("lang"), read("lin-site-lang")].find(value => value === "en" || value === "zh")
   ?? (navigator.language.startsWith("zh") ? "zh" : "en");
 const t = (zh, en) => language === "zh" ? zh : en;
-const summary = pkg => t(pkg.description_zh, pkg.description) || pkg.description || "";
+const summary = pkg => t(pkg.description_zh, pkg.description) || pkg.description || pkg.description_zh || "";
+function importAlias(pkg) {
+  const name = pkg.name.split("/")[1];
+  return /^[a-z_][a-z0-9_]*$/.test(name) && !["core", "std"].includes(name)
+    ? "" : "lib_" + name.replaceAll("-", "_").slice(0, 60);
+}
+function addCommand(pkg) {
+  const name = importAlias(pkg);
+  const alias = name ? " --as " + name : "";
+  const version = pkg.vers.split("+")[0].includes("-") ? " --version " + pkg.vers : "";
+  return "lin add " + pkg.name + alias + version;
+}
 const template = id => byId(id).content.firstElementChild.cloneNode(true);
-const dependency = pkg => JSON.stringify(pkg.name) + " = " + JSON.stringify(pkg.vers);
+function dependency(pkg) {
+  const key = JSON.stringify(pkg.name);
+  const version = JSON.stringify(pkg.vers);
+  const alias = importAlias(pkg);
+  return alias ? `${alias} = { pkg = ${key}, version = ${version} }` : `${key} = ${version}`;
+}
 let catalog;
 let failed = false;
 let request;
@@ -42,7 +58,7 @@ function translate() {
     el.dataset.zh ??= el.textContent;
     el.textContent = t(el.dataset.zh, el.dataset.en);
   }
-  query.placeholder = t("搜索包名、作者或关键词", "Name, author or keyword");
+  query.placeholder = t("搜索包名、仓库所有者或关键词", "Package, owner or keyword");
   query.setAttribute("aria-label", query.placeholder);
   menu.setAttribute("aria-label", t("导航菜单", "Navigation menu"));
   byId("language").setAttribute("aria-label", t("Switch to English", "切换至中文"));
@@ -158,7 +174,7 @@ function renderPackage(pkg) {
   row.querySelector(".versions span").textContent = "v" + pkg.vers;
   row.querySelector(".versions").setAttribute("aria-label", pkg.name + t(" 的版本记录", " version history"));
   row.querySelector("p").textContent = summary(pkg);
-  row.querySelector("code").textContent = dependency(pkg);
+  row.querySelector("code").textContent = addCommand(pkg);
   setCopyLabel(row.querySelector(".snippet"));
   return row;
 }
@@ -183,7 +199,7 @@ function renderList() {
   }
   const example = matches[0] ?? catalog?.[0];
   byId("manifest").hidden = !example;
-  byId("example").textContent = example ? dependency(example) : "";
+  byId("example").textContent = example ? addCommand(example) : "";
   for (const button of document.querySelectorAll("aside .snippet")) setCopyLabel(button);
 }
 
@@ -203,7 +219,7 @@ async function loadCatalog() {
     const validName = /^[a-z0-9][a-z0-9_-]{0,63}\/[a-z0-9][a-z0-9_-]{0,63}$/;
     catalog = data.packages.map(pkg => {
       if (!validName.test(pkg.name) || !pkg.vers) throw new Error("Invalid package record");
-      return { ...pkg, search: [pkg.name, pkg.description, pkg.description_zh].join(" ").toLowerCase() };
+      return { ...pkg, search: [pkg.name, pkg.description, pkg.description_zh, pkg.license].join(" ").toLowerCase() };
     }).sort((a, b) => a.name.localeCompare(b.name));
     if (data.generated) {
       byId("updated").hidden = false;
@@ -252,7 +268,13 @@ async function openPackage() {
   byId("raw").href = "./" + pkg.name;
   const repo = repository(pkg.git);
   byId("repo").hidden = !repo;
-  if (repo) byId("repo").href = repo;
+  byId("issues").hidden = !repo;
+  if (repo) {
+    byId("repo").href = repo;
+    byId("issues").href = repo + "/issues";
+  }
+  byId("license").hidden = !pkg.license;
+  byId("license").textContent = pkg.license ?? "";
   byId("retryVersions").hidden = true;
   versions.textContent = t("正在加载版本…", "Loading versions…");
   if (!details.open) details.showModal();
@@ -263,8 +285,9 @@ async function openPackage() {
     if (!entries.length || entries.some(entry => entry.name !== pkg.name || !entry.vers)) {
       throw new Error("Invalid version records");
     }
-    // The protocol defines the last record in the file as the latest.
-    versions.replaceChildren(...entries.reverse().map(entry => renderVersion(entry, pkg)));
+    // The catalog chooses the default version. Show other records in reverse publication order.
+    const ordered = entries.reverse().sort((a, b) => Number(b.vers === pkg.vers) - Number(a.vers === pkg.vers));
+    versions.replaceChildren(...ordered.map(entry => renderVersion(entry, pkg)));
   } catch {
     if (signal.aborted) return;
     versions.textContent = t("暂时无法读取版本记录。", "Could not load the version history.");

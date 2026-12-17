@@ -1,172 +1,66 @@
-# Lin Static Package Index Protocol (`lin-sparse-index-v1`)
+# Lin static index protocol · lin-sparse-index-v1
 
-This document specifies the **`lin-sparse-index-v1`** static package index protocol implemented by the Lin compiler (`compiler/manifest/manifest.lin`) and hosted by [`mogud/lin-index`](https://github.com/mogud/lin-index).
+[Package index](https://mogud.github.io/lin-index/) · [Publication guide](README.md) · [简体中文](#chinese)
 
-> [阅读简体中文协议规范](#chinese)
+The index serves UTF-8 files over HTTPS. Clients can also select a local directory or an HTTP mirror. The registry is selected in order from the dependency's `registry`, the package's `index`, `LIN_INDEX_URL`, and finally `https://mogud.github.io/lin-index`.
 
----
+## Files and identity
 
-## 1. Design Goals
-
-- **Zero backend**: Served as plain static files over HTTPS, HTTP, or a local filesystem directory (air-gapped mirrors).
-- **Zero name squatting**: Every package is identified by an `<owner>/<name>` namespace.
-- **Fast sparse fetches**: The compiler fetches only the single small `<owner>/<name>` file for each declared dependency — never cloning the whole index.
-- **Reproducible locks**: Resolved commits are pinned in the project's `lin.lock`.
-
-## 2. Directory Layout
-
-```text
-<index-root>/
-├── config.json          # Registry metadata & protocol version
-├── index.json           # Optional catalog summary for web portal search
-├── <owner>/
-│   └── <name>           # JSON Lines (JSONL) version records (no extension)
-```
-
-### Naming Rules
-
-- Both `<owner>` and `<name>` MUST match `^[a-z0-9][a-z0-9_-]{0,63}$`.
-- Paths containing `..`, `\`, leading/trailing `/`, or more than one `/` MUST be rejected by clients.
-
-## 3. `config.json`
-
-Located at `<index-root>/config.json`:
+- `config.json` contains `format` (`lin-sparse-index-v1`), the download root `dl`, and the source repository `api`.
+- `index.json` contains a UTC `generated` date and a `packages` array for discovery. Each item has `name`, `vers`, `git` and optional display fields `description`, `description_zh` and `license`. The catalog selects the highest stable release. If only prereleases exist, it displays the highest prerelease, which must be requested explicitly.
+- `<owner>/<name>` is the authoritative, append-only JSON Lines history of a package. Both components must match `[a-z0-9][a-z0-9_-]{0,63}` in full. The ID has exactly one slash. A valid example is [mogud/uuid](https://mogud.github.io/lin-index/mogud/uuid).
 
 ```json
-{
-  "dl": "https://mogud.github.io/lin-index",
-  "api": "https://github.com/mogud/lin-index",
-  "format": "lin-sparse-index-v1"
-}
+{"name":"mogud/uuid","vers":"0.1.0","git":"https://github.com/mogud/uuid.git","rev":"66d7ccf2b174f5c0b209a2a3dbfe1ee10a0e1cf8","subdir":""}
 ```
 
-## 4. Package Metadata File (`<owner>/<name>`)
+Each version is unique. `name` matches its path. `vers` is an unprefixed SemVer tag. `rev` is its full 40-character lowercase commit SHA, including for annotated tags. Official records use the canonical GitHub HTTPS clone URL and a root package. Optional display fields may also be stored on each release. Other registries may specify a relative `subdir` within the checkout. A local directory mirror can supply `path` in place of `git` and `rev` for local sources. Path dependencies have no Git pin.
 
-Each line in `<owner>/<name>` is a single UTF-8 JSON object (JSONL) representing one published version:
+## Selecting a version
 
-```json
-{"name":"alice/log","vers":"1.2.0","git":"https://github.com/alice/log.git","rev":"<40-char-commit-sha>","subdir":""}
-```
+Match against all records and pick the highest [SemVer precedence](https://semver.org/spec/v2.0.0.html) that satisfies the requirement. File order has no effect. For equal precedence, choose the lexicographically smallest full tag. Build metadata is part of an exact tag.
 
-| Field | Required | Description |
-| --- | --- | --- |
-| `name` | Yes | Canonical package ID, MUST equal `<owner>/<name>`. |
-| `vers` | Yes | Version string (e.g. `"1.2.0"`). MUST be unique within the file. |
-| `git` | Yes* | Git repository URL (*required unless `path` is provided for local mirrors). |
-| `rev` | Recommended | Exact Git commit SHA to check out and record in `lin.lock`. |
-| `subdir` | Optional | Subdirectory inside a monorepo containing the package's `lin.toml`. |
-| `path` | Optional | Local filesystem path (for offline/corporate static indexes). |
+| Requirement | Matching stable versions |
+| --- | --- |
+| `1.2.3` | Exactly `1.2.3` |
+| `^1.2.3` | `>=1.2.3` and `<2.0.0` |
+| `^0.2.3` | `>=0.2.3` and `<0.3.0` |
+| `^0.0.3` | `0.0.3` |
+| `~1.2.3` | `>=1.2.3` and `<1.3.0` |
+| `*` | All stable releases |
 
-## 5. Client Resolution & `lin.toml` Syntax
-
-### Index URL Precedence
-
-1. Per-dependency `registry` / `index` field in `lin.toml`
-2. `[package]` `index = "..."` in `lin.toml`
-3. `LIN_INDEX_URL` environment variable
-4. Default: `https://mogud.github.io/lin-index`
-
-### Dependency Declarations
+Prereleases match an exact prerelease tag or a range whose lower bound is a prerelease of the same major, minor and patch. A range starting at `1.2.3-rc.1` may select `1.2.3-rc.2` or a stable release in range. It excludes `1.2.4-rc.1`. The string `latest` is invalid.
 
 ```toml
 [dependencies]
-# Shorthand: local import name defaults to the segment after '/' (`import log`)
-"alice/log" = "1.2.0"
-
-# Explicit package-level alias (resolves same-name collisions across authors)
-bob_log = { pkg = "bob/log", version = "2.0.0" }
+"alice/log" = "^1.2.0"
+bob_log = { pkg = "bob/log", version = "~2.0.0" }
 ```
 
-### Version Matching (`v1`)
+A dependency's import name defaults to the last component of its ID. Use an explicit alias for names that collide or cannot be Lin identifiers. Transitive public dependencies use the same registry. A shared import name must resolve to the same package and a version satisfying every use. Conflicting selections produce a diagnostic.
 
-- Exact version (`"1.2.0"`): matches the entry with `vers == "1.2.0"`.
-- Caret / tilde shorthand (`"^1.2.0"`, `"~1.2.0"`): strips leading `^`/`~` and matches `vers`.
-- Latest (`"*"` or `"latest"`): selects the last valid JSONL entry in the file.
+`lin.lock` records the import name, package ID, registry, requirement, selected version, Git source, subdirectory and commit. Fetching with matching pins skips the index. An explicit update resolves again and refuses a missing or rewritten pinned release.
 
-## 6. Web Catalog (`index.json`)
+## Official registration and publication
 
-Optional summary file consumed by the static web portal (`index.html`):
+The maintained `.github/registry.json` records GitHub repository and owner IDs and curated display defaults. A reviewer uses the `register` input of the main-branch sync workflow for initial enrollment. Scheduled discovery only follows registered repositories. The workflow verifies the identities, existing tags, and the root `lin.toml` read by commit SHA before appending records. The manifest's name and version must match the repository and tag. Dependencies must resolve through the public index. The workflow never runs repository code.
 
-```json
-{
-  "generated": "2026-12-13",
-  "packages": [
-    {
-      "name": "alice/log",
-      "vers": "1.2.0",
-      "description": "Structured logging for Lin",
-      "git": "https://github.com/alice/log.git"
-    }
-  ]
-}
-```
-
----
+A moved or deleted tag or changed identity suspends additions for that package. Previously published data remains intact. The workflow updates the catalog and requests a branch-based Pages build when necessary. PR validation rejects direct edits to generated data.
 
 <a id="chinese"></a>
 
-## Lin 静态包索引协议规范（`lin-sparse-index-v1`）
+## 中文协议说明
 
-本文档定义由 Lin 编译器（`compiler/manifest/manifest.lin`）实现、并由 [`mogud/lin-index`](https://github.com/mogud/lin-index) 托管的 **`lin-sparse-index-v1`** 静态包索引协议。
+索引由 UTF-8 静态文件组成。按依赖的 `registry`、包的 `index`、环境变量 `LIN_INDEX_URL`、默认地址 `https://mogud.github.io/lin-index` 的顺序选择索引。支持 HTTPS、HTTP 和本地目录。
 
-### 1. 设计目标
+- `config.json` 记录协议标识、下载根地址和仓库位置。
+- `index.json` 用于搜索与展示，包含生成日期和包列表。默认展示最高稳定版。仅有预发布版时展示最高预发布版，安装时需显式指定。
+- `owner/name` 保存只追加的 JSONL 版本记录。两个名称分别完整匹配 `[a-z0-9][a-z0-9_-]{0,63}`。每行的 `name` 必须等于文件路径，`vers` 必须唯一且符合 SemVer，不加 `v` 前缀。官方索引的 `git` 指向同名 GitHub 仓库，`rev` 固定到 40 位小写提交哈希，`subdir` 为空。可选展示字段包括 `description`、`description_zh` 和 `license`。自建索引可以指定仓库内的相对子目录，本地目录镜像还可单独使用 `path` 指向本地源码。
 
-- **零后端服务**：仅依赖纯静态文件，支持 HTTPS、HTTP 以及本地离线目录（企业内网镜像）。
-- **零包名抢注**：所有包强制采用 `<owner>/<name>` 命名空间。
-- **稀疏按需拉取**：编译器仅为工程实际声明的依赖请求对应的 `<owner>/<name>` 小文件，无需 clone 整个索引仓库。
-- **可复现锁定**：解析出的精确 `rev` 自动写入项目 `lin.lock`。
+选择版本时使用上表中的规则，按 SemVer 优先级选择最高匹配版本，不依赖记录顺序。同优先级时选择完整标签字典序最小的一项。精确版本包括构建元数据。预发布版只匹配显式的精确标签，或下界含预发布标识且主、次、补丁号相同的区间。`*` 只选择稳定版，不接受 `latest`。
 
-### 2. 目录结构与命名规则
+默认按包的短名导入。遇到重名或短名不是合法标识符时，请声明别名。传递依赖沿用同一索引。同一导入名必须解析到同一包且版本满足各引用的约束。冲突时编译器会给出诊断。
 
-```text
-<index-root>/
-├── config.json          # 注册表元信息与协议版本
-├── index.json           # 供网页门户搜索展示的包摘要目录（可选）
-├── <owner>/
-│   └── <name>           # JSON Lines (JSONL) 版本记录文件（无后缀）
-```
+`lin.lock` 记录导入名、包 ID、索引、版本约束、选中版本、Git 来源、子目录及提交。匹配已有锁时跳过索引读取。主动更新时重新解析，拒绝已锁定版本消失或被改写。
 
-- `<owner>` 与 `<name>` 均须满足 `^[a-z0-9][a-z0-9_-]{0,63}$`；
-- 客户端必须拒绝包含 `..`、`\`、首尾 `/` 或多于一个 `/` 的非法路径。
-
-### 3. 包元数据文件（`<owner>/<name>`）
-
-每行一条 UTF-8 JSON 对象（JSONL），代表一个已发布版本：
-
-```json
-{"name":"alice/log","vers":"1.2.0","git":"https://github.com/alice/log.git","rev":"<完整 commit SHA>","subdir":""}
-```
-
-| 字段 | 是否必填 | 说明 |
-| --- | --- | --- |
-| `name` | 是 | 标准包标识，必须与 `<owner>/<name>` 路径一致。 |
-| `vers` | 是 | 版本号（如 `"1.2.0"`），同一文件内不可重复。 |
-| `git` | 是* | Git 仓库地址（离线本地镜像可用 `path` 替代）。 |
-| `rev` | 推荐 | 精确 Git commit SHA，检出后锁定至 `lin.lock`。 |
-| `subdir` | 可选 | Monorepo 中子包所在相对目录。 |
-| `path` | 可选 | 本地离线路径（用于企业内网/离线静态索引）。 |
-
-### 4. 客户端解析优先级与写法
-
-索引地址按以下优先级生效：
-1. 单条依赖中的 `registry` / `index` 字段
-2. `lin.toml` 中 `[package]` 的 `index = "..."`
-3. 环境变量 `LIN_INDEX_URL`
-4. 默认官方地址：`https://mogud.github.io/lin-index`
-
-`lin.toml` 支持两种声明方式：
-
-```toml
-[dependencies]
-# 简写：默认以 `/` 后半段作为源码 import 名（`import log`）
-"alice/log" = "1.2.0"
-
-# 显式包级别名（解决不同作者同名库冲突，源码中 `import bob_log`）
-bob_log = { pkg = "bob/log", version = "2.0.0" }
-```
-
-### 5. 版本匹配规则（v1）
-
-- 精确版本（`"1.2.0"`）：匹配 `vers == "1.2.0"`；
-- 前缀简写（`"^1.2.0"` / `"~1.2.0"`）：去除前导 `^`/`~` 后匹配对应版本；
-- 最新版本（`"*"` / `"latest"`）：取文件末尾最后一条有效版本记录。
+首次登记由维护者审核并通过工作流记录仓库及所有者的数字 ID。自动同步只检查已登记仓库，按提交 SHA 读取根目录 `lin.toml`，核对包名、版本与公共索引依赖，不执行包代码。身份变化或历史标签被移动、删除时保留历史并暂停该包的新增收录。索引更新后由工作流请求构建 Pages。PR 不得直接改动登记表和生成文件。

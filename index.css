@@ -258,7 +258,9 @@ dialog {
 }
 dialog::backdrop { background: #040c1e99; backdrop-filter: blur(4px); }
 .dialog-header { position: sticky; top: 0; background: var(--surface); padding: 16px 0 12px; }
-.dialog-header h2 { font-size: 24px; }
+.dialog-header h2 { font-size: 24px; overflow-wrap: anywhere; }
+#license { font: 12px var(--mono); color: var(--muted); overflow-wrap: anywhere; }
+#description, .version strong { overflow-wrap: anywhere; }
 .close { font-size: 18px; margin-right: -9px; }
 .close:focus-visible { outline-offset: -2px; }
 dialog p, dialog ol { color: var(--secondary); font-size: 15px; line-height: 1.8; }

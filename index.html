@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lin 包索引</title>
-  <meta name="description" content="搜索 Lin 开源包，查看各版本的源代码与提交记录，复制 lin.toml 依赖声明。">
+  <meta name="description" content="搜索 Lin 开源包，复制安装命令或指定版本，查看源代码、许可证与发布记录。">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 2h8v28H5zm11 20h11v8H16z' fill='%230a91ee'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="index.css">
   <script type="module" src="index.js"></script>
@@ -87,16 +87,14 @@
       <aside>
         <section class="instructions">
           <h2 data-en="Use a package">使用包</h2>
-          <p data-en="Add a dependency to lin.toml in your project.">在项目的 lin.toml 里添加一条依赖。</p>
+          <p data-en="In 0.12.0-dev, add a package from your project directory.">使用 0.12.0-dev，在项目目录添加依赖。</p>
           <button class="snippet" id="manifest" data-copy hidden>
-            <code><span>[dependencies]</span>
-<span id="example"></span></code>
+            <code id="example"></code>
             <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
           </button>
-          <p data-en="Fetch dependencies and build your project.">拉取依赖并构建项目。</p>
+          <p data-en="Commit lin.lock. To upgrade within your constraints, run">提交 lin.lock。需要升级依赖时运行</p>
           <button class="snippet" data-copy>
-            <code>lin fetch
-lin build</code>
+            <code>lin update</code>
             <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
           </button>
           <a class="more" href="../lin/guide/#cli-packages/manifest-deps"><span data-en="Package management guide">查看包管理手册</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -145,10 +143,12 @@ lin build</code>
     <p id="description"></p>
     <div class="links">
       <a id="repo" class="more" target="_blank" rel="noopener"><span data-en="Source">源代码</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      <a id="issues" class="more" target="_blank" rel="noopener" data-en="Issues">反馈问题</a>
+      <span id="license" hidden></span>
       <a id="raw" class="more" target="_blank" rel="noopener">JSONL <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
       <button id="shareLink" class="more" data-copy><span data-en="Copy link">复制链接</span><svg class="icon" aria-hidden="true"><use href="#share"/></svg></button>
     </div>
-    <h3 data-en="Version history">版本记录</h3>
+    <h3 data-en="Versions · copy a lin.toml entry">版本记录 · 复制 lin.toml 声明</h3>
     <div id="versions" aria-live="polite"></div>
     <button id="retryVersions" hidden data-en="Try again">重新加载</button>
   </dialog>
@@ -168,13 +168,13 @@ lin build</code>
       <button class="icon-button close" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
     </div>
     <ol>
-      <li data-en="Fork mogud/lin-index on GitHub.">在 GitHub 上创建 mogud/lin-index 的分支副本（Fork）。</li>
-      <li data-en="Append a JSON line to the owner/name file for your package. Include its name, version (vers), Git URL (git) and commit (rev).">在 owner/name 文件末尾追加一行 JSON，填写包名 name、版本 vers、仓库地址 git 和提交哈希 rev。</li>
-      <li data-en="Update the package in index.json and open a pull request. The package goes live after validation and merge.">同步更新 index.json 目录摘要并发起拉取请求。校验通过并合并后，包会出现在索引中。</li>
+      <li data-en="In a public GitHub repository, commit a root lin.toml with the repository name and a SemVer version such as 0.1.0.">在公开的 GitHub 仓库根目录提交 lin.toml，填写与仓库同名的包名和版本号，例如 0.1.0。</li>
+      <li data-en="Check with lin publish --dry-run (0.12.0-dev). Run lin publish to push only the version tag.">用 0.12.0-dev 运行 lin publish --dry-run 检查。通过后执行 lin publish 推送标签。</li>
+      <li data-en="Register the repository once using the link printed by the CLI. After approval the index checks tags every 15 minutes. Each version stays pinned to its original commit.">首次发布时，打开命令输出的链接申请登记。审核通过后，索引每 15 分钟检查新标签，已收录版本永久固定到原提交。</li>
     </ol>
     <div class="links">
       <a class="more" href="https://github.com/mogud/lin-index#readme" data-en="Publishing guide ↗">发布指南 ↗</a>
-      <a class="more" href="https://github.com/mogud/lin-index/compare" data-en="Open a pull request ↗">发起拉取请求 ↗</a>
+      <a class="more" href="https://github.com/mogud/lin-index/issues/new?title=Register%20owner%2Fname&amp;body=https%3A%2F%2Fgithub.com%2Fowner%2Fname" data-en="Register a repository ↗">申请登记仓库 ↗</a>
     </div>
   </dialog>
   <div id="toast" role="status"></div>

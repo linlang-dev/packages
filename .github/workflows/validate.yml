@@ -5,68 +5,19 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Validate owner/name index entries
-        run: |
-          python3 - <<'PY'
-          import json, os, re, sys
-
-          ident_re = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
-          ignored = {
-              ".git", ".github", "README.md", "PROTOCOL.md", "LICENSE", ".nojekyll",
-              "config.json", "index.json", "index.html", "index.css", "index.js", "parcels.png",
-          }
-          errors = []
-          checked = 0
-
-          if os.path.exists("index.json"):
-              try:
-                  with open("index.json", "r", encoding="utf-8") as f:
-                      cat = json.load(f)
-                  if not isinstance(cat.get("packages"), list):
-                      errors.append("index.json: 'packages' must be a list")
-              except Exception as e:
-                  errors.append(f"index.json: invalid JSON: {e}")
-
-          for root, dirs, files in os.walk("."):
-              dirs[:] = [d for d in dirs if d not in {".git", ".github"}]
-              for fn in files:
-                  rel = os.path.relpath(os.path.join(root, fn), ".").replace("\\", "/")
-                  if rel in ignored:
-                      continue
-                  parts = rel.split("/")
-                  if len(parts) != 2 or not ident_re.match(parts[0]) or not ident_re.match(parts[1]):
-                      errors.append(f"{rel}: must use <owner>/<name> path with lowercase [a-z0-9_-]")
-                      continue
-                  seen_vers = set()
-                  with open(rel, "r", encoding="utf-8") as f:
-                      for lineno, raw in enumerate(f, 1):
-                          line = raw.strip()
-                          if not line:
-                              continue
-                          try:
-                              obj = json.loads(line)
-                          except Exception as e:
-                              errors.append(f"{rel}:{lineno}: invalid JSON: {e}")
-                              continue
-                          if obj.get("name") != rel:
-                              errors.append(f"{rel}:{lineno}: name must equal '{rel}' (got '{obj.get('name')}')")
-                          vers = obj.get("vers", "")
-                          if not vers:
-                              errors.append(f"{rel}:{lineno}: missing 'vers'")
-                          elif vers in seen_vers:
-                              errors.append(f"{rel}:{lineno}: duplicate version {vers}")
-                          seen_vers.add(vers)
-                          if not obj.get("git") and not obj.get("path"):
-                              errors.append(f"{rel}:{lineno}: must specify 'git' or 'path'")
-                          checked += 1
-          if errors:
-              for e in errors:
-                  print("ERROR:", e, file=sys.stderr)
-              sys.exit(1)
-          print(f"Validated {checked} owner/name index entries OK.")
-          PY
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s .github -p 'test_*.py'
+      - name: Verify immutable data and generated catalog
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: python3 -B .github/index.py verify --base "$BASE"

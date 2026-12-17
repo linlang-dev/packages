@@ -1,0 +1,59 @@
+name: Sync packages
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      register:
+        description: 'Reviewed public repository to register (owner/name). Leave empty to sync all.'
+        type: string
+        required: false
+
+concurrency:
+  group: lin-index-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  sync:
+    if: github.repository == 'mogud/lin-index' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - run: python3 -B -m unittest discover -s .github -p 'test_*.py'
+      - name: Discover and verify tag additions
+        id: scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REGISTER: ${{ inputs.register }}
+        run: python3 -B .github/index.py sync --register "$REGISTER"
+      - name: Publish the verified index
+        run: |
+          git add -- .github/registry.json index.json ':(glob)[a-z0-9]*/*'
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'chore(index): 同步已验证的包版本'
+            git push origin HEAD:main
+          fi
+      # A push made with GITHUB_TOKEN does not start branch-based Pages.
+      # Also recover a failed or missed build on the next scheduled run.
+      - name: Request Pages build if main is not published
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          api="repos/$GITHUB_REPOSITORY/pages/builds"
+          read -r commit state < <(gh api "$api/latest" --jq '[.commit,.status] | @tsv')
+          if [[ "$commit" != "$(git rev-parse HEAD)" || "$state" == "errored" ]]; then
+            gh api --method POST "$api"
+          fi
+      - name: Report rejected versions and unavailable repositories
+        if: steps.scan.outputs.warnings == 'true'
+        run: exit 1

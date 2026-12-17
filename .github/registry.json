@@ -1,0 +1,30 @@
+{
+  "mogud/ansi": {
+    "repository_id": 1495299429,
+    "owner_id": 8814500,
+    "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping for Lin.",
+    "description_zh": "为终端文本设置 ANSI 颜色和 24 位真彩色，也能移除转义序列。",
+    "license": "Apache-2.0"
+  },
+  "mogud/dotenv": {
+    "repository_id": 1495289548,
+    "owner_id": 8814500,
+    "description": "Lightweight, zero-dependency .env parser and loader for Lin.",
+    "description_zh": "解析 .env 文件并加载环境变量，无需第三方依赖。",
+    "license": "Apache-2.0"
+  },
+  "mogud/semver": {
+    "repository_id": 1495299586,
+    "owner_id": 8814500,
+    "description": "Pure-Lin SemVer 2.0.0 parser, comparator, and version constraint matcher.",
+    "description_zh": "解析和比较语义版本号，检查版本是否满足指定约束。支持 SemVer 2.0.0。",
+    "license": "Apache-2.0"
+  },
+  "mogud/uuid": {
+    "repository_id": 1495299249,
+    "owner_id": 8814500,
+    "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.",
+    "description_zh": "生成和解析 UUID，支持随机的 v4 和按时间排序的 v7，遵循 RFC 9562。",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,179 @@
+import contextlib
+import io
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import index
+
+
+class Fixture:
+    def __init__(self):
+        self.owner = 42
+        self.repository_id = 100
+        self.private = False
+        self.refs = {}
+        self.files = {}
+        self.reads = []
+
+    def release(self, tag, extra="", name="demo"):
+        sha = f"{len(self.files) + 1:040x}"
+        self.refs[tag] = sha
+        self.files[sha] = f'[package]\nname = "{name}"\nversion = "{tag}"\n{extra}'
+        return sha
+
+    def repository(self, name):
+        return {"full_name": name, "id": self.repository_id,
+                "owner": {"id": self.owner}, "private": self.private}
+
+    def tags(self, name):
+        return dict(self.refs)
+
+    def manifest(self, name, sha):
+        self.reads.append(sha)
+        return self.files[sha]
+
+
+class IndexTest(unittest.TestCase):
+    name = "alice/demo"
+
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        (self.root / ".github").mkdir()
+        index.write_json(self.root / index.REGISTRY, {})
+        index.write_json(self.root / "index.json", {"generated": "2026-12-12", "packages": []})
+        self.api = Fixture()
+        self.sha = self.api.release("0.1.0", 'description = "Demo"\nlicense = "MIT"')
+        self.record = self.root / self.name
+        self.log = io.StringIO()
+        self.enterContext(contextlib.redirect_stdout(self.log))
+        self.enterContext(contextlib.redirect_stderr(self.log))
+
+    def register(self):
+        self.assertEqual(index.sync(self.root, self.api, self.name), [], self.log.getvalue())
+        self.assertTrue(self.record.is_file())
+
+    def snapshot(self):
+        return {p: p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
+
+    def catalog(self):
+        return json.loads((self.root / "index.json").read_text("utf-8"))["packages"][0]
+
+    def test_registration_and_repeated_sync(self):
+        before = self.snapshot()
+        self.assertFalse(index.sync(self.root, self.api, self.name, dry_run=True))
+        self.assertEqual(self.snapshot(), before)
+        self.register()
+        self.assertEqual(self.catalog()["license"], "MIT")
+        self.assertEqual(self.catalog()["description"], "Demo")
+        self.assertEqual(json.loads(self.record.read_bytes())["rev"], self.sha)
+        self.api.reads.clear()
+        before = self.snapshot()
+        self.assertFalse(index.sync(self.root, self.api))
+        self.assertEqual(self.api.reads, [])
+        self.assertEqual(self.snapshot(), before)
+        with self.assertRaises(index.Invalid):
+            index.sync(self.root, self.api, self.name)
+
+    def test_append_only_and_highest_stable(self):
+        self.register()
+        first = self.record.read_bytes()
+        self.api.release("0.10.0", 'description = "Next"\ndescription_zh = "新版"')
+        self.api.release("0.9.0")
+        self.api.release("1.0.0-rc.2")
+        self.assertFalse(index.sync(self.root, self.api))
+        self.assertEqual(self.catalog()["vers"], "0.10.0")
+        self.assertEqual(self.catalog()["description_zh"], "新版")
+        self.assertTrue(self.record.read_bytes().startswith(first))
+        self.api.release("0.0.9")
+        self.assertFalse(index.sync(self.root, self.api))
+        self.assertEqual(self.catalog()["vers"], "0.10.0")
+        self.assertEqual(len(self.record.read_text().splitlines()), 5)
+
+    def test_registration_boundary(self):
+        for invalid in ("../demo", "alice/-demo", "alice/demo/x", "Alice/demo", "alice/e.vil"):
+            with self.subTest(invalid=invalid), self.assertRaises(index.Invalid):
+                index.sync(self.root, self.api, invalid)
+        self.api.private = True
+        self.assertTrue(index.sync(self.root, self.api, self.name))
+        self.assertFalse(self.record.exists())
+
+    def test_immutable_identity_and_commits(self):
+        self.register()
+        before = self.snapshot()
+        for key in ("owner", "repository_id"):
+            with patch.object(self.api, key, 333):
+                self.assertTrue(index.sync(self.root, self.api))
+        del self.api.refs["0.1.0"]
+        self.assertTrue(index.sync(self.root, self.api))
+        self.api.release("0.1.0")
+        self.api.release("0.2.0")
+        self.assertTrue(index.sync(self.root, self.api))
+        self.assertEqual(self.snapshot(), before)
+
+    def test_manifest_rejections_and_racing_tags(self):
+        self.register()
+        first = self.record.read_bytes()
+        self.api.release("0.2.0", name="wrong")
+        self.api.refs["0.3.0"] = self.sha
+        self.api.release("0.4.0", '[dependencies]\nlocal = { path = "../dev" }')
+        self.api.release("0.5.0", '[target.linux.dependencies]\n"missing/foo" = "1.0.0"')
+        self.api.release("0.6.0", 'entry = "../wrong"')
+        self.assertTrue(index.sync(self.root, self.api))
+        self.assertEqual(self.record.read_bytes(), first)
+        self.api.release("0.7.0")
+        with patch.object(self.api, "tags", side_effect=[dict(self.api.refs), {}]):
+            self.assertTrue(index.sync(self.root, self.api))
+        self.assertEqual(self.record.read_bytes(), first)
+
+    def test_public_dependencies_and_unknown_targets(self):
+        self.register()
+        _, versions = index.load_index(self.root)
+        doc = '[package]\nname = "app"\nversion = "1.0.0"\n[target.linux.dependencies]\n'
+        valid = doc + 'lib = { pkg = "alice/demo", version = "^0.1.0" }'
+        self.assertEqual(index.manifest_metadata(valid, "bob/app", "1.0.0", versions), {})
+        for invalid in ['"alice/demo" = "^0.2.0"', '"alice/demo" = "latest"',
+                        'lib = { git = "https://github.com/alice/demo" }',
+                        'lib = { pkg = "alice/demo", version = "*", registry = "mirror" }']:
+            with self.subTest(invalid=invalid), self.assertRaises(index.Invalid):
+                index.manifest_metadata(doc + invalid, "bob/app", "1.0.0", versions)
+
+    def test_catalog_and_pr_integrity(self):
+        self.register()
+        with patch.object(index.subprocess, "check_output", return_value=b"alice/demo\0"):
+            with self.assertRaises(index.Invalid):
+                index.verify(self.root, "base")
+        self.record.write_bytes(self.record.read_bytes() * 2)
+        with self.assertRaises(index.Invalid):
+            index.verify(self.root)
+
+    def test_semver_order_and_ranges(self):
+        tags = ["1.0.0-alpha", "1.0.0-alpha.1", "1.0.0-alpha.beta", "1.0.0-beta",
+                "1.0.0-beta.2", "1.0.0-beta.11", "1.0.0-rc.1", "1.0.0", "10.0.0"]
+        self.assertEqual(sorted(reversed(tags), key=index.version_key), tags)
+        for invalid in ("v1.0.0", "1.0", "00.1.2", "1.0.0-01", "1.0.0-abc..0", "1.2.3+"):
+            with self.assertRaises(index.Invalid):
+                index.version_key(invalid)
+        for tag, req, result in [
+            ("0.0.4", "^0.0.3", False), ("0.1.8", "^0.1.1", True),
+            ("0.2.0", "^0.1.1", False), ("1.3.0", "~1.2.0", False),
+            ("1.2.3-rc.2", "^1.2.3-rc.1", True), ("1.2.4-rc.1", "^1.2.3-rc.1", False),
+            ("1.2.0-rc.1", "*", False), ("1.2.0+xyz", "1.2.0", False),
+        ]:
+            self.assertEqual(index.matches(tag, req), result, (tag, req))
+
+    def test_github_pagination_and_release_names(self):
+        api = index.GitHub()
+        page = [{"name": f"1.0.{i}", "commit": {"sha": self.sha}} for i in range(100)]
+        tail = [{"name": "v1.1.0"}, {"name": "latest"}, {"name": "1.1.0", "commit": {"sha": self.sha}}]
+        with patch.object(api, "read", side_effect=[page, tail]) as request:
+            self.assertEqual(len(api.tags(self.name)), 101)
+            self.assertIn("page=2", request.call_args.args[0])
+
+
+if __name__ == "__main__":
+    unittest.main()
