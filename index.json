@@ -18,6 +18,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/hmac",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/hmac",
+      "description": "Pure-Lin SHA-512, SHA-384, HMAC (SHA-256/384/512), constant-time verification, and HKDF key derivation.",
+      "description_zh": "纯 Lin 实现的 SHA-512、SHA-384、HMAC（SHA-256/384/512）消息认证码与 HKDF 密钥派生库。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/router",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/router",
