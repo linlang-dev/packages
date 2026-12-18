@@ -1,14 +1,14 @@
 # Lin static index protocol · lin-sparse-index-v1
 
-[Package index](https://mogud.github.io/lin-index/) · [Publication guide](README.md) · [简体中文](#chinese)
+[Package index](https://linlang-dev.github.io/lin-index/) · [Publication guide](README.md) · [简体中文](#chinese)
 
-The index serves UTF-8 files over HTTPS. Clients can also select a local directory or an HTTP mirror. The registry is selected in order from the dependency's `registry`, the package's `index`, `LIN_INDEX_URL`, and finally `https://mogud.github.io/lin-index`.
+The index serves UTF-8 files over HTTPS. Clients can also select a local directory or an HTTP mirror. The registry is selected in order from the dependency's `registry`, the package's `index`, `LIN_INDEX_URL`, and finally `https://linlang-dev.github.io/lin-index`.
 
 ## Files and identity
 
 - `config.json` contains `format` (`lin-sparse-index-v1`), the download root `dl`, and the source repository `api`.
 - `index.json` contains a UTC `generated` date and a `packages` array for discovery. Each item has `name`, `vers`, `git` and optional display fields `description`, `description_zh` and `license`. The catalog selects the highest stable release. If only prereleases exist, it displays the highest prerelease, which must be requested explicitly.
-- `<owner>/<name>` is the authoritative, append-only JSON Lines history of a package. Both components must match `[a-z0-9][a-z0-9_-]{0,63}` in full. The ID has exactly one slash. A valid example is [lin-community/uuid](https://mogud.github.io/lin-index/lin-community/uuid).
+- `<owner>/<name>` is the authoritative, append-only JSON Lines history of a package. Both components must match `[a-z0-9][a-z0-9_-]{0,63}` in full. The ID has exactly one slash. A valid example is [lin-community/uuid](https://linlang-dev.github.io/lin-index/lin-community/uuid).
 
 ```json
 {"name":"lin-community/uuid","vers":"0.1.0","git":"https://github.com/lin-community/uuid.git","rev":"66d7ccf2b174f5c0b209a2a3dbfe1ee10a0e1cf8","subdir":""}
@@ -51,7 +51,7 @@ A moved or deleted tag or changed identity suspends additions for that package. 
 
 ## 中文协议说明
 
-索引由 UTF-8 静态文件组成。按依赖的 `registry`、包的 `index`、环境变量 `LIN_INDEX_URL`、默认地址 `https://mogud.github.io/lin-index` 的顺序选择索引。支持 HTTPS、HTTP 和本地目录。
+索引由 UTF-8 静态文件组成。按依赖的 `registry`、包的 `index`、环境变量 `LIN_INDEX_URL`、默认地址 `https://linlang-dev.github.io/lin-index` 的顺序选择索引。支持 HTTPS、HTTP 和本地目录。
 
 - `config.json` 记录协议标识、下载根地址和仓库位置。
 - `index.json` 用于搜索与展示，包含生成日期和包列表。默认展示最高稳定版。仅有预发布版时展示最高预发布版，安装时需显式指定。

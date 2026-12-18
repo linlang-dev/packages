@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   sync:
-    if: github.repository == 'mogud/lin-index' && github.ref == 'refs/heads/main'
+    if: github.repository == 'linlang-dev/lin-index' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
