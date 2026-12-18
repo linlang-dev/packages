@@ -82,6 +82,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/msgpack",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/msgpack",
+      "description": "Pure-Lin MessagePack and RFC 8949 CBOR binary serialization codecs with std.json interoperability.",
+      "description_zh": "纯 Lin 实现的 MessagePack 与 RFC 8949 CBOR 二进制序列化编解码及 JSON 互转库。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/progress",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/progress",
