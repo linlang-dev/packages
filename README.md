@@ -10,20 +10,20 @@ These commands are available in Lin 0.12.0-dev. Run them from a project with a `
 
 ```sh
 lin search uuid
-lin info mogud/uuid
-lin add mogud/uuid
+lin info lin-community/uuid
+lin add lin-community/uuid
 lin fetch
 lin update
 lin remove uuid
 ```
 
-`lin add` picks the highest stable release and writes a caret requirement. For an exact version and a different import name, use `lin add mogud/uuid --version 0.1.0 --as ids`. Commit `lin.lock` and ignore `.lin/`. A matching lock lets `lin fetch` skip the registry. Run `lin update` to select newer compatible releases.
+`lin add` picks the highest stable release and writes a caret requirement. For an exact version and a different import name, use `lin add lin-community/uuid --version 0.1.0 --as ids`. Commit `lin.lock` and ignore `.lin/`. A matching lock lets `lin fetch` skip the registry. Run `lin update` to select newer compatible releases.
 
 You can also edit the root dependency table directly and run `lin fetch`.
 
 ```toml
 [dependencies]
-"mogud/uuid" = "0.1.0"
+"lin-community/uuid" = "0.1.0"
 ```
 
 ## Publish a library
@@ -70,20 +70,20 @@ python3 -B .github/index.py sync --dry-run
 
 ```sh
 lin search uuid
-lin info mogud/uuid
-lin add mogud/uuid
+lin info lin-community/uuid
+lin add lin-community/uuid
 lin fetch
 lin update
 lin remove uuid
 ```
 
-`lin add` 默认选择最高稳定版，写入 `^` 兼容约束。需要精确版本和导入别名时，使用 `lin add mogud/uuid --version 0.1.0 --as ids`。将 `lin.lock` 提交到版本库，忽略 `.lin/`。锁定信息匹配时，`lin fetch` 会跳过索引查询。需要在约束内升级时，执行 `lin update`。
+`lin add` 默认选择最高稳定版，写入 `^` 兼容约束。需要精确版本和导入别名时，使用 `lin add lin-community/uuid --version 0.1.0 --as ids`。将 `lin.lock` 提交到版本库，忽略 `.lin/`。锁定信息匹配时，`lin fetch` 会跳过索引查询。需要在约束内升级时，执行 `lin update`。
 
 也可以直接编辑项目根目录下 `lin.toml` 的依赖表，再运行 `lin fetch`。
 
 ```toml
 [dependencies]
-"mogud/uuid" = "0.1.0"
+"lin-community/uuid" = "0.1.0"
 ```
 
 ### 发布与登记

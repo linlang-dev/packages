@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "packages": [
     {
-      "name": "mogud/ansi",
+      "name": "lin-community/ansi",
       "vers": "0.1.0",
-      "git": "https://github.com/mogud/ansi",
+      "git": "https://github.com/lin-community/ansi",
       "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping for Lin.",
       "description_zh": "为终端文本设置 ANSI 颜色和 24 位真彩色，也能移除转义序列。",
       "license": "Apache-2.0"
     },
     {
-      "name": "mogud/dotenv",
+      "name": "lin-community/dotenv",
       "vers": "0.1.0",
-      "git": "https://github.com/mogud/dotenv",
+      "git": "https://github.com/lin-community/dotenv",
       "description": "Lightweight, zero-dependency .env parser and loader for Lin.",
       "description_zh": "解析 .env 文件并加载环境变量，无需第三方依赖。",
       "license": "Apache-2.0"
     },
     {
-      "name": "mogud/semver",
+      "name": "lin-community/semver",
       "vers": "0.1.0",
-      "git": "https://github.com/mogud/semver",
+      "git": "https://github.com/lin-community/semver",
       "description": "Pure-Lin SemVer 2.0.0 parser, comparator, and version constraint matcher.",
       "description_zh": "解析和比较语义版本号，检查版本是否满足指定约束。支持 SemVer 2.0.0。",
       "license": "Apache-2.0"
     },
     {
-      "name": "mogud/uuid",
+      "name": "lin-community/uuid",
       "vers": "0.1.0",
-      "git": "https://github.com/mogud/uuid",
+      "git": "https://github.com/lin-community/uuid",
       "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.",
       "description_zh": "生成和解析 UUID，支持随机的 v4 和按时间排序的 v7，遵循 RFC 9562。",
       "license": "Apache-2.0"

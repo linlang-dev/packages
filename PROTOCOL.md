@@ -8,10 +8,10 @@ The index serves UTF-8 files over HTTPS. Clients can also select a local directo
 
 - `config.json` contains `format` (`lin-sparse-index-v1`), the download root `dl`, and the source repository `api`.
 - `index.json` contains a UTC `generated` date and a `packages` array for discovery. Each item has `name`, `vers`, `git` and optional display fields `description`, `description_zh` and `license`. The catalog selects the highest stable release. If only prereleases exist, it displays the highest prerelease, which must be requested explicitly.
-- `<owner>/<name>` is the authoritative, append-only JSON Lines history of a package. Both components must match `[a-z0-9][a-z0-9_-]{0,63}` in full. The ID has exactly one slash. A valid example is [mogud/uuid](https://mogud.github.io/lin-index/mogud/uuid).
+- `<owner>/<name>` is the authoritative, append-only JSON Lines history of a package. Both components must match `[a-z0-9][a-z0-9_-]{0,63}` in full. The ID has exactly one slash. A valid example is [lin-community/uuid](https://mogud.github.io/lin-index/lin-community/uuid).
 
 ```json
-{"name":"mogud/uuid","vers":"0.1.0","git":"https://github.com/mogud/uuid.git","rev":"66d7ccf2b174f5c0b209a2a3dbfe1ee10a0e1cf8","subdir":""}
+{"name":"lin-community/uuid","vers":"0.1.0","git":"https://github.com/lin-community/uuid.git","rev":"66d7ccf2b174f5c0b209a2a3dbfe1ee10a0e1cf8","subdir":""}
 ```
 
 Each version is unique. `name` matches its path. `vers` is an unprefixed SemVer tag. `rev` is its full 40-character lowercase commit SHA, including for annotated tags. Official records use the canonical GitHub HTTPS clone URL and a root package. Optional display fields may also be stored on each release. Other registries may specify a relative `subdir` within the checkout. A local directory mirror can supply `path` in place of `git` and `rev` for local sources. Path dependencies have no Git pin.
