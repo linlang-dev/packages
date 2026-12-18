@@ -11,7 +11,7 @@ on:
         required: false
 
 concurrency:
-  group: lin-index-sync
+  group: packages-sync
   cancel-in-progress: false
 
 permissions:
@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   sync:
-    if: github.repository == 'linlang-dev/lin-index' && github.ref == 'refs/heads/main'
+    if: github.repository == 'linlang-dev/packages' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:

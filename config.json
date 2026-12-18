@@ -1,5 +1,5 @@
 {
-  "dl": "https://linlang-dev.github.io/lin-index",
-  "api": "https://github.com/linlang-dev/lin-index",
+  "dl": "https://linlang-dev.github.io/packages",
+  "api": "https://github.com/linlang-dev/packages",
   "format": "lin-sparse-index-v1"
 }
