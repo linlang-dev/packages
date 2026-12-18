@@ -1,0 +1,1 @@
+{"name":"lin-community/progress","vers":"0.1.0","git":"https://github.com/lin-community/progress.git","rev":"6f064a4d2f8a5a2a380e4bf2d6f2edc32b1720bc","subdir":"","description":"Zero-dependency terminal progress bars, smooth Unicode bars, throughput/ETA estimators, and CLI spinners for Lin.","description_zh":"零依赖终端进度条、高精度平滑进度渲染、吞吐率/剩余时间估算与加载动画（Spinner）库。","license":"Apache-2.0"}
