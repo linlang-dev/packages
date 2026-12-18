@@ -58,6 +58,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/table",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/table",
+      "description": "Zero-dependency terminal table formatter with ANSI-aware CJK visual width alignment and multiple border styles.",
+      "description_zh": "零依赖终端表格与列对齐排版库，支持 ANSI 颜色序列、中日韩宽字符对齐与多种边框样式。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/ulid",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/ulid",
