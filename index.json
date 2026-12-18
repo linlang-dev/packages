@@ -58,6 +58,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/prometheus",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/prometheus",
+      "description": "Zero-dependency Prometheus text exposition format metrics (Counter, Gauge, Histogram, Summary) and std.http exporter for Lin.",
+      "description_zh": "零依赖 Prometheus 指标收集与文本导出库，支持 Counter、Gauge、Histogram、Summary、多维标签与 std.http 端点导出。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/router",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/router",
