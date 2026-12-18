@@ -1,1 +1,2 @@
 {"name":"lin-community/uuid","vers":"0.1.0","git":"https://github.com/lin-community/uuid.git","rev":"66d7ccf2b174f5c0b209a2a3dbfe1ee10a0e1cf8","subdir":""}
+{"name":"lin-community/uuid","vers":"0.1.1","git":"https://github.com/lin-community/uuid.git","rev":"4587e5ad0e7def6c27b59e085e40441090889b45","subdir":"","description":"Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.","description_zh":"纯 Lin RFC 9562 UUID v4/v7 生成与解析器。","license":"Apache-2.0"}

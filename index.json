@@ -3,34 +3,34 @@
   "packages": [
     {
       "name": "lin-community/ansi",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/ansi",
-      "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping for Lin.",
-      "description_zh": "为终端文本设置 ANSI 颜色和 24 位真彩色，也能移除转义序列。",
+      "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping.",
+      "description_zh": "零依赖 ANSI 终端颜色、24 位真彩色与转义序列剥离。",
       "license": "Apache-2.0"
     },
     {
       "name": "lin-community/dotenv",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/dotenv",
-      "description": "Lightweight, zero-dependency .env parser and loader for Lin.",
-      "description_zh": "解析 .env 文件并加载环境变量，无需第三方依赖。",
+      "description": "Lightweight, zero-dependency .env file parser and environment loader.",
+      "description_zh": "轻量零依赖 .env 文件解析与环境变量加载器。",
       "license": "Apache-2.0"
     },
     {
       "name": "lin-community/semver",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/semver",
       "description": "Pure-Lin SemVer 2.0.0 parser, comparator, and version constraint matcher.",
-      "description_zh": "解析和比较语义版本号，检查版本是否满足指定约束。支持 SemVer 2.0.0。",
+      "description_zh": "纯 Lin SemVer 2.0.0 解析、比较与版本约束匹配。",
       "license": "Apache-2.0"
     },
     {
       "name": "lin-community/uuid",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/uuid",
       "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.",
-      "description_zh": "生成和解析 UUID，支持随机的 v4 和按时间排序的 v7，遵循 RFC 9562。",
+      "description_zh": "纯 Lin RFC 9562 UUID v4/v7 生成与解析器。",
       "license": "Apache-2.0"
     }
   ]

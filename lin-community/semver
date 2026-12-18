@@ -1,1 +1,2 @@
 {"name":"lin-community/semver","vers":"0.1.0","git":"https://github.com/lin-community/semver.git","rev":"5501657ed4ea8cb9c12ba5e05e7e789e231f43c7","subdir":""}
+{"name":"lin-community/semver","vers":"0.1.1","git":"https://github.com/lin-community/semver.git","rev":"948e96d05836ef286d3f8a99ffc146d1b42a1ea4","subdir":"","description":"Pure-Lin SemVer 2.0.0 parser, comparator, and version constraint matcher.","description_zh":"纯 Lin SemVer 2.0.0 解析、比较与版本约束匹配。","license":"Apache-2.0"}
