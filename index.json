@@ -74,6 +74,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/toml",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/toml",
+      "description": "Pure-Lin TOML v1.0 parser, document AST, path query helpers, and deterministic serializer.",
+      "description_zh": "纯 Lin 实现的 TOML v1.0 解析器、文档树查询与确定性序列化库。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/ulid",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/ulid",
