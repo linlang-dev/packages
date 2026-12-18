@@ -6,6 +6,10 @@
     "description_zh": "为终端文本设置 ANSI 颜色和 24 位真彩色，也能移除转义序列。",
     "license": "Apache-2.0"
   },
+  "lin-community/csv": {
+    "repository_id": 1501793650,
+    "owner_id": 370594606
+  },
   "lin-community/dotenv": {
     "repository_id": 1495289548,
     "owner_id": 370594606,
