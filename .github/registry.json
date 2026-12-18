@@ -17,6 +17,10 @@
     "description_zh": "解析 .env 文件并加载环境变量，无需第三方依赖。",
     "license": "Apache-2.0"
   },
+  "lin-community/glob": {
+    "repository_id": 1501809718,
+    "owner_id": 370594606
+  },
   "lin-community/hmac": {
     "repository_id": 1501759222,
     "owner_id": 370594606
