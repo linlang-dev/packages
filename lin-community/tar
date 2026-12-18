@@ -1,0 +1,1 @@
+{"name":"lin-community/tar","vers":"0.1.0","git":"https://github.com/lin-community/tar.git","rev":"9e564955552d2c9c6013069fc1efe2663b24298f","subdir":"","description":"Pure-Lin POSIX ustar and GNU/PAX-compatible tar archive reader, writer, and safe filesystem extractor.","description_zh":"纯 Lin 实现的 POSIX ustar 兼容 tar 归档读写、长路径扩展与安全目录解压库。","license":"Apache-2.0"}
