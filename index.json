@@ -26,6 +26,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/url",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/url",
+      "description": "Pure-Lin RFC 3986 URL, query string, percent-encoding, and form-urlencoded parser and builder.",
+      "description_zh": "纯 Lin 实现的 RFC 3986 URL、Query 参数、百分号编解码与表单解析库。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/uuid",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/uuid",
