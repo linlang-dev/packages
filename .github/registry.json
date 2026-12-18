@@ -74,5 +74,9 @@
     "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.",
     "description_zh": "生成和解析 UUID，支持随机的 v4 和按时间排序的 v7，遵循 RFC 9562。",
     "license": "Apache-2.0"
+  },
+  "lin-community/vecmath": {
+    "repository_id": 1501891643,
+    "owner_id": 370594606
   }
 }

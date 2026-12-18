@@ -128,6 +128,14 @@
       "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.",
       "description_zh": "纯 Lin RFC 9562 UUID v4/v7 生成与解析器。",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "lin-community/vecmath",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/vecmath",
+      "description": "Pure-Lin 2D/3D/4D vectors, 3x3 and 4x4 transformation matrices, quaternions, and AABB geometry math.",
+      "description_zh": "纯 Lin 实现的 2D/3D/4D 向量、3x3/4x4 变换矩阵、四元数与包围盒几何数学库。",
+      "license": "Apache-2.0"
     }
   ]
 }
