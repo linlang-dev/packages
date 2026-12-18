@@ -18,6 +18,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/router",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/router",
+      "description": "Lightweight, zero-dependency HTTP router and middleware chain for Lin std.http.",
+      "description_zh": "面向 Lin std.http 的零依赖 HTTP 路由器与中间件库，支持路径参数、通配符与路由分组。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/semver",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/semver",
