@@ -14,7 +14,7 @@ The index serves UTF-8 files over HTTPS. Clients can also select a local directo
 {"name":"lin-community/uuid","vers":"0.1.0","git":"https://github.com/lin-community/uuid.git","rev":"66d7ccf2b174f5c0b209a2a3dbfe1ee10a0e1cf8","subdir":""}
 ```
 
-Each version is unique. `name` matches its path. `vers` is an unprefixed SemVer tag. `rev` is its full 40-character lowercase commit SHA, including for annotated tags. Official records use the canonical GitHub HTTPS clone URL and a root package. Optional display fields may also be stored on each release. Other registries may specify a relative `subdir` within the checkout. A local directory mirror can supply `path` in place of `git` and `rev` for local sources. Path dependencies have no Git pin.
+Each version is unique. `name` matches its path. `vers` is an unprefixed SemVer tag. `rev` is its full 40-character lowercase commit SHA, including for annotated tags. Official records use the canonical GitHub HTTPS clone URL and a root package. Optional display fields may also be stored on each release. An optional `deps` array may record the release's public dependencies (`{"name","pkg","req"}` plus optional `"target"`) so clients can solve transitive version graphs before checking out Git repositories. Other registries may specify a relative `subdir` within the checkout. A local directory mirror can supply `path` in place of `git` and `rev` for local sources. Path dependencies have no Git pin.
 
 ## Selecting a version
 
@@ -27,6 +27,8 @@ Match against all records and pick the highest [SemVer precedence](https://semve
 | `^0.2.3` | `>=0.2.3` and `<0.3.0` |
 | `^0.0.3` | `0.0.3` |
 | `~1.2.3` | `>=1.2.3` and `<1.3.0` |
+| `>=1.2.0, <2.0.0, !=1.3.0` | Compound AND range with exclusions (`>=`, `<=`, `>`, `<`, `=`, `!=`) |
+| `^1.0.0 \|\| ^2.0.0` | OR union across major versions |
 | `*` | All stable releases |
 
 Prereleases match an exact prerelease tag or a range whose lower bound is a prerelease of the same major, minor and patch. A range starting at `1.2.3-rc.1` may select `1.2.3-rc.2` or a stable release in range. It excludes `1.2.4-rc.1`. The string `latest` is invalid.
@@ -55,7 +57,7 @@ A moved or deleted tag or changed identity suspends additions for that package. 
 
 - `config.json` 记录协议标识、下载根地址和仓库位置。
 - `index.json` 用于搜索与展示，包含生成日期和包列表。默认展示最高稳定版。仅有预发布版时展示最高预发布版，安装时需显式指定。
-- `owner/name` 保存只追加的 JSONL 版本记录。两个名称分别完整匹配 `[a-z0-9][a-z0-9_-]{0,63}`。每行的 `name` 必须等于文件路径，`vers` 必须唯一且符合 SemVer，不加 `v` 前缀。官方索引的 `git` 指向同名 GitHub 仓库，`rev` 固定到 40 位小写提交哈希，`subdir` 为空。可选展示字段包括 `description`、`description_zh` 和 `license`。自建索引可以指定仓库内的相对子目录，本地目录镜像还可单独使用 `path` 指向本地源码。
+- `owner/name` 保存只追加的 JSONL 版本记录。两个名称分别完整匹配 `[a-z0-9][a-z0-9_-]{0,63}`。每行的 `name` 必须等于文件路径，`vers` 必须唯一且符合 SemVer，不加 `v` 前缀。官方索引的 `git` 指向同名 GitHub 仓库，`rev` 固定到 40 位小写提交哈希，`subdir` 为空。可选展示字段包括 `description`、`description_zh` 和 `license`；可选 `deps` 数组记录该版本的公共依赖（`{"name","pkg","req"}` 及可选 `"target"`），供客户端在检出 Git 仓库前完成传递依赖回溯求解。自建索引可以指定仓库内的相对子目录，本地目录镜像还可单独使用 `path` 指向本地源码。
 
 选择版本时使用上表中的规则，按 SemVer 优先级选择最高匹配版本，不依赖记录顺序。同优先级时选择完整标签字典序最小的一项。精确版本包括构建元数据。预发布版只匹配显式的精确标签，或下界含预发布标识且主、次、补丁号相同的区间。`*` 只选择稳定版，不接受 `latest`。
 

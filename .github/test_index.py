@@ -135,12 +135,34 @@ class IndexTest(unittest.TestCase):
         _, versions = index.load_index(self.root)
         doc = '[package]\nname = "app"\nversion = "1.0.0"\n[target.linux.dependencies]\n'
         valid = doc + 'lib = { pkg = "alice/demo", version = "^0.1.0" }'
-        self.assertEqual(index.manifest_metadata(valid, "bob/app", "1.0.0", versions), {})
+        self.assertEqual(index.manifest_metadata(valid, "bob/app", "1.0.0", versions), {
+            "deps": [{"name": "lib", "pkg": "alice/demo", "req": "^0.1.0", "target": "linux"}]
+        })
         for invalid in ['"alice/demo" = "^0.2.0"', '"alice/demo" = "latest"',
                         'lib = { git = "https://github.com/alice/demo" }',
                         'lib = { pkg = "alice/demo", version = "*", registry = "mirror" }']:
             with self.subTest(invalid=invalid), self.assertRaises(index.Invalid):
                 index.manifest_metadata(doc + invalid, "bob/app", "1.0.0", versions)
+
+    def test_sync_records_deps_in_jsonl_not_catalog(self):
+        self.register()
+        app_api = Fixture()
+        app_api.repository_id = 200
+        app_api.release(
+            "1.0.0",
+            '[dependencies]\n"alice/demo" = ">=0.1.0, !=0.2.0, <1.0.0"\n',
+            name="app",
+        )
+        self.assertEqual(index.sync(self.root, app_api, "bob/app"), [], self.log.getvalue())
+        row = json.loads((self.root / "bob/app").read_text("utf-8").splitlines()[0])
+        self.assertEqual(row["deps"], [{"name": "demo", "pkg": "alice/demo", "req": ">=0.1.0, !=0.2.0, <1.0.0"}])
+        catalog_pkgs = json.loads((self.root / "index.json").read_text("utf-8"))["packages"]
+        for item in catalog_pkgs:
+            self.assertNotIn("deps", item)
+        index.verify(self.root)
+        bad_row = dict(row, deps=[{"name": "std", "pkg": "alice/demo", "req": "^0.1.0"}])
+        with self.assertRaises(index.Invalid):
+            index.validate_record("bob/app", bad_row)
 
     def test_catalog_and_pr_integrity(self):
         self.register()
@@ -163,8 +185,16 @@ class IndexTest(unittest.TestCase):
             ("0.2.0", "^0.1.1", False), ("1.3.0", "~1.2.0", False),
             ("1.2.3-rc.2", "^1.2.3-rc.1", True), ("1.2.4-rc.1", "^1.2.3-rc.1", False),
             ("1.2.0-rc.1", "*", False), ("1.2.0+xyz", "1.2.0", False),
+            ("1.2.0", ">=1.2.0, <1.5.0", True), ("1.5.0", ">=1.2.0, <1.5.0", False),
+            ("1.2.3", "^1.0.0, !=1.2.4", True), ("1.2.4", "^1.0.0, !=1.2.4", False),
+            ("1.4.0", "^1.0.0 || ^2.0.0", True), ("2.1.0", "^1.0.0 || ^2.0.0", True),
+            ("3.0.0", "^1.0.0 || ^2.0.0", False), ("1.2.3", "=1.2.3", True),
+            ("1.3.0-alpha.1", ">=1.2.0, <1.5.0", False),
         ]:
             self.assertEqual(index.matches(tag, req), result, (tag, req))
+        for bad_req in (">=1.2.0,", ",>=1.2.0", "^1.0.0 ||", "|| ^1.0.0", "==1.0.0", "latest"):
+            with self.assertRaises(index.Invalid):
+                index.matches("1.2.0", bad_req)
 
     def test_github_pagination_and_release_names(self):
         api = index.GitHub()

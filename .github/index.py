@@ -48,19 +48,72 @@ def version_key(tag):
     return core, pre is None, tuple(parts)
 
 
+def _parse_clause(clause):
+    require(isinstance(clause, str) and clause == clause.strip() and clause, "invalid requirement")
+    if clause == "*":
+        return ("*", None, None)
+    for op in (">=", "<=", "!=", "^", "~", ">", "<", "="):
+        if clause.startswith(op):
+            ver = clause[len(op):].strip()
+            require(ver and ver == clause[len(op):], "invalid requirement")
+            return (op, ver, version_key(ver))
+    return ("=", clause, version_key(clause))
+
+
+def validate_requirement(req):
+    require(isinstance(req, str) and req.strip(), "invalid requirement")
+    groups = []
+    for raw_group in req.split("||"):
+        group = raw_group.strip()
+        require(group, "invalid requirement")
+        clauses = []
+        for raw_clause in group.split(","):
+            clause = raw_clause.strip()
+            require(clause, "invalid requirement")
+            clauses.append(_parse_clause(clause))
+        groups.append(clauses)
+    return groups
+
+
+def _matches_clause(tag, key, op, ver, bound):
+    if op == "*":
+        return key[1]
+    if op == "=":
+        return tag == ver
+    if op == "!=":
+        return tag != ver if "+" in ver else key != bound
+    if not key[1] and (bound[1] or key[0] != bound[0]):
+        return False
+    if op in ("^", "~"):
+        if key < bound:
+            return False
+        major, minor, _ = bound[0]
+        prefix = 2 if op == "~" else 1 if major[1] != "0" else 2 if minor[1] != "0" else 3
+        return key[0][:prefix] == bound[0][:prefix]
+    if op == ">=":
+        return key >= bound
+    if op == "<=":
+        return key <= bound
+    if op == ">":
+        return key > bound
+    if op == "<":
+        return key < bound
+    return False
+
+
 def matches(tag, req):
     key = version_key(tag)
-    if req == "*":
-        return key[1]
-    if not req.startswith(("^", "~")):
-        version_key(req)
-        return tag == req
-    floor = version_key(req[1:])
-    if key < floor or not key[1] and (floor[1] or key[0] != floor[0]):
-        return False
-    major, minor, _ = floor[0]
-    prefix = 2 if req[0] == "~" else 1 if major[1] != "0" else 2 if minor[1] != "0" else 3
-    return key[0][:prefix] == floor[0][:prefix]
+    groups = validate_requirement(req)
+    for clauses in groups:
+        if all(_matches_clause(tag, key, op, ver, bound) for op, ver, bound in clauses):
+            if not key[1]:
+                # Prerelease tag only matches an AND group that explicitly references a prerelease
+                # with the same major.minor.patch.
+                if not any(bound is not None and not bound[1] and bound[0] == key[0]
+                           for op, _, bound in clauses if op != "!="):
+                    continue
+            return True
+    return False
 
 
 def metadata(source):
@@ -75,9 +128,10 @@ def metadata(source):
     return fields
 
 
-def validate_deps(deps, versions, name):
+def validate_deps(deps, versions, name, target=""):
     require(isinstance(deps, dict), "invalid dependencies")
     names = set()
+    records = []
     for key, spec in deps.items():
         alias = key.split("/")[-1]
         require(ALIAS.fullmatch(alias) and alias not in names and alias not in {"core", "std"},
@@ -92,6 +146,11 @@ def validate_deps(deps, versions, name):
             req = spec.get("version")
         require(isinstance(package, str) and package != name and package in versions and isinstance(req, str)
                 and any(matches(tag, req) for tag in versions[package]), "unresolved public dependency")
+        entry = {"name": alias, "pkg": package, "req": req}
+        if target:
+            entry["target"] = target
+        records.append(entry)
+    return records
 
 
 def manifest_metadata(text, name, tag, versions):
@@ -104,27 +163,49 @@ def manifest_metadata(text, name, tag, versions):
             and (entry == "." or all(x not in {"", ".", "..", ".git"} for x in entry.split("/"))),
             "entry must be inside the repository")
     require("index" not in package, "custom index in public package")
-    validate_deps(doc.get("dependencies", {}), versions, name)
+    collected_deps = validate_deps(doc.get("dependencies", {}), versions, name)
     targets = doc.get("target", {})
     require(isinstance(targets, dict), "invalid targets")
-    for target in targets.values():
-        require(isinstance(target, dict), "invalid target")
+    for target_name, target in targets.items():
+        require(isinstance(target_name, str) and target_name and target_name.isprintable()
+                and isinstance(target, dict), "invalid target")
         for section in ("dependencies", "deps"):
-            validate_deps(target.get(section, {}), versions, name)
-    return metadata(package)
+            collected_deps.extend(validate_deps(target.get(section, {}), versions, name, target_name))
+    fields = metadata(package)
+    if collected_deps:
+        fields["deps"] = collected_deps
+    return fields
 
 
 def source(name):
     return f"https://github.com/{name}"
 
 
+def validate_record_deps(name, deps):
+    require(isinstance(deps, list), f"{name}: invalid deps")
+    for item in deps:
+        require(isinstance(item, dict) and set(item) <= {"name", "pkg", "req", "target"}
+                and {"name", "pkg", "req"} <= set(item), f"{name}: invalid dep entry")
+        alias, pkg, req = item["name"], item["pkg"], item["req"]
+        require(isinstance(alias, str) and ALIAS.fullmatch(alias) and alias not in {"core", "std"},
+                f"{name}: invalid dep alias")
+        require(isinstance(pkg, str) and NAME.fullmatch(pkg) and pkg != name,
+                f"{name}: invalid dep package")
+        validate_requirement(req)
+        if "target" in item:
+            tgt = item["target"]
+            require(isinstance(tgt, str) and tgt and tgt.isprintable(), f"{name}: invalid dep target")
+
+
 def validate_record(name, row):
-    require(isinstance(row, dict) and set(row) <= {"name", "vers", "git", "rev", "subdir", *METADATA}
+    require(isinstance(row, dict) and set(row) <= {"name", "vers", "git", "rev", "subdir", "deps", *METADATA}
             and row.get("name") == name and row.get("git") == source(name) + ".git"
             and row.get("subdir", "") == "" and isinstance(row.get("rev"), str)
             and SHA.fullmatch(row["rev"]), f"{name}: invalid source or commit")
     version_key(row.get("vers"))
     metadata(row)
+    if "deps" in row:
+        validate_record_deps(name, row["deps"])
 
 
 def load_index(root):
