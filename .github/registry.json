@@ -114,5 +114,9 @@
   "lin-community/yaml": {
     "repository_id": 1501891949,
     "owner_id": 370594606
+  },
+  "lin-community/zip": {
+    "repository_id": 1503436227,
+    "owner_id": 370594606
   }
 }
