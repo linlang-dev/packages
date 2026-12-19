@@ -54,8 +54,9 @@ def _parse_clause(clause):
         return ("*", None, None)
     for op in (">=", "<=", "!=", "^", "~", ">", "<", "="):
         if clause.startswith(op):
-            ver = clause[len(op):].strip()
-            require(ver and ver == clause[len(op):], "invalid requirement")
+            rest = clause[len(op):]
+            ver = rest.strip() if op not in ("^", "~") else rest
+            require(ver, "invalid requirement")
             return (op, ver, version_key(ver))
     return ("=", clause, version_key(clause))
 
