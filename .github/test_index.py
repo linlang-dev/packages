@@ -133,11 +133,13 @@ class IndexTest(unittest.TestCase):
     def test_public_dependencies_and_unknown_targets(self):
         self.register()
         _, versions = index.load_index(self.root)
-        doc = '[package]\nname = "app"\nversion = "1.0.0"\n[target.linux.dependencies]\n'
+        doc = '[package]\nname = "app"\nversion = "1.0.0"\nlin = ">=0.17.0"\n[target.linux.dependencies]\n'
         valid = doc + 'lib = { pkg = "alice/demo", version = "^0.1.0" }'
         self.assertEqual(index.manifest_metadata(valid, "bob/app", "1.0.0", versions), {
             "deps": [{"name": "lib", "pkg": "alice/demo", "req": "^0.1.0", "target": "linux"}]
         })
+        with self.assertRaises(index.Invalid):
+            index.manifest_metadata('[package]\nname = "app"\nversion = "1.0.0"\nlin = "latest"\n', "bob/app", "1.0.0", versions)
         for invalid in ['"alice/demo" = "^0.2.0"', '"alice/demo" = "latest"',
                         'lib = { git = "https://github.com/alice/demo" }',
                         'lib = { pkg = "alice/demo", version = "*", registry = "mirror" }']:

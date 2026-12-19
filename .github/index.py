@@ -164,6 +164,10 @@ def manifest_metadata(text, name, tag, versions):
             and (entry == "." or all(x not in {"", ".", "..", ".git"} for x in entry.split("/"))),
             "entry must be inside the repository")
     require("index" not in package, "custom index in public package")
+    if "lin" in package:
+        lin_req = package["lin"]
+        require(isinstance(lin_req, str) and lin_req.strip(), "invalid package.lin requirement")
+        validate_requirement(lin_req)
     collected_deps = validate_deps(doc.get("dependencies", {}), versions, name)
     targets = doc.get("target", {})
     require(isinstance(targets, dict), "invalid targets")
