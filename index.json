@@ -122,6 +122,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/redis",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/redis",
+      "description": "Pure-Lin RESP2/RESP3 Redis client library built on std.net with streaming codec and command wrappers.",
+      "description_zh": "基于 std.net 的纯 Lin RESP2/RESP3 Redis 客户端库，支持流式编解码与常用命令封装。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/router",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/router",

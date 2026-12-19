@@ -65,6 +65,10 @@
     "repository_id": 1501803501,
     "owner_id": 370594606
   },
+  "lin-community/redis": {
+    "repository_id": 1503436439,
+    "owner_id": 370594606
+  },
   "lin-community/router": {
     "repository_id": 1501759138,
     "owner_id": 370594606
