@@ -1,2 +1,2 @@
-{"name":"lin-community/dotenv","vers":"0.1.0","git":"https://github.com/lin-community/dotenv.git","rev":"e26a3fda4729baa69cb6c0e133c101e2ebca385f","subdir":""}
-{"name":"lin-community/dotenv","vers":"0.1.1","git":"https://github.com/lin-community/dotenv.git","rev":"60e1c4234ef4d16c5952efedcf9bd23f9d743c61","subdir":"","description":"Lightweight, zero-dependency .env file parser and environment loader.","description_zh":"轻量零依赖 .env 文件解析与环境变量加载器。","license":"Apache-2.0"}
+{"name":"lin-community/dotenv","vers":"0.1.0","git":"https://github.com/lin-community/dotenv.git","rev":"e26a3fda4729baa69cb6c0e133c101e2ebca385f","subdir":"","pure":true}
+{"name":"lin-community/dotenv","vers":"0.1.1","git":"https://github.com/lin-community/dotenv.git","rev":"60e1c4234ef4d16c5952efedcf9bd23f9d743c61","subdir":"","description":"Lightweight, zero-dependency .env file parser and environment loader.","description_zh":"轻量零依赖 .env 文件解析与环境变量加载器。","license":"Apache-2.0","pure":true}

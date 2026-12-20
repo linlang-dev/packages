@@ -2,6 +2,7 @@ import contextlib
 import io
 import json
 from pathlib import Path
+import tarfile
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -206,6 +207,53 @@ class IndexTest(unittest.TestCase):
         with patch.object(api, "read", side_effect=[page, tail]) as request:
             self.assertEqual(len(api.tags(self.name)), 101)
             self.assertIn("page=2", request.call_args.args[0])
+
+    @staticmethod
+    def make_tarball(files):
+        buf = io.BytesIO()
+        with tarfile.open(fileobj=buf, mode="w:gz") as tf:
+            for rel, content in files.items():
+                data = content.encode("utf-8")
+                info = tarfile.TarInfo(name=f"repo-abc/{rel}")
+                info.size = len(data)
+                tf.addfile(info, io.BytesIO(data))
+        return buf.getvalue()
+
+    def test_pure_detection_and_transitive_deps(self):
+        # Comments and string literals mentioning FFI do not disqualify pure packages
+        pure_src = (
+            '// import std.ffi\n'
+            '/* @Extern("c_fn") /* nested @Link("z") */ */\n'
+            'pub fun Greet() -> String { "import std.ffi @Extern @Link" }\n'
+        )
+        self.assertFalse(index.source_uses_ffi(pure_src))
+        self.assertTrue(index.source_uses_ffi('import std.ffi\npub fun F() {}'))
+        self.assertTrue(index.source_uses_ffi('@Extern("puts")\nfun puts()'))
+        self.assertTrue(index.source_uses_ffi('@Link("sqlite3")\npub fun Open() {}'))
+
+        # *_test.lin using std.ffi does not disqualify pure library
+        pure_tar = self.make_tarball({
+            "src/lib.lin": pure_src,
+            "src/lib_test.lin": "import std.ffi\n@Test fun T() {}",
+        })
+        self.assertTrue(index.archive_is_pure(pure_tar, "src"))
+
+        ffi_tar = self.make_tarball({
+            "src/lib.lin": "import std.ffi\npub fun Open() {}",
+        })
+        self.assertFalse(index.archive_is_pure(ffi_tar, "src"))
+
+        # Empty entry (no .lin files) is not pure
+        empty_tar = self.make_tarball({"README.md": "# hi"})
+        self.assertFalse(index.archive_is_pure(empty_tar, "src"))
+
+        # Transitive dep purity
+        versions = {
+            "alice/purelib": {"0.1.0": {"pure": True}},
+            "alice/ffilib": {"0.1.0": {}},
+        }
+        self.assertTrue(index.deps_are_pure([{"pkg": "alice/purelib", "req": "^0.1.0"}], versions))
+        self.assertFalse(index.deps_are_pure([{"pkg": "alice/ffilib", "req": "^0.1.0"}], versions))
 
 
 if __name__ == "__main__":

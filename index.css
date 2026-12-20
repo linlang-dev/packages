@@ -150,11 +150,41 @@ kbd { background: var(--panel); padding: 0 9px; border: 1px solid var(--border);
 
 /* Results */
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(315px, 30%); gap: 6%; align-items: start; }
-.list-header, .list-header h2, .dialog-header, .versions, .snippet, .version {
+.list-header, .list-header h2, .list-controls, .dialog-header, .versions, .snippet, .version {
   display: flex;
   align-items: center;
   gap: 10px;
 }
+.list-controls { flex-wrap: wrap; justify-content: flex-end; }
+.filter-pill {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--secondary);
+  transition: border-color .15s, background .15s, color .15s;
+}
+.filter-pill:hover { border-color: var(--green); color: var(--green); }
+.filter-pill[aria-pressed="true"] {
+  border-color: var(--green);
+  color: var(--green);
+  background: color-mix(in srgb, var(--green) 12%, var(--surface));
+}
+.pure-tag {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 8px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font: 600 11px/1.55 var(--mono);
+  letter-spacing: .01em;
+  color: var(--green);
+  background: color-mix(in srgb, var(--green) 12%, var(--bg));
+  border: 1px solid color-mix(in srgb, var(--green) 32%, transparent);
+}
+#pureBadge { margin-left: 0; font-size: 12px; padding: 2px 9px; }
 .list-header, .dialog-header, .snippet { justify-content: space-between; }
 .list-header { padding-bottom: 19px; border-bottom: 1px solid var(--border); }
 #count {

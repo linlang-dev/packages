@@ -74,7 +74,10 @@
       <section aria-labelledby="resultsTitle">
         <div class="list-header">
           <h2 id="resultsTitle" aria-live="polite"><span id="label">全部包</span> <span id="count" hidden></span></h2>
-          <small id="updated" hidden><span data-en="Updated">更新于</span> <time></time></small>
+          <div class="list-controls">
+            <button id="pureFilter" class="filter-pill" type="button" aria-pressed="false" data-en="Pure Lin">纯 Lin</button>
+            <small id="updated" hidden><span data-en="Updated">更新于</span> <time></time></small>
+          </div>
         </div>
         <div id="packages" aria-busy="true"></div>
         <div id="notice" role="status">
@@ -126,7 +129,7 @@
     <article>
       <div class="badge"><svg class="icon" aria-hidden="true"><use href="#box"/></svg></div>
       <div class="summary">
-        <h3><a class="package-link"><span class="owner"></span><strong></strong></a></h3>
+        <h3><a class="package-link"><span class="owner"></span><strong></strong></a><span class="pure-tag" hidden>Pure</span></h3>
         <p></p>
         <button class="snippet" data-copy>
           <code></code><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
@@ -145,6 +148,7 @@
     <div class="links">
       <a id="repo" class="more" target="_blank" rel="noopener"><span data-en="Source">源代码</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
       <a id="issues" class="more" target="_blank" rel="noopener" data-en="Issues">反馈问题</a>
+      <span id="pureBadge" class="pure-tag" hidden>Pure Lin</span>
       <span id="license" hidden></span>
       <a id="raw" class="more" target="_blank" rel="noopener">JSONL <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
       <button id="shareLink" class="more" data-copy><span data-en="Copy link">复制链接</span><svg class="icon" aria-hidden="true"><use href="#share"/></svg></button>

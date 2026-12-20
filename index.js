@@ -1,6 +1,7 @@
 const byId = id => document.getElementById(id);
 const root = document.documentElement;
 const query = byId("query");
+const pureFilter = byId("pureFilter");
 const list = byId("packages");
 const details = byId("details");
 const menu = byId("menu");
@@ -40,6 +41,7 @@ function dependency(pkg) {
   return alias ? `${alias} = { pkg = ${key}, version = ${version} }` : `${key} = ${version}`;
 }
 let catalog;
+let pureOnly = params.get("pure") === "1";
 let failed = false;
 let request;
 let toastTimer;
@@ -60,6 +62,8 @@ function translate() {
   }
   query.placeholder = t("搜索包名、仓库所有者或关键词", "Package, owner or keyword");
   query.setAttribute("aria-label", query.placeholder);
+  pureFilter.title = t("仅显示无 FFI 的纯 Lin 包", "Show pure-Lin packages without FFI only");
+  pureFilter.setAttribute("aria-pressed", String(pureOnly));
   menu.setAttribute("aria-label", t("导航菜单", "Navigation menu"));
   byId("language").setAttribute("aria-label", t("Switch to English", "切换至中文"));
   for (const button of document.querySelectorAll(".close")) button.setAttribute("aria-label", t("关闭", "Close"));
@@ -130,6 +134,8 @@ function updateQuery() {
   const url = new URL(location.href);
   if (query.value.trim()) url.searchParams.set("q", query.value.trim());
   else url.searchParams.delete("q");
+  if (pureOnly) url.searchParams.set("pure", "1");
+  else url.searchParams.delete("pure");
   if (params.has("lang")) url.searchParams.set("lang", language);
   history.replaceState(null, "", url);
 }
@@ -138,8 +144,16 @@ query.addEventListener("input", () => {
   updateQuery();
   renderList();
 });
+pureFilter.addEventListener("click", () => {
+  pureOnly = !pureOnly;
+  pureFilter.setAttribute("aria-pressed", String(pureOnly));
+  updateQuery();
+  renderList();
+});
 byId("clear").addEventListener("click", () => {
   query.value = "";
+  pureOnly = false;
+  pureFilter.setAttribute("aria-pressed", "false");
   updateQuery();
   renderList();
   query.focus();
@@ -166,6 +180,9 @@ function renderPackage(pkg) {
   row.querySelector(".badge").dataset.color = (hash >> 7) & 3;
   row.querySelector(".owner").textContent = owner + "/";
   row.querySelector("strong").textContent = name;
+  const pureTag = row.querySelector(".pure-tag");
+  pureTag.hidden = !pkg.pure;
+  if (pkg.pure) pureTag.title = t("纯 Lin（无 FFI 依赖）", "Pure Lin (no FFI)");
   for (const link of row.querySelectorAll("a")) {
     link.href = "#" + pkg.name;
     link.setAttribute("aria-haspopup", "dialog");
@@ -181,14 +198,14 @@ function renderPackage(pkg) {
 
 function renderList() {
   const terms = query.value.toLowerCase().split(/\s+/).filter(Boolean);
-  const matches = catalog?.filter(pkg => terms.every(term => pkg.search.includes(term))) ?? [];
-  byId("label").textContent = terms.length ? t("搜索结果", "Results") : t("全部包", "All packages");
+  const matches = catalog?.filter(pkg => (!pureOnly || pkg.pure) && terms.every(term => pkg.search.includes(term))) ?? [];
+  byId("label").textContent = (terms.length || pureOnly) ? t("搜索结果", "Results") : t("全部包", "All packages");
   byId("count").hidden = !catalog;
   byId("count").textContent = matches.length;
   list.replaceChildren(...matches.map(renderPackage));
   notice.hidden = matches.length > 0;
   byId("retry").hidden = !failed;
-  byId("clear").hidden = !catalog?.length || !terms.length;
+  byId("clear").hidden = !catalog?.length || (!terms.length && !pureOnly);
   if (!notice.hidden) {
     let message = t("正在加载包索引…", "Loading packages…");
     if (failed) message = t("暂时无法加载包索引。", "Could not load the catalog.");
@@ -219,7 +236,7 @@ async function loadCatalog() {
     const validName = /^[a-z0-9][a-z0-9_-]{0,63}\/[a-z0-9][a-z0-9_-]{0,63}$/;
     catalog = data.packages.map(pkg => {
       if (!validName.test(pkg.name) || !pkg.vers) throw new Error("Invalid package record");
-      return { ...pkg, search: [pkg.name, pkg.description, pkg.description_zh, pkg.license].join(" ").toLowerCase() };
+      return { ...pkg, search: [pkg.name, pkg.description, pkg.description_zh, pkg.license, pkg.pure ? "pure" : ""].join(" ").toLowerCase() };
     }).sort((a, b) => a.name.localeCompare(b.name));
     if (data.generated) {
       byId("updated").hidden = false;
@@ -273,6 +290,9 @@ async function openPackage() {
     byId("repo").href = repo;
     byId("issues").href = repo + "/issues";
   }
+  const pureBadge = byId("pureBadge");
+  pureBadge.hidden = !pkg.pure;
+  if (pkg.pure) pureBadge.title = t("纯 Lin（无 FFI 依赖）", "Pure Lin (no FFI)");
   byId("license").hidden = !pkg.license;
   byId("license").textContent = pkg.license ?? "";
   byId("retryVersions").hidden = true;
