@@ -337,6 +337,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/pqc",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/pqc",
+      "description": "Pure-Lin Post-Quantum Cryptography: FIPS 202 (SHA-3, SHAKE), FIPS 203 (ML-KEM-512/768/1024), and FIPS 204 (ML-DSA-44/65/87).",
+      "description_zh": "纯 Lin 实现的后量子密码库：FIPS 202（SHA-3、SHAKE）、FIPS 203（ML-KEM-512/768/1024）与 FIPS 204（ML-DSA-44/65/87）。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/progress",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/progress",
