@@ -2,6 +2,11 @@
   "generated": "2026-12-20",
   "packages": [
     {
+      "name": "izouxv/lin-tls",
+      "vers": "0.1.1",
+      "git": "https://github.com/izouxv/lin-tls"
+    },
+    {
       "name": "lin-community/ansi",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/ansi",
