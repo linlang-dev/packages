@@ -122,6 +122,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/nats",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/nats",
+      "description": "Pure-Lin NATS text protocol client library built on std.net with decoupled streaming codec and header support.",
+      "description_zh": "基于 std.net 的纯 Lin NATS 文本协议客户端库，提供解耦的流式编解码器与消息头支持。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/png",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/png",
