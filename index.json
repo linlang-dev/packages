@@ -57,6 +57,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/crypto",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/crypto",
+      "description": "Pure-Lin modern cryptography primitives: AES-128/192/256-GCM, ChaCha20-Poly1305, XChaCha20-Poly1305, X25519, Ed25519, SHA-256/512, HMAC, HKDF, and PBKDF2.",
+      "description_zh": "纯 Lin 现代密码学原语库，涵盖 AES-128/192/256-GCM、ChaCha20-Poly1305、XChaCha20-Poly1305、X25519、Ed25519、SHA-256/512、HMAC、HKDF 与 PBKDF2。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/csv",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/csv",
