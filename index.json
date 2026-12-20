@@ -39,6 +39,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/audio",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/audio",
+      "description": "Pure-Lin audio buffer, RIFF WAVE, RFC 9639 FLAC lossless codec, RFC 3533 Ogg container, and DSP pipeline.",
+      "description_zh": "纯 Lin 实现的音频缓冲区、RIFF WAVE、RFC 9639 FLAC 无损编解码器、RFC 3533 Ogg 容器与 DSP 信号处理管线。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/bindgen",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/bindgen",
