@@ -44,6 +44,8 @@ license = "Apache-2.0"
 3. Run `lin publish` to repeat the checks and push only the version tag, for example `0.1.0`, using your Git credentials. If you already publish through CI, pushing that exact tag on the tested commit has the same effect.
 4. **Once per repository**, follow the CLI link to [request registration](https://github.com/linlang-dev/packages/issues/new?title=Register%20owner%2Fname&body=https%3A%2F%2Fgithub.com%2Fowner%2Fname). A maintainer reviews the repository and registers it. Future releases only need new tags. Leave existing tags in place and publish fixes under a new version.
 
+> **Using an AI coding assistant?** Install the [`lin-publish`](https://github.com/lin-community/skills/blob/main/skills/lin-publish/SKILL.md) skill (`npx skills add lin-community/skills`) so your agent follows the full `packages` + `awesome-lin` workflow automatically.
+
 ## Maintainers
 
 After checking the request and confirming the repository's ownership and release, open [Sync packages](https://github.com/linlang-dev/packages/actions/workflows/sync.yml), choose **Run workflow** on `main`, and enter the reviewed `owner/name` in `register`. Leave the input empty for a full scan. The scheduled scan runs every 15 minutes, subject to GitHub queueing and availability. Scheduled workflows may be disabled after 60 days without repository activity.
@@ -103,6 +105,8 @@ license = "Apache-2.0"
 2. 确认工作区干净后执行 `lin publish --dry-run`。命令会检查清单、Git 状态和版本标签，执行类型检查和测试，不创建或推送标签。如果检查导致 `lin.lock` 变化，请在发布前提交这些改动。
 3. 执行 `lin publish`。命令会再次检查，随后使用当前 Git 凭据，只推送与版本号同名的标签，例如 `0.1.0`。如果已有发布 CI，也可以直接为通过测试的提交推送同名标签。
 4. **每个仓库只需登记一次**。按命令输出的链接[申请登记](https://github.com/linlang-dev/packages/issues/new?title=Register%20owner%2Fname&body=https%3A%2F%2Fgithub.com%2Fowner%2Fname)，由维护者审核并登记仓库。后续版本只需推送新标签。请保留已有标签，修复已发布版本时使用新版本号。
+
+> **使用 AI 编程助手？** 可安装社区 [`lin-publish`](https://github.com/lin-community/skills/blob/main/skills/lin-publish/SKILL.md) 技能（`npx skills add lin-community/skills`），让 AI 自动理解并遵循 `packages` 与 `awesome-lin` 的完整发包与收录流程。
 
 ### 维护者操作
 
