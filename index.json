@@ -332,6 +332,14 @@
       "pure": true
     },
     {
+      "name": "lin-community/wgpu",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/wgpu",
+      "description": "WebGPU (wgpu-native) C API dynamic FFI bindings and idiomatic Lin wrappers for GPU compute and rendering.",
+      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 WebGPU (wgpu-native) C API 绑定与惯用封装，覆盖实例、适配器、设备、队列、缓冲区、着色器模块与命令编码器。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/ws",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/ws",
