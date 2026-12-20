@@ -3,12 +3,12 @@
   "packages": [
     {
       "name": "izouxv/lin-grpc",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/izouxv/lin-grpc"
     },
     {
       "name": "izouxv/lin-tls",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/izouxv/lin-tls"
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "name": "lin-community/bindgen",
-      "vers": "0.1.0",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/bindgen",
       "description": "Pure-Lin C header to std.ffi binding generator supporting static and dynamic FFI modes via built-in C parser or Clang AST JSON.",
       "description_zh": "纯 Lin 实现的 C 头文件到 std.ffi 绑定生成器，支持内置 C 解析器与 Clang AST JSON 双前端及静态/动态双输出模式。",
@@ -58,7 +58,7 @@
     },
     {
       "name": "lin-community/coap",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/coap",
       "description": "Pure-Lin RFC 7252 CoAP IoT protocol binary codec, RFC 7959 Block1/Block2 options, and std.net UDP client/server.",
       "description_zh": "纯 Lin 实现的 RFC 7252 CoAP 物联网协议二进制编解码器、RFC 7959 分块传输选项与 std.net UDP 客户端/服务端库。",
@@ -85,7 +85,7 @@
     },
     {
       "name": "lin-community/derive",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/derive",
       "description": "Pure-Lin std.gen source generator for @Debug, @Clone, @Builder, and @Eq struct and enum derivations.",
       "description_zh": "基于 std.gen 的纯 Lin 派生代码生成器，支持 @Debug、@Clone、@Builder 与 @Eq 自动生成。",
@@ -94,7 +94,7 @@
     },
     {
       "name": "lin-community/dialogs",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/dialogs",
       "description": "Cross-platform native file dialogs, message boxes, desktop notifications, and system tray bindings for Lin via std.ffi dynamic loading.",
       "description_zh": "基于 std.ffi 动态加载的跨平台原生文件对话框、消息框、桌面通知与系统托盘绑定库。",
@@ -102,7 +102,7 @@
     },
     {
       "name": "lin-community/dotenv",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/dotenv",
       "description": "Lightweight, zero-dependency .env file parser and environment loader.",
       "description_zh": "轻量零依赖 .env 文件解析与环境变量加载器。",
@@ -111,7 +111,7 @@
     },
     {
       "name": "lin-community/draw2d",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/draw2d",
       "description": "Zero-dependency 2D software framebuffer, @NoGC raster primitives (RGB565/RGBA8888/Mono1), clipping, and built-in bitmap font renderer.",
       "description_zh": "零依赖极简 2D 帧缓冲与 @NoGC 绘图辅助库，支持 RGB565/RGBA8888/单色位图、裁剪、几何光栅化与内置点阵字体。",
@@ -120,7 +120,7 @@
     },
     {
       "name": "lin-community/dts",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/dts",
       "description": "Pure-Lin std.gen TypeScript .d.ts declaration generator for Lin WebAssembly and ES Module JS exports.",
       "description_zh": "基于 std.gen 的纯 Lin TypeScript .d.ts 类型声明生成器，面向 WebAssembly 与 ES Module JS 导出。",
@@ -137,7 +137,7 @@
     },
     {
       "name": "lin-community/glob",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/glob",
       "description": "Pure-Lin glob pattern matcher supporting *, **, ?, character classes, brace alternation, and filesystem matching.",
       "description_zh": "纯 Lin 实现的 Glob 通配符匹配库，支持 *、**、?、字符类、花括号分支与目录遍历匹配。",
@@ -190,7 +190,7 @@
     },
     {
       "name": "lin-community/jwt",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/jwt",
       "description": "Pure-Lin RFC 7519 JSON Web Token (JWT) signing, constant-time verification (HS256/HS384/HS512), claims validation, and Bearer helpers.",
       "description_zh": "纯 Lin 实现的 RFC 7519 JWT 签发、恒定时间验签（HS256/HS384/HS512）、声明校验与 OAuth2 Bearer 提取库。",
@@ -224,7 +224,7 @@
     },
     {
       "name": "lin-community/llm",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/llm",
       "description": "Pure-Lin OpenAI-compatible LLM HTTP API client with chat completions, tool calling, embeddings, model listing, and SSE streaming.",
       "description_zh": "纯 Lin 实现的 OpenAI 兼容大语言模型 HTTP 客户端，支持对话补全、工具调用、向量嵌入、模型列表与 SSE 流式解析。",
@@ -461,7 +461,7 @@
     },
     {
       "name": "lin-community/tar",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/tar",
       "description": "Pure-Lin POSIX ustar and GNU/PAX-compatible tar archive reader, writer, and safe filesystem extractor.",
       "description_zh": "纯 Lin 实现的 POSIX ustar 兼容 tar 归档读写、长路径扩展与安全目录解压库。",
@@ -540,7 +540,7 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
