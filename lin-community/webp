@@ -1,0 +1,1 @@
+{"name":"lin-community/webp","vers":"0.1.0","git":"https://github.com/lin-community/webp.git","rev":"02b10d0547fc173f7726434853bfb7374d80e399","subdir":"","description":"WebP (libwebp) FFI bindings and idiomatic image encoding/decoding wrapper for Lin via dynamic loading.","description_zh":"基于动态加载的 Lin 语言 WebP (libwebp) 绑定与惯用图像编解码封装库。","license":"Apache-2.0"}
