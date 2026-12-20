@@ -158,5 +158,9 @@
   "lin-community/zip": {
     "repository_id": 1503436227,
     "owner_id": 370594606
+  },
+  "lin-community/zstd": {
+    "repository_id": 1503985461,
+    "owner_id": 370594606
   }
 }

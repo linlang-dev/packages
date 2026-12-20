@@ -1,0 +1,1 @@
+{"name":"lin-community/zstd","vers":"0.1.0","git":"https://github.com/lin-community/zstd.git","rev":"e27722ab5dfb9de400c7a1f8fe2e364adcd88004","subdir":"","description":"Zstandard (libzstd) FFI bindings and idiomatic compression/decompression wrapper for Lin via dynamic loading.","description_zh":"基于动态加载的 Lin 语言 Zstandard (libzstd) 绑定与惯用压缩/解压封装库。","license":"Apache-2.0"}

@@ -331,6 +331,14 @@
       "description_zh": "纯 Lin 实现的 ZIP 归档读写库，支持 Store 与 Deflate 压缩。",
       "license": "Apache-2.0",
       "pure": true
+    },
+    {
+      "name": "lin-community/zstd",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/zstd",
+      "description": "Zstandard (libzstd) FFI bindings and idiomatic compression/decompression wrapper for Lin via dynamic loading.",
+      "description_zh": "基于动态加载的 Lin 语言 Zstandard (libzstd) 绑定与惯用压缩/解压封装库。",
+      "license": "Apache-2.0"
     }
   ]
 }
