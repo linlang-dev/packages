@@ -81,6 +81,10 @@
     "repository_id": 1501892413,
     "owner_id": 370594606
   },
+  "lin-community/miniaudio": {
+    "repository_id": 1504080895,
+    "owner_id": 370594606
+  },
   "lin-community/mqtt": {
     "repository_id": 1503950539,
     "owner_id": 370594606
