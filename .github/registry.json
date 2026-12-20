@@ -117,6 +117,10 @@
     "repository_id": 1501892499,
     "owner_id": 370594606
   },
+  "lin-community/mysql": {
+    "repository_id": 1504084772,
+    "owner_id": 370594606
+  },
   "lin-community/nats": {
     "repository_id": 1503950426,
     "owner_id": 370594606
