@@ -207,6 +207,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/image",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/image",
+      "description": "Pure-Lin JPEG (ITU-T T.81 / JFIF) and WebP Lossless (VP8L / RFC 9649) image codec and RGBA8 pixel buffer manipulation library.",
+      "description_zh": "纯 Lin 实现的 JPEG (ITU-T T.81 / JFIF) 与无损 WebP (VP8L / RFC 9649) 图像编解码与 RGBA8 像素缓冲处理库。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/ios-bridge",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/ios-bridge",
