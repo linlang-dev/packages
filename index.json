@@ -199,6 +199,14 @@
       "pure": true
     },
     {
+      "name": "lin-community/raylib",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/raylib",
+      "description": "Raylib 5 dynamic FFI bindings and idiomatic 2D/3D graphics, input, and audio wrapper for Lin.",
+      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 Raylib 5 绑定与惯用 2D/3D 图形、输入及音频封装库。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/redis",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/redis",
