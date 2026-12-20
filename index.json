@@ -120,6 +120,14 @@
       "pure": true
     },
     {
+      "name": "lin-community/jpeg",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/jpeg",
+      "description": "JPEG (libjpeg-turbo / TurboJPEG) FFI bindings and idiomatic image encoding/decoding wrapper for Lin via dynamic loading.",
+      "description_zh": "基于动态加载的 Lin 语言 JPEG (libjpeg-turbo / TurboJPEG) 绑定与惯用图像编解码封装库。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/jwt",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/jwt",
