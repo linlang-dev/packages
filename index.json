@@ -338,6 +338,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/ohos-bridge",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/ohos-bridge",
+      "description": "Pure-Lin OpenHarmony (ArkTS / Node-API) native bridge code generator with std.gen integration.",
+      "description_zh": "基于 std.gen 的纯 Lin OpenHarmony（ArkTS / Node-API）原生桥接代码生成器。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/onnxruntime",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/onnxruntime",
