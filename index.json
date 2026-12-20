@@ -114,6 +114,14 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/png",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/png",
+      "description": "Pure-Lin PNG image encoder and decoder supporting 8-bit color types and all 5 filters.",
+      "description_zh": "纯 Lin 实现的 PNG 图像编解码库，支持常见 8 位色彩类型与全部 5 种扫描行滤波器。",
+      "license": "Apache-2.0"
+    },
+    {
       "name": "lin-community/progress",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/progress",
