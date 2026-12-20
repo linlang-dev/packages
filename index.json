@@ -266,6 +266,15 @@
       "license": "Apache-2.0"
     },
     {
+      "name": "lin-community/mongo",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/mongo",
+      "description": "Pure-Lin MongoDB 8.0+ wire protocol driver with BSON codec, SCRAM-SHA-256 auth, connection pooling, CRUD, bulk writes, and snapshot transactions.",
+      "description_zh": "纯 Lin 实现的 MongoDB 8.0+ 驱动，内置 BSON 编解码、SCRAM-SHA-256 认证、有界连接池、CRUD、跨集合批写与快照事务。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/mqtt",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/mqtt",
