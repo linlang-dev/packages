@@ -563,6 +563,15 @@
       "description": "Zstandard (libzstd) FFI bindings and idiomatic compression/decompression wrapper for Lin via dynamic loading.",
       "description_zh": "基于动态加载的 Lin 语言 Zstandard (libzstd) 绑定与惯用压缩/解压封装库。",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "lin-community/zstd-pure",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/zstd-pure",
+      "description": "Pure-Lin RFC 8878 Zstandard (zstd) compression and decompression library with XXH64 checksum support.",
+      "description_zh": "纯 Lin 实现的 RFC 8878 Zstandard (zstd) 压缩与解压缩库，支持 XXH64 校验和。",
+      "license": "Apache-2.0",
+      "pure": true
     }
   ]
 }
