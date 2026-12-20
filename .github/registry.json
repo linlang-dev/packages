@@ -61,6 +61,10 @@
     "repository_id": 1501892413,
     "owner_id": 370594606
   },
+  "lin-community/mqtt": {
+    "repository_id": 1503950539,
+    "owner_id": 370594606
+  },
   "lin-community/msgpack": {
     "repository_id": 1501892499,
     "owner_id": 370594606
