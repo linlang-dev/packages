@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "packages": [
     {
       "name": "lin-community/ansi",
@@ -127,6 +127,14 @@
       "git": "https://github.com/lin-community/redis",
       "description": "Pure-Lin RESP2/RESP3 Redis client library built on std.net with streaming codec and command wrappers.",
       "description_zh": "基于 std.net 的纯 Lin RESP2/RESP3 Redis 客户端库，支持流式编解码与常用命令封装。",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "lin-community/regex",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/regex",
+      "description": "Pure-Lin, zero-dependency, linear-time regular expression engine using Thompson NFA and PikeVM.",
+      "description_zh": "基于 Thompson NFA 与 PikeVM 的纯 Lin 零依赖线性时间正则表达式引擎。",
       "license": "Apache-2.0"
     },
     {
