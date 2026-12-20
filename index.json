@@ -93,6 +93,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/dataframe",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/dataframe",
+      "description": "Pure-Lin columnar DataFrame, Series, CSV/NDJSON codecs, and Apache Parquet (Thrift Compact + RLE/Bit-Packing + Snappy) reader/writer.",
+      "description_zh": "纯 Lin 实现的列式 DataFrame、Series、CSV/NDJSON 编解码器及 Apache Parquet（Thrift Compact + RLE/位打包 + Snappy）读写库。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/derive",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/derive",
