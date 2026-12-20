@@ -1,2 +1,3 @@
 {"name":"izouxv/lin-grpc","vers":"0.1.0","git":"https://github.com/izouxv/lin-grpc.git","rev":"2cb6897dd1a4b99241fe4db66b56d83aa3bff4b4","subdir":""}
 {"name":"izouxv/lin-grpc","vers":"0.1.1","git":"https://github.com/izouxv/lin-grpc.git","rev":"9273a7efa105aee2d1cea4c20f9b42054c8e3049","subdir":"","deps":[{"name":"tls","pkg":"izouxv/lin-tls","req":"0.1.1"}]}
+{"name":"izouxv/lin-grpc","vers":"0.1.2","git":"https://github.com/izouxv/lin-grpc.git","rev":"c6021e280d53e0f5941b7a6b8048124d9dd41963","subdir":"","deps":[{"name":"tls","pkg":"izouxv/lin-tls","req":"0.1.2"}]}

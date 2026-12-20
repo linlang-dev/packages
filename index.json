@@ -3,7 +3,7 @@
   "packages": [
     {
       "name": "izouxv/lin-grpc",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/izouxv/lin-grpc"
     },
     {
