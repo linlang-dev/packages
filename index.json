@@ -85,7 +85,7 @@
     },
     {
       "name": "lin-community/coap",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/coap",
       "description": "Pure-Lin RFC 7252 CoAP IoT protocol binary codec, RFC 7959 Block1/Block2 options, and std.net UDP client/server.",
       "description_zh": "纯 Lin 实现的 RFC 7252 CoAP 物联网协议二进制编解码器、RFC 7959 分块传输选项与 std.net UDP 客户端/服务端库。",
@@ -190,7 +190,7 @@
     },
     {
       "name": "lin-community/gm",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/gm",
       "description": "Pure-Lin Chinese national cryptography (SM2, SM3, SM4) suite with HMAC/PBKDF2/HKDF-SM3, SM4 ECB/CBC/CTR/GCM, and SM2 signing and encryption.",
       "description_zh": "纯 Lin 实现的国密算法库（SM2、SM3、SM4），涵盖 HMAC/PBKDF2/HKDF-SM3、SM4 ECB/CBC/CTR/GCM 及 SM2 签名与加解密。",
@@ -199,7 +199,7 @@
     },
     {
       "name": "lin-community/godot",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/godot",
       "description": "Godot 4 GDExtension 4.2-4.4 C ABI SDK, math/Variant value types, extension registry, and std.gen binding & .gdextension manifest generator.",
       "description_zh": "Godot 4 GDExtension 4.2-4.4 C ABI 开发套件、数学与 Variant 值类型、扩展注册表以及基于 std.gen 的绑定与 .gdextension 清单生成器。",
@@ -225,7 +225,7 @@
     },
     {
       "name": "lin-community/gzip",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/gzip",
       "description": "Pure-Lin RFC 1951 DEFLATE, RFC 1950 zlib, and RFC 1952 gzip compression and decompression library.",
       "description_zh": "纯 Lin 实现的 RFC 1951 DEFLATE、RFC 1950 zlib 与 RFC 1952 gzip 压缩与解压缩库。",
@@ -252,7 +252,7 @@
     },
     {
       "name": "lin-community/ios-bridge",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/ios-bridge",
       "description": "Pure-Lin std.gen iOS C header, Clang modulemap, and Swift bridge generator with SwiftPM/XCFramework starter template.",
       "description_zh": "基于 std.gen 的纯 Lin iOS C 头文件、Clang modulemap 与 Swift 桥接代码生成器，附带 SwiftPM 与 XCFramework 工程模板。",
@@ -269,7 +269,7 @@
     },
     {
       "name": "lin-community/jwt",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/jwt",
       "description": "Pure-Lin RFC 7519 JSON Web Token (JWT) signing, constant-time verification (HS256/HS384/HS512), claims validation, and Bearer helpers.",
       "description_zh": "纯 Lin 实现的 RFC 7519 JWT 签发、恒定时间验签（HS256/HS384/HS512）、声明校验与 OAuth2 Bearer 提取库。",
@@ -287,7 +287,7 @@
     },
     {
       "name": "lin-community/linalg",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/linalg",
       "description": "Pure-Lin dense Vector, Matrix, and N-dimensional Tensor linear algebra library (LU, QR, Cholesky, linear solvers, and eigensolvers).",
       "description_zh": "纯 Lin 实现的稠密向量、矩阵与多维张量线性代数库，支持 LU/QR/Cholesky 分解、线性方程组求解、最小二乘与特征值计算。",
@@ -374,7 +374,7 @@
     },
     {
       "name": "lin-community/msgpack",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/msgpack",
       "description": "Pure-Lin MessagePack and RFC 8949 CBOR binary serialization codecs with std.json interoperability.",
       "description_zh": "纯 Lin 实现的 MessagePack 与 RFC 8949 CBOR 二进制序列化编解码及 JSON 互转库。",
@@ -383,7 +383,7 @@
     },
     {
       "name": "lin-community/mysql",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/mysql",
       "description": "Pure-Lin MySQL wire protocol client with mysql_native_password, caching_sha2_password (fast-auth + RSA-OAEP full-auth), prepared statements, transactions, and connection pooling.",
       "description_zh": "纯 Lin 实现的 MySQL 客户端协议库，支持 mysql_native_password、caching_sha2_password（快速认证与纯 Lin RSA-OAEP 完整认证）、二进制预处理语句、事务与连接池。",
@@ -489,7 +489,7 @@
     },
     {
       "name": "lin-community/protobuf",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/protobuf",
       "description": "Pure-Lin Protocol Buffers (proto2/proto3) binary wire codec, .proto schema parser, and std.gen source code generator.",
       "description_zh": "纯 Lin 实现的 Protocol Buffers（proto2/proto3）二进制线协议编解码器、.proto 模式解析器与 std.gen 代码生成器。",
@@ -533,7 +533,7 @@
     },
     {
       "name": "lin-community/s3",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/s3",
       "description": "Pure-Lin S3-compatible object storage client with AWS Signature Version 4 signing, presigned URLs, and XML response parsing.",
       "description_zh": "纯 Lin 实现的 S3 兼容对象存储客户端，内置 AWS SigV4 签名、预签名 URL 与 XML 响应解析（支持 AWS S3、MinIO、Cloudflare R2、阿里云 OSS）。",
@@ -576,7 +576,7 @@
     },
     {
       "name": "lin-community/tar",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/tar",
       "description": "Pure-Lin POSIX ustar and GNU/PAX-compatible tar archive reader, writer, and safe filesystem extractor.",
       "description_zh": "纯 Lin 实现的 POSIX ustar 兼容 tar 归档读写、长路径扩展与安全目录解压库。",
@@ -585,7 +585,7 @@
     },
     {
       "name": "lin-community/tls",
-      "vers": "0.1.3",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/tls",
       "description": "Pure-Lin RFC 8446 TLS 1.3 client, server, X.509 v3 certificate verifier, X25519MLKEM768 post-quantum hybrid key exchange, and HTTPS/1.1 client.",
       "description_zh": "纯 Lin RFC 8446 TLS 1.3 客户端与服务端、X.509 v3 证书解析与校验、X25519MLKEM768 抗量子混合密钥交换及原生 HTTPS/1.1 客户端库。",
@@ -630,7 +630,7 @@
     },
     {
       "name": "lin-community/vecmath",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/vecmath",
       "description": "Pure-Lin 2D/3D/4D vectors, 3x3 and 4x4 transformation matrices, quaternions, and AABB geometry math.",
       "description_zh": "纯 Lin 实现的 2D/3D/4D 向量、3x3/4x4 变换矩阵、四元数与包围盒几何数学库。",
