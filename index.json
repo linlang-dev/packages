@@ -67,10 +67,10 @@
     },
     {
       "name": "lin-community/bytes",
-      "vers": "0.1.0",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/bytes",
-      "description": "Pure-Lin binary encoding, hex, byte-slice, and ASCII utilities (big/little-endian integers, hex encode/decode, slice append/copy, ASCII case folding, byte search).",
-      "description_zh": "纯 Lin 二进制编解码、十六进制、字节切片与 ASCII 工具库（大小端整数读写、Hex 编解码、切片批量追加/拷贝、ASCII 大小写折叠、字节子串查找）。",
+      "description": "Pure-Lin binary encoding, hex, byte-slice, ASCII, UTF-8, and ZigZag utilities (big/little-endian integers, hex encode/decode/nibble, slice append/copy/clone/range, strict RFC 3629 UTF-8 validation, UTF-8 BOM, ASCII case folding, byte search, ZigZag 32/64).",
+      "description_zh": "纯 Lin 二进制编解码、十六进制、字节切片、ASCII、UTF-8 与 ZigZag 工具库（大小端整数读写、Hex 编解码/半字节、切片追加/拷贝/克隆/范围、严格 RFC 3629 UTF-8 校验、UTF-8 BOM、ASCII 大小写折叠、字节子串查找、ZigZag 32/64）。",
       "license": "Apache-2.0",
       "pure": true
     },
@@ -94,7 +94,7 @@
     },
     {
       "name": "lin-community/crypto",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/crypto",
       "description": "Pure-Lin modern cryptography primitives: AES-128/192/256-GCM, ChaCha20-Poly1305, XChaCha20-Poly1305, X25519, Ed25519, SHA-256/384/512, HMAC, HKDF, and PBKDF2.",
       "description_zh": "纯 Lin 现代密码学原语库，涵盖 AES-128/192/256-GCM、ChaCha20-Poly1305、XChaCha20-Poly1305、X25519、Ed25519、SHA-256/384/512、HMAC、HKDF 与 PBKDF2。",
@@ -313,7 +313,7 @@
     },
     {
       "name": "lin-community/loom",
-      "vers": "0.1.2",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/loom",
       "description": "Zero-VDOM fine-grained reactive web UI framework for Lin, inspired by Vue 3 Vapor Mode.",
       "description_zh": "面向 Lin 的零 VDOM 细粒度响应式 Web UI 框架，灵感源自 Vue 3 Vapor Mode。",
