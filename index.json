@@ -135,12 +135,12 @@
     },
     {
       "name": "lin-community/derive",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/derive",
       "description": "Pure-Lin std.gen source generator for @Debug, @Clone, @Builder, and @Eq struct and enum derivations.",
       "description_zh": "基于 std.gen 的纯 Lin 派生代码生成器，支持 @Debug、@Clone、@Builder 与 @Eq 自动生成。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-20T18:00:23Z",
+      "indexed_at": "2026-12-22T18:20:08Z",
       "pure": true
     },
     {
