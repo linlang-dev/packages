@@ -198,6 +198,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/gltf",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/gltf",
+      "description": "Pure-Lin glTF 2.0 / GLB static mesh loader with safe limits, accessors, node transforms, materials, textures, and GPU-agnostic decoded output.",
+      "description_zh": "纯 Lin 实现的 glTF 2.0 / GLB 静态网格加载器，内置安全上限、访问器解码、节点变换、材质纹理与 GPU 无关输出。",
+      "license": "Apache-2.0",
+      "pure": true
+    },
+    {
       "name": "lin-community/gm",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/gm",
