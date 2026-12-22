@@ -603,12 +603,12 @@
     },
     {
       "name": "lin-community/redis",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/redis",
       "description": "Pure-Lin RESP2/RESP3 Redis client library built on std.net with streaming codec, command wrappers, and bounded connection pooling.",
       "description_zh": "基于 std.net 的纯 Lin RESP2/RESP3 Redis 客户端库，支持流式编解码、常用命令封装与有界连接池。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:26Z",
+      "indexed_at": "2026-12-22T20:47:33Z",
       "pure": true
     },
     {
@@ -681,32 +681,32 @@
     },
     {
       "name": "lin-community/table",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/table",
       "description": "Zero-dependency terminal table formatter with ANSI-aware CJK visual width alignment and multiple border styles.",
       "description_zh": "零依赖终端表格与列对齐排版库，支持 ANSI 颜色序列、中日韩宽字符对齐与多种边框样式。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:39:59Z",
+      "indexed_at": "2026-12-22T20:47:44Z",
       "pure": true
     },
     {
       "name": "lin-community/tar",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/tar",
       "description": "Pure-Lin POSIX ustar and GNU/PAX-compatible tar archive reader, writer, and safe filesystem extractor.",
       "description_zh": "纯 Lin 实现的 POSIX ustar 兼容 tar 归档读写、长路径扩展与安全目录解压库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:53:17Z",
+      "indexed_at": "2026-12-22T20:47:47Z",
       "pure": true
     },
     {
       "name": "lin-community/tls",
-      "vers": "0.1.9",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/tls",
       "description": "Pure-Lin RFC 8446 TLS 1.3 client, server, X.509 v3 certificate verifier, X25519MLKEM768 post-quantum hybrid key exchange, and HTTPS/1.1 client.",
       "description_zh": "纯 Lin RFC 8446 TLS 1.3 客户端与服务端、X.509 v3 证书解析与校验、X25519MLKEM768 抗量子混合密钥交换及原生 HTTPS/1.1 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T18:02:37Z",
+      "indexed_at": "2026-12-22T20:47:51Z",
       "pure": true
     },
     {
