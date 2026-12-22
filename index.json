@@ -75,12 +75,12 @@
     },
     {
       "name": "lin-community/bytes",
-      "vers": "0.3.1",
+      "vers": "0.3.2",
       "git": "https://github.com/lin-community/bytes",
       "description": "Pure-Lin binary encoding, hex, byte-slice, ASCII, UTF-8, and ZigZag utilities (big/little-endian integers, hex encode/decode/nibble, slice append/copy/clone/range, strict RFC 3629 UTF-8 validation, UTF-8 BOM, ASCII case folding, byte search, ZigZag 32/64, LEB128/ZigZag varint and SLEB128).",
       "description_zh": "纯 Lin 二进制编解码、十六进制、字节切片、ASCII、UTF-8 与 ZigZag 工具库（大小端整数读写、Hex 编解码/半字节、切片追加/拷贝/克隆/范围、严格 RFC 3629 UTF-8 校验、UTF-8 BOM、ASCII 大小写折叠、字节子串查找、ZigZag 32/64、LEB128/ZigZag varint 与 SLEB128）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:38:34Z",
+      "indexed_at": "2026-12-22T18:16:03Z",
       "pure": true
     },
     {
@@ -260,12 +260,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/grove",
       "description": "Pure-Lin batteries-included standard extension kit: HTTP/HTTPS client, unified config, CLI toolkit, image processing, datetime, HTML, templates, rich test assertions/fixtures, high-level crypto primitives, and safe archive utilities.",
       "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件：开箱即用的 HTTP/HTTPS 客户端、统一配置加载、CLI 工具箱、图像处理、日期时间、HTML 解析、模板引擎、富诊断测试断言/夹具、高层密码学原语与安全归档工具。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T14:54:05Z",
+      "indexed_at": "2026-12-22T18:16:19Z",
       "pure": true
     },
     {
@@ -514,12 +514,12 @@
     },
     {
       "name": "lin-community/otel",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/otel",
       "description": "Pure-Lin OpenTelemetry SDK (W3C Trace Context, Tracing, Metrics) and OTLP/HTTP JSON v1.3 exporter.",
       "description_zh": "纯 Lin OpenTelemetry SDK（W3C Trace Context、链路追踪 Tracing、指标 Metrics）与 OTLP/HTTP JSON v1.3 导出器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T07:06:58Z",
+      "indexed_at": "2026-12-22T18:16:41Z",
       "pure": true
     },
     {
@@ -623,12 +623,12 @@
     },
     {
       "name": "lin-community/router",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/router",
       "description": "Lightweight, zero-dependency HTTP router and middleware chain for Lin std.http.",
       "description_zh": "面向 Lin std.http 的零依赖 HTTP 路由器与中间件库，支持路径参数、通配符与路由分组。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:39:53Z",
+      "indexed_at": "2026-12-22T18:16:52Z",
       "pure": true
     },
     {
@@ -643,12 +643,12 @@
     },
     {
       "name": "lin-community/s3",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/s3",
       "description": "Pure-Lin S3-compatible object storage client with AWS Signature Version 4 signing, presigned URLs, and XML response parsing.",
       "description_zh": "纯 Lin 实现的 S3 兼容对象存储客户端，内置 AWS SigV4 签名、预签名 URL 与 XML 响应解析（支持 AWS S3、MinIO、Cloudflare R2、阿里云 OSS）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T07:06:58Z",
+      "indexed_at": "2026-12-22T18:16:55Z",
       "pure": true
     },
     {
@@ -711,12 +711,12 @@
     },
     {
       "name": "lin-community/toml",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/toml",
       "description": "Pure-Lin TOML v1.0 parser, document AST, path query helpers, and deterministic serializer.",
       "description_zh": "纯 Lin 实现的 TOML v1.0 解析器、文档树查询与确定性序列化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:40:03Z",
+      "indexed_at": "2026-12-22T18:17:02Z",
       "pure": true
     },
     {
@@ -731,12 +731,12 @@
     },
     {
       "name": "lin-community/url",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/url",
       "description": "Pure-Lin RFC 3986 URL, query string, percent-encoding, and form-urlencoded parser and builder.",
       "description_zh": "纯 Lin 实现的 RFC 3986 URL、Query 参数、百分号编解码与表单解析库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:40:08Z",
+      "indexed_at": "2026-12-22T18:17:05Z",
       "pure": true
     },
     {
@@ -818,12 +818,12 @@
     },
     {
       "name": "lin-community/yaml",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/yaml",
       "description": "Pure-Lin YAML 1.2 Core Schema parser, multi-document loader, serializer, and std.json bridge.",
       "description_zh": "纯 Lin 实现的 YAML 1.2 解析器、多文档加载器、序列化器与 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:40:21Z",
+      "indexed_at": "2026-12-22T18:17:14Z",
       "pure": true
     },
     {
