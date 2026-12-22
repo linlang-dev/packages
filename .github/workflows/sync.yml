@@ -27,6 +27,8 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           ref: main
+          # Recover first-indexed timestamps for records predating indexed_at.
+          fetch-depth: 0
       - run: python3 -B -m unittest discover -s .github -p 'test_*.py'
       - name: Discover and verify tag additions
         id: scan

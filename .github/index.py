@@ -157,15 +157,43 @@ def validate_deps(deps, versions, name, target=""):
     return records
 
 
+def validate_entry(entry):
+    require(isinstance(entry, str) and entry and entry.isprintable() and "\\" not in entry and ":" not in entry
+            and (entry == "." or all(x not in {"", ".", "..", ".git"} for x in entry.split("/"))),
+            "entry must be inside the repository")
+
+
+def validate_bins(bins):
+    require(isinstance(bins, list) and bins and all(
+        isinstance(name, str) and re.fullmatch(COMPONENT, name) and name != "lin" for name in bins
+    ) and len(bins) == len(set(bins)), "invalid, reserved or duplicate binary name")
+
+
+def manifest_bins(doc):
+    # Mirror lin install's [[bin]] defaults. A regular library may also have
+    # [package].entry, so never infer a command from that field alone.
+    if "bin" not in doc:
+        return []
+    package = doc["package"]
+    targets = doc["bin"]
+    require(isinstance(targets, list) and targets, "expected [[bin]] tables")
+    names = []
+    for target in targets:
+        require(isinstance(target, dict), "invalid [[bin]] table")
+        name = target.get("name", "")
+        entry = target.get("entry", "")
+        names.append(package["name"] if name == "" else name)
+        validate_entry(package.get("entry", "src") if entry == "" else entry)
+    validate_bins(names)
+    return names
+
+
 def manifest_metadata(text, name, tag, versions):
     doc = tomllib.loads(text)
     package = doc.get("package")
     require(isinstance(package, dict) and package.get("name") == name.split("/")[1]
             and package.get("version") == tag, "lin.toml name or version does not match tag")
-    entry = package.get("entry", "src")
-    require(isinstance(entry, str) and entry and "\\" not in entry and ":" not in entry
-            and (entry == "." or all(x not in {"", ".", "..", ".git"} for x in entry.split("/"))),
-            "entry must be inside the repository")
+    validate_entry(package.get("entry", "src"))
     require("index" not in package, "custom index in public package")
     if "lin" in package:
         lin_req = package["lin"]
@@ -180,6 +208,8 @@ def manifest_metadata(text, name, tag, versions):
         for section in ("dependencies", "deps"):
             collected_deps.extend(validate_deps(target.get(section, {}), versions, name, target_name))
     fields = metadata(package)
+    if bins := manifest_bins(doc):
+        fields["bins"] = bins
     if collected_deps:
         fields["deps"] = collected_deps
     return fields
@@ -231,10 +261,10 @@ def source_uses_ffi(src):
     return bool(FFI_PATTERN.search(strip_lin_comments_and_strings(src)))
 
 
-def archive_is_pure(tarball_bytes, entry="src"):
-    """Return True if non-test .lin files under entry exist and use no FFI."""
-    norm_entry = entry.strip("/")
-    prefix = "" if norm_entry in ("", ".") else norm_entry + "/"
+def archive_is_pure(tarball_bytes, entry="src", *binary_entries):
+    """Scan library and command entry points together, including single files."""
+    entries = {entry, *binary_entries}
+    prefixes = tuple(path + "/" for path in entries)
     found_lin = False
     with tarfile.open(fileobj=io.BytesIO(tarball_bytes), mode="r:gz") as tf:
         for member in tf.getmembers():
@@ -242,7 +272,7 @@ def archive_is_pure(tarball_bytes, entry="src"):
                 continue
             parts = member.name.split("/", 1)
             rel = parts[1] if len(parts) == 2 else member.name
-            if prefix and not rel.startswith(prefix):
+            if "." not in entries and rel not in entries and not rel.startswith(prefixes):
                 continue
             if not rel.endswith(".lin") or rel.endswith("_test.lin"):
                 continue
@@ -270,10 +300,10 @@ def deps_are_pure(deps, versions):
     return True
 
 
-def manifest_entry(text):
+def manifest_entries(text):
     doc = tomllib.loads(text)
-    package = doc.get("package", {})
-    return package.get("entry", "src") if isinstance(package, dict) else "src"
+    entry = doc["package"].get("entry", "src")
+    return [entry, *(target.get("entry") or entry for target in doc.get("bin", []))]
 
 
 def source(name):
@@ -296,13 +326,25 @@ def validate_record_deps(name, deps):
             require(isinstance(tgt, str) and tgt and tgt.isprintable(), f"{name}: invalid dep target")
 
 
+def validate_activity(row):
+    if "bins" in row:
+        validate_bins(row["bins"])
+    if "indexed_at" in row:
+        stamp = row["indexed_at"]
+        require(isinstance(stamp, str) and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z", stamp),
+                "expected UTC index timestamp")
+        dt.datetime.fromisoformat(stamp)
+
+
 def validate_record(name, row):
-    require(isinstance(row, dict) and set(row) <= {"name", "vers", "git", "rev", "subdir", "deps", "pure", *METADATA}
+    require(isinstance(row, dict) and set(row) <= {
+                "name", "vers", "git", "rev", "subdir", "deps", "pure", "indexed_at", "bins", *METADATA}
             and row.get("name") == name and row.get("git") == source(name) + ".git"
             and row.get("subdir", "") == "" and isinstance(row.get("rev"), str)
             and SHA.fullmatch(row["rev"]), f"{name}: invalid source or commit")
     version_key(row.get("vers"))
     metadata(row)
+    validate_activity(row)
     if "deps" in row:
         validate_record_deps(name, row["deps"])
     if "pure" in row:
@@ -341,7 +383,7 @@ def load_index(root):
     return registry, versions
 
 
-def catalog_rows(registry, versions):
+def catalog_rows(registry, versions, legacy=None):
     result = []
     for name in sorted(registry):
         tags = versions[name]
@@ -350,17 +392,47 @@ def catalog_rows(registry, versions):
         latest = max(sorted(stable or tags), key=version_key)
         fields = metadata(registry[name]) | metadata(tags[latest])
         entry = {"name": name, "vers": latest, "git": source(name), **fields}
+        # Old JSONL is append-only. Only the trusted catalog can carry a
+        # backfill for a pre-migration version, never for a newer selection.
+        info = tags[latest]
+        if "indexed_at" not in info and legacy:
+            info = legacy.get((name, latest), info)
+        validate_activity(info)
+        for field in ("indexed_at", "bins"):
+            if field in info:
+                entry[field] = info[field]
         if tags[latest].get("pure") is True:
             entry["pure"] = True
         result.append(entry)
     return result
 
 
+def legacy_activity(catalog, versions):
+    return {(row["name"], row["vers"]): row for row in catalog["packages"]
+            if "indexed_at" in row and "indexed_at" not in versions.get(row["name"], {}).get(row["vers"], {})}
+
+
+def first_index_times(root):
+    """Find the first addition, not the last rewrite (e.g. a pure-flag backfill)."""
+    history = subprocess.check_output(
+        ["git", "log", "--reverse", "--no-renames", "--format=@%ct", "-U0", "--", ":(glob)[a-z0-9]*/*"],
+        cwd=root, encoding="utf-8")
+    dates = {}
+    for line in history.splitlines():
+        if line.startswith("@") and line[1:].isdigit():
+            stamp = dt.datetime.fromtimestamp(int(line[1:]), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        elif line.startswith("+{"):
+            row = json.loads(line[1:])
+            dates.setdefault((row["name"], row["vers"], row["rev"]), stamp)
+    return dates
+
+
 def verify(root, base=None):
     registry, versions = load_index(root)
     catalog = json.loads((root / "index.json").read_text("utf-8"))
     dt.date.fromisoformat(catalog["generated"])
-    require(catalog["packages"] == catalog_rows(registry, versions), "index.json out of sync")
+    require(catalog["packages"] == catalog_rows(registry, versions, legacy_activity(catalog, versions)),
+            "index.json out of sync")
     if base:
         # Only the trusted main-branch sync can change generated records and identities.
         changes = subprocess.check_output(
@@ -441,13 +513,14 @@ def discover(api, name, identity, versions, report):
             fields = manifest_metadata(text, name, tag, versions)
             if hasattr(api, "tarball"):
                 tar_bytes = api.tarball(name, tags[tag])
-                if archive_is_pure(tar_bytes, manifest_entry(text)) and deps_are_pure(fields.get("deps", []), versions):
+                if archive_is_pure(tar_bytes, *manifest_entries(text)) and deps_are_pure(fields.get("deps", []), versions):
                     fields["pure"] = True
         except ValueError as error:
             report(name, f"skipped {tag} ({error})")
             continue
         row = {"name": name, "vers": tag, "git": source(name) + ".git",
-               "rev": tags[tag], "subdir": "", **fields}
+               "rev": tags[tag], "subdir": "",
+               "indexed_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), **fields}
         validate_record(name, row)
         additions.append(row)
     require(known or additions, "no valid release tags")
@@ -463,6 +536,10 @@ def write_json(path, doc):
 
 def sync(root, api, register="", dry_run=False):
     registry, versions = load_index(root)
+    catalog = json.loads((root / "index.json").read_text("utf-8"))
+    legacy = legacy_activity(catalog, versions)
+    pending = {row["name"]: row["vers"] for row in catalog["packages"] if "indexed_at" not in row}
+    dates = first_index_times(root) if pending and not register else {}
     if register:
         require(NAME.fullmatch(register), "registration must be a lowercase owner/name")
         require(register not in registry, "already registered; ownership changes need manual review")
@@ -478,6 +555,20 @@ def sync(root, api, register="", dry_run=False):
     for name in [register] if register else sorted(registry):
         try:
             identity, additions = discover(api, name, registry.get(name), versions, report)
+            # A historical lookup must never block publication of a newer tag.
+            if not additions and name in pending:
+                tag = pending[name]
+                rev = versions[name][tag]["rev"]
+                if stamp := dates.get((name, tag, rev)):
+                    # Re-read each old default release at most once and only
+                    # after validating the owner and all of its pinned tags.
+                    doc = tomllib.loads(api.manifest(name, rev))
+                    require(doc["package"]["name"] == name.split("/")[1] and doc["package"]["version"] == tag,
+                            "historical manifest mismatch")
+                    info = {"indexed_at": stamp}
+                    if bins := manifest_bins(doc):
+                        info["bins"] = bins
+                    legacy[name, tag] = info
         except (ValueError, OSError, KeyError, TypeError, subprocess.TimeoutExpired) as error:
             report(name, error)
             continue
@@ -497,8 +588,7 @@ def sync(root, api, register="", dry_run=False):
             path.parent.mkdir(exist_ok=True)
             with path.open("a", encoding="utf-8", newline="\n") as stream:
                 stream.writelines(lines)
-    rows = catalog_rows(registry, versions)
-    catalog = json.loads((root / "index.json").read_text("utf-8"))
+    rows = catalog_rows(registry, versions, legacy)
     if not dry_run:
         if register and register in registry:
             write_json(root / REGISTRY, dict(sorted(registry.items())))
@@ -518,7 +608,7 @@ def backfill_pure(root, api):
         for tag, row in sorted(versions[name].items(), key=lambda kv: version_key(kv[0])):
             text = api.manifest(name, row["rev"])
             tar_bytes = api.tarball(name, row["rev"])
-            own_pure[(name, tag)] = archive_is_pure(tar_bytes, manifest_entry(text))
+            own_pure[(name, tag)] = archive_is_pure(tar_bytes, *manifest_entries(text))
             print(f"{name}@{tag}: own_pure={own_pure[(name, tag)]}")
     for (name, tag), is_own in own_pure.items():
         if is_own:
@@ -541,7 +631,8 @@ def backfill_pure(root, api):
             validate_record(name, row)
             lines.append(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
         (root / name).write_text("".join(lines), "utf-8", newline="\n")
-    rows = catalog_rows(registry, versions)
+    catalog = json.loads((root / "index.json").read_text("utf-8"))
+    rows = catalog_rows(registry, versions, legacy_activity(catalog, versions))
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     write_json(root / "index.json", {"generated": today, "packages": rows})
     verify(root)

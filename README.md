@@ -6,25 +6,32 @@ Lin uses one public GitHub repository per `owner/name`. GitHub Pages serves a se
 
 ## Use a package
 
-These commands are available in Lin 0.12.0-dev. Run them from a project with a `lin.toml`.
+Lin ships with `core` for low-level primitives and `std` for cross-platform application APIs. [Grove](https://github.com/lin-community/grove) is the community's pure Lin extension library. Add it from a directory containing `lin.toml`.
 
 ```sh
-lin search uuid
-lin info lin-community/uuid
-lin add lin-community/uuid
-lin fetch
-lin update
-lin remove uuid
+lin search grove
+lin info lin-community/grove
+lin add lin-community/grove
 ```
 
-`lin add` picks the highest stable release and writes a caret requirement. For an exact version and a different import name, use `lin add lin-community/uuid --version 0.1.0 --as ids`. Commit `lin.lock` and ignore `.lin/`. A matching lock lets `lin fetch` skip the registry. Run `lin update` to select newer compatible releases.
+Save this as `src/main.lin` and run `lin run` to print the date seven days from today in UTC.
 
-You can also edit the root dependency table directly and run `lin fetch`.
+```lin
+import grove.datetime as dt
 
-```toml
-[dependencies]
-"lin-community/uuid" = "0.1.0"
+pub fun Main() -> I64 {
+    let now = dt.DateTime.NowUtc()
+    let next = now.AddDays(7)
+    Println(next.FormatDate())
+    0
+}
 ```
+
+`lin add` selects the highest stable release and writes a compatible requirement. Commit `lin.toml` and `lin.lock` together and ignore `.lin/`. Run `lin fetch` to restore dependencies, `lin tree` to see the dependency graph, `lin update` for compatible upgrades and `lin remove grove` to remove Grove.
+
+### Install command-line tools
+
+Packages with explicit `[[bin]]` targets list their commands in the catalog. Use `lin install owner/name` to install them all or `lin install owner/name --bin mytool` to select one. Use `lin install --list` and `lin uninstall mytool` to manage installed commands. These operations leave project dependencies unchanged.
 
 ## Publish a library
 
@@ -68,25 +75,32 @@ python3 -B .github/index.py sync --dry-run
 
 ### 使用依赖
 
-从 Lin 0.12.0-dev 开始，可以在包含 `lin.toml` 的项目目录中执行以下命令。
+Lin 自带的 `core` 提供底层原语，`std` 提供跨平台应用接口。[Grove](https://github.com/lin-community/grove) 是由社区独立维护的纯 Lin 扩展库。在包含 `lin.toml` 的项目目录里执行以下命令。
 
 ```sh
-lin search uuid
-lin info lin-community/uuid
-lin add lin-community/uuid
-lin fetch
-lin update
-lin remove uuid
+lin search grove
+lin info lin-community/grove
+lin add lin-community/grove
 ```
 
-`lin add` 默认选择最高稳定版，写入 `^` 兼容约束。需要精确版本和导入别名时，使用 `lin add lin-community/uuid --version 0.1.0 --as ids`。将 `lin.lock` 提交到版本库，忽略 `.lin/`。锁定信息匹配时，`lin fetch` 会跳过索引查询。需要在约束内升级时，执行 `lin update`。
+将以下代码保存为 `src/main.lin`，执行 `lin run` 即可输出 UTC 时区下七天后的日期。
 
-也可以直接编辑项目根目录下 `lin.toml` 的依赖表，再运行 `lin fetch`。
+```lin
+import grove.datetime as dt
 
-```toml
-[dependencies]
-"lin-community/uuid" = "0.1.0"
+pub fun Main() -> I64 {
+    let now = dt.DateTime.NowUtc()
+    let next = now.AddDays(7)
+    Println(next.FormatDate())
+    0
+}
 ```
+
+`lin add` 默认选择最高稳定版并写入兼容约束。请将 `lin.toml` 和 `lin.lock` 一起提交，忽略 `.lin/`。用 `lin fetch` 恢复依赖，`lin tree` 查看依赖树，`lin update` 在约束内升级，`lin remove grove` 移除 Grove。
+
+### 安装命令行工具
+
+包索引展示通过 `[[bin]]` 显式声明的命令。执行 `lin install owner/name` 安装全部命令，或用 `lin install owner/name --bin mytool` 只安装其中一个。用 `lin install --list` 查看已安装的命令，`lin uninstall mytool` 按名称卸载。这些操作不会修改项目依赖。
 
 ### 发布与登记
 

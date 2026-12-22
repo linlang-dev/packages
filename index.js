@@ -2,6 +2,9 @@ const byId = id => document.getElementById(id);
 const root = document.documentElement;
 const query = byId("query");
 const pureFilter = byId("pureFilter");
+const cliFilter = byId("cliFilter");
+const sort = byId("sort");
+const pageSize = 12;
 const list = byId("packages");
 const details = byId("details");
 const menu = byId("menu");
@@ -9,6 +12,9 @@ const notice = byId("notice");
 const versions = byId("versions");
 const toast = byId("toast");
 const params = new URLSearchParams(location.search);
+let currentQuery = location.search;
+const validName = /^[a-z0-9][a-z0-9_-]{0,63}\/[a-z0-9][a-z0-9_-]{0,63}$/;
+const validVersion = /^\d+\.\d+\.\d+(?:-[\w.-]+)?(?:\+[\w.-]+)?$/;
 
 function read(key) {
   try { return localStorage.getItem(key); } catch { return null; }
@@ -33,6 +39,30 @@ function addCommand(pkg) {
   const version = pkg.vers.split("+")[0].includes("-") ? " --version " + pkg.vers : "";
   return "lin add " + pkg.name + alias + version;
 }
+function installCommand(pkg, binary = "") {
+  const version = pkg.vers.split("+")[0].includes("-") ? "@" + pkg.vers : "";
+  return "lin install " + pkg.name + version + (binary ? " --bin " + binary : "");
+}
+
+function matchingCommand(pkg) {
+  const term = query.value.trim().toLowerCase();
+  return pkg.bins.find(name => name === term) ?? "";
+}
+
+function renderCommands(pkg) {
+  byId("commands").hidden = !pkg.bins.length;
+  if (!pkg.bins.length) return;
+  const select = byId("binary");
+  const copy = byId("install");
+  select.replaceChildren(new Option(t("全部命令", "All commands"), ""),
+    ...pkg.bins.map(name => new Option(name, name)));
+  select.value = matchingCommand(pkg);
+  select.onchange = () => {
+    copy.querySelector("code").textContent = installCommand(pkg, select.value);
+    setCopyLabel(copy);
+  };
+  select.onchange();
+}
 const template = id => byId(id).content.firstElementChild.cloneNode(true);
 function dependency(pkg) {
   const key = JSON.stringify(pkg.name);
@@ -41,7 +71,7 @@ function dependency(pkg) {
   return alias ? `${alias} = { pkg = ${key}, version = ${version} }` : `${key} = ${version}`;
 }
 let catalog;
-let pureOnly = params.get("pure") === "1";
+let pureOnly, cliOnly, page;
 let failed = false;
 let request;
 let toastTimer;
@@ -60,10 +90,13 @@ function translate() {
     el.dataset.zh ??= el.textContent;
     el.textContent = t(el.dataset.zh, el.dataset.en);
   }
-  query.placeholder = t("搜索包名、仓库所有者或关键词", "Package, owner or keyword");
-  query.setAttribute("aria-label", query.placeholder);
+  query.placeholder = t("搜索包名、命令或关键词", "Package or command");
+  query.setAttribute("aria-label", t("搜索包、命令、作者或关键词", "Search packages, commands, owners or keywords"));
   pureFilter.title = t("仅显示无 FFI 的纯 Lin 包", "Show pure-Lin packages without FFI only");
   pureFilter.setAttribute("aria-pressed", String(pureOnly));
+  cliFilter.title = t("仅显示声明了 [[bin]] 的包", "Only packages declaring [[bin]] commands");
+  cliFilter.setAttribute("aria-pressed", String(cliOnly));
+  byId("pages").setAttribute("aria-label", t("包列表分页", "Package pages"));
   menu.setAttribute("aria-label", t("导航菜单", "Navigation menu"));
   byId("language").setAttribute("aria-label", t("Switch to English", "切换至中文"));
   for (const button of document.querySelectorAll(".close")) button.setAttribute("aria-label", t("关闭", "Close"));
@@ -130,32 +163,60 @@ list.addEventListener("click", event => {
   openPackage();
 });
 
-function updateQuery() {
+function updateQuery(push = false) {
   const url = new URL(location.href);
   if (query.value.trim()) url.searchParams.set("q", query.value.trim());
   else url.searchParams.delete("q");
   if (pureOnly) url.searchParams.set("pure", "1");
   else url.searchParams.delete("pure");
+  if (cliOnly) url.searchParams.set("cli", "1");
+  else url.searchParams.delete("cli");
+  if (sort.value === "name") url.searchParams.set("sort", "name");
+  else url.searchParams.delete("sort");
+  if (page > 1) url.searchParams.set("page", page);
+  else url.searchParams.delete("page");
   if (params.has("lang")) url.searchParams.set("lang", language);
-  history.replaceState(null, "", url);
+  if (push) history.pushState(null, "", url);
+  else history.replaceState(history.state, "", url);
+  currentQuery = location.search;
 }
 
-query.addEventListener("input", () => {
+function readQuery() {
+  const search = new URLSearchParams(location.search);
+  query.value = search.get("q") ?? "";
+  sort.value = search.get("sort") === "name" ? "name" : "recent";
+  pureOnly = search.get("pure") === "1";
+  cliOnly = search.get("cli") === "1";
+  const n = Number(search.get("page"));
+  page = Number.isSafeInteger(n) && n > 0 ? n : 1;
+  pureFilter.setAttribute("aria-pressed", String(pureOnly));
+  cliFilter.setAttribute("aria-pressed", String(cliOnly));
+}
+
+function filterResults() {
+  page = 1;
   updateQuery();
   renderList();
-});
+}
+query.addEventListener("input", filterResults);
+sort.addEventListener("change", filterResults);
 pureFilter.addEventListener("click", () => {
   pureOnly = !pureOnly;
   pureFilter.setAttribute("aria-pressed", String(pureOnly));
-  updateQuery();
-  renderList();
+  filterResults();
+});
+cliFilter.addEventListener("click", () => {
+  cliOnly = !cliOnly;
+  cliFilter.setAttribute("aria-pressed", String(cliOnly));
+  filterResults();
 });
 byId("clear").addEventListener("click", () => {
   query.value = "";
   pureOnly = false;
+  cliOnly = false;
   pureFilter.setAttribute("aria-pressed", "false");
-  updateQuery();
-  renderList();
+  cliFilter.setAttribute("aria-pressed", "false");
+  filterResults();
   query.focus();
 });
 document.addEventListener("keydown", event => {
@@ -173,6 +234,43 @@ document.addEventListener("keydown", event => {
   }
 });
 
+function goToPage(next) {
+  page = next;
+  updateQuery(true);
+  renderList();
+  byId("resultsTitle").focus({ preventScroll: true });
+  byId("results").scrollIntoView({ block: "start" });
+}
+
+function renderPages(total, start, end, last) {
+  const quick = byId("quickPages");
+  const pages = byId("pages");
+  quick.parentElement.hidden = pages.hidden = last <= 1;
+  if (last <= 1) return;
+  byId("range").textContent = t(`第 ${start + 1}–${end} 项，共 ${total} 项`, `${start + 1}–${end} of ${total} packages`);
+  function button(label, next, title = label) {
+    const el = document.createElement("button");
+    el.type = "button";
+    el.textContent = label;
+    el.setAttribute("aria-label", title);
+    el.disabled = next < 1 || next > last;
+    if (next === page) el.setAttribute("aria-current", "page");
+    else el.addEventListener("click", () => goToPage(next));
+    return el;
+  }
+  const prev = t("上一页", "Previous page"), next = t("下一页", "Next page");
+  quick.replaceChildren(button("‹", page - 1, prev), `${page} / ${last}`, button("›", page + 1, next));
+  pages.replaceChildren(button("‹", page - 1, prev));
+  let before = 0;
+  for (let n = 1; n <= last; n++) {
+    if (n !== 1 && n !== last && Math.abs(n - page) > 1) continue;
+    if (n - before > 1) pages.append("…");
+    pages.append(button(String(n), n, t("第 " + n + " 页", "Page " + n)));
+    before = n;
+  }
+  pages.append(button("›", page + 1, next));
+}
+
 function renderPackage(pkg) {
   const row = template("packageTemplate");
   const [owner, name] = pkg.name.split("/");
@@ -188,35 +286,67 @@ function renderPackage(pkg) {
     link.setAttribute("aria-haspopup", "dialog");
     link.title = t("查看版本记录", "View version history");
   }
-  row.querySelector(".versions span").textContent = "v" + pkg.vers;
+  row.querySelector(".versions span").textContent = pkg.vers;
   row.querySelector(".versions").setAttribute("aria-label", pkg.name + t(" 的版本记录", " version history"));
   row.querySelector("p").textContent = summary(pkg);
-  row.querySelector("code").textContent = addCommand(pkg);
+  if (pkg.bins.length) {
+    row.querySelector(".cli-tag").hidden = false;
+    const bins = row.querySelector(".bin-list");
+    bins.hidden = false;
+    bins.textContent = t("命令", "Commands") + " · " + pkg.bins.join(", ");
+    bins.title = t("选择要安装的命令", "Choose commands to install");
+  }
+  const time = row.querySelector("time");
+  if (pkg.indexed_at) {
+    time.hidden = false;
+    time.dateTime = pkg.indexed_at;
+    time.textContent = pkg.indexed_at.slice(0, 10);
+    time.title = t("此版本收录于 ", "Version indexed on ") + pkg.indexed_at.replace("T", " ").replace("Z", " UTC");
+    time.setAttribute("aria-label", time.title);
+  }
+  row.querySelector("code").textContent = pkg.bins.length
+    ? installCommand(pkg, matchingCommand(pkg)) : addCommand(pkg);
   setCopyLabel(row.querySelector(".snippet"));
   return row;
 }
 
 function renderList() {
   const terms = query.value.toLowerCase().split(/\s+/).filter(Boolean);
-  const matches = catalog?.filter(pkg => (!pureOnly || pkg.pure) && terms.every(term => pkg.search.includes(term))) ?? [];
-  byId("label").textContent = (terms.length || pureOnly) ? t("搜索结果", "Results") : t("全部包", "All packages");
+  const matches = catalog?.filter(pkg => (!pureOnly || pkg.pure) && (!cliOnly || pkg.bins.length)
+    && terms.every(term => pkg.search.includes(term))) ?? [];
+  matches.sort((a, b) => {
+    if (sort.value === "recent") {
+      const diff = (b.indexed_at ?? "").localeCompare(a.indexed_at ?? "");
+      if (diff) return diff;
+    }
+    return a.name.localeCompare(b.name, "en");
+  });
+  const filtered = terms.length || pureOnly || cliOnly;
+  byId("label").textContent = filtered ? t("搜索结果", "Results") : t("全部包", "All packages");
+  const last = Math.max(1, Math.ceil(matches.length / pageSize));
+  if (catalog && page > last) {
+    page = last;
+    updateQuery();
+  }
+  const start = (page - 1) * pageSize;
+  const end = Math.min(start + pageSize, matches.length);
+  renderPages(matches.length, start, end, last);
   byId("count").hidden = !catalog;
   byId("count").textContent = matches.length;
-  list.replaceChildren(...matches.map(renderPackage));
+  list.replaceChildren(...matches.slice(start, end).map(renderPackage));
   notice.hidden = matches.length > 0;
   byId("retry").hidden = !failed;
-  byId("clear").hidden = !catalog?.length || (!terms.length && !pureOnly);
+  byId("clear").hidden = !catalog?.length || !filtered;
   if (!notice.hidden) {
     let message = t("正在加载包索引…", "Loading packages…");
     if (failed) message = t("暂时无法加载包索引。", "Could not load the catalog.");
+    else if (cliOnly && catalog && !catalog.some(pkg => pkg.bins.length))
+      message = t("当前收录的包还没有声明命令行工具。", "No indexed packages declare CLI tools yet.");
     else if (catalog) message = catalog.length
       ? t("没有匹配的包，换个关键词试试。", "No matches. Try a different search.")
       : t("暂时还没有收录的包。", "No packages have been published yet.");
     notice.querySelector("p").textContent = message;
   }
-  const example = matches[0] ?? catalog?.[0];
-  byId("manifest").hidden = !example;
-  byId("example").textContent = example ? addCommand(example) : "";
   for (const button of document.querySelectorAll("aside .snippet")) setCopyLabel(button);
 }
 
@@ -233,11 +363,17 @@ async function loadCatalog() {
   renderList();
   try {
     const data = await (await load("index.json")).json();
-    const validName = /^[a-z0-9][a-z0-9_-]{0,63}\/[a-z0-9][a-z0-9_-]{0,63}$/;
     catalog = data.packages.map(pkg => {
-      if (!validName.test(pkg.name) || !pkg.vers) throw new Error("Invalid package record");
-      return { ...pkg, search: [pkg.name, pkg.description, pkg.description_zh, pkg.license, pkg.pure ? "pure" : ""].join(" ").toLowerCase() };
-    }).sort((a, b) => a.name.localeCompare(b.name));
+      const bins = pkg.bins ?? [];
+      if (!validName.test(pkg.name) || !validVersion.test(pkg.vers) || !Array.isArray(bins) ||
+          bins.some(name => typeof name !== "string" || !/^[a-z0-9][a-z0-9_-]{0,63}$/.test(name) || name === "lin")) {
+        throw new Error("Invalid package record");
+      }
+      const indexed_at = typeof pkg.indexed_at === "string" && Number.isFinite(Date.parse(pkg.indexed_at))
+        ? pkg.indexed_at : "";
+      const search = [pkg.name, pkg.description, pkg.description_zh, pkg.license, ...bins, pkg.pure ? "pure" : ""];
+      return { ...pkg, bins, indexed_at, search: search.join(" ").toLowerCase() };
+    });
     if (data.generated) {
       byId("updated").hidden = false;
       byId("updated").querySelector("time").textContent = data.generated;
@@ -257,7 +393,7 @@ function repository(git) {
 
 function renderVersion(entry, pkg) {
   const row = template("versionTemplate");
-  row.querySelector("strong").textContent = "v" + entry.vers;
+  row.querySelector("strong").textContent = entry.vers;
   row.querySelector("code").textContent = dependency(entry);
   setCopyLabel(row.querySelector("button"));
   const link = row.querySelector("a");
@@ -281,6 +417,7 @@ async function openPackage() {
   const { signal } = request;
 
   byId("packageTitle").textContent = pkg.name;
+  renderCommands(pkg);
   byId("description").textContent = summary(pkg);
   byId("raw").href = "./" + pkg.name;
   const repo = repository(pkg.git);
@@ -302,7 +439,7 @@ async function openPackage() {
     const raw = await (await load("./" + pkg.name, signal)).text();
     if (signal.aborted) return;
     const entries = raw.split(/\r?\n/).filter(line => line.trim()).map(line => JSON.parse(line));
-    if (!entries.length || entries.some(entry => entry.name !== pkg.name || !entry.vers)) {
+    if (!entries.length || entries.some(entry => entry.name !== pkg.name || !validVersion.test(entry.vers))) {
       throw new Error("Invalid version records");
     }
     // The catalog chooses the default version. Show other records in reverse publication order.
@@ -343,7 +480,14 @@ byId("retry").addEventListener("click", loadCatalog);
 byId("retryVersions").addEventListener("click", openPackage);
 window.addEventListener("hashchange", openPackage);
 
-query.value = params.get("q") ?? "";
+window.addEventListener("popstate", () => {
+  // Keep the original link in the DOM for native dialog focus restoration.
+  if (currentQuery === location.search) return;
+  currentQuery = location.search;
+  readQuery();
+  renderList();
+});
+readQuery();
 translate();
 loadCatalog();
 load("config.json").then(response => response.json()).then(config => {

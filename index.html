@@ -60,7 +60,7 @@
     <section class="intro">
       <div class="intro-text">
         <h1><span>Lin</span> <span data-en="Packages">包索引</span></h1>
-        <p data-en="Find a library and copy its dependency into lin.toml.">查找开源库，复制依赖声明到 lin.toml。</p>
+        <p data-en="Find a library for your project or a command for your terminal.">为项目添加依赖，或为终端安装命令行工具。</p>
       </div>
       <img src="parcels.png" alt="" width="350" height="217">
       <div class="search" role="search">
@@ -72,14 +72,26 @@
 
     <div class="layout">
       <section aria-labelledby="resultsTitle">
-        <div class="list-header">
-          <h2 id="resultsTitle" aria-live="polite"><span id="label">全部包</span> <span id="count" hidden></span></h2>
+        <div class="list-header" id="results">
+          <h2 id="resultsTitle" tabindex="-1" aria-live="polite"><span id="label">全部包</span> <span id="count" hidden></span></h2>
           <div class="list-controls">
             <button id="pureFilter" class="filter-pill" type="button" aria-pressed="false" data-en="Pure Lin">纯 Lin</button>
-            <small id="updated" hidden><span data-en="Updated">更新于</span> <time></time></small>
+            <button id="cliFilter" class="filter-pill" type="button" aria-pressed="false" data-en="CLI tools">命令行工具</button>
+            <label class="sort">
+              <span class="sr-only" data-en="Sort packages">包排序方式</span>
+              <select id="sort">
+                <option value="recent" data-en="Newest">最近收录</option>
+                <option value="name" data-en="Name A–Z">名称 A–Z</option>
+              </select>
+            </label>
           </div>
         </div>
+        <div class="list-info" hidden>
+          <span id="range" role="status"></span>
+          <div id="quickPages" class="pagination"></div>
+        </div>
         <div id="packages" aria-busy="true"></div>
+        <div id="pages" class="pagination" role="navigation" hidden></div>
         <div id="notice" role="status">
           <p>正在加载包索引…</p>
           <button id="retry" hidden data-en="Try again">重新加载</button>
@@ -90,18 +102,20 @@
 
       <aside>
         <section class="instructions">
-          <h2 data-en="Use a package">使用包</h2>
-          <p data-en="In 0.12.0-dev, add a package from your project directory.">使用 0.12.0-dev，在项目目录添加依赖。</p>
-          <button class="snippet" id="manifest" data-copy hidden>
-            <code id="example"></code>
-            <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
-          </button>
-          <p data-en="Commit lin.lock. To upgrade within your constraints, run">提交 lin.lock。需要升级依赖时运行</p>
+          <h2 data-en="Start with Grove">从 Grove 开始</h2>
+          <p data-en="Grove extends Lin with modules for dates, configuration, HTTP and more. Add it from the folder containing lin.toml.">Grove 是社区维护的纯 Lin 扩展库，提供日期、配置、HTTP 等模块。在 lin.toml 所在目录执行</p>
           <button class="snippet" data-copy>
-            <code>lin update</code>
+            <code>lin add lin-community/grove</code>
             <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
           </button>
-          <a class="more" href="../lin/guide/#cli-packages/manifest-deps"><span data-en="Package management guide">查看包管理手册</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <p data-en="Import the modules you need in your Lin code.">在 Lin 代码里按需导入模块。</p>
+          <button class="snippet" data-copy>
+            <code>import grove.datetime as dt</code>
+            <svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+          <p data-en="Commit lin.toml and lin.lock together. Run lin update for compatible upgrades.">将 lin.toml 和 lin.lock 一起提交。需要升级兼容版本时执行 lin update。</p>
+          <a class="more" href="../lin/guide/#cli-packages/manifest-deps"><span data-en="Full example and package guide">完整示例与包管理手册</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="more" href="https://github.com/lin-community/grove"><span data-en="Grove on GitHub">Grove 项目主页</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
         </section>
         <section class="registry">
           <h2 data-en="Registry URL">索引地址</h2>
@@ -122,6 +136,7 @@
       <a href="../lin/" data-en="Lin website">Lin 官网</a>
       <a href="https://github.com/linlang-dev/packages">GitHub</a>
       <a href="index.json" data-en="Catalog JSON">目录数据</a>
+      <small id="updated" hidden><span data-en="Index updated">索引更新于</span> <time></time></small>
     </div>
   </footer>
 
@@ -129,11 +144,15 @@
     <article>
       <div class="badge"><svg class="icon" aria-hidden="true"><use href="#box"/></svg></div>
       <div class="summary">
-        <h3><a class="package-link"><span class="owner"></span><strong></strong></a><span class="pure-tag" hidden>Pure</span></h3>
+        <h3><a class="package-link"><span class="owner"></span><strong></strong></a><span class="pure-tag" hidden>Pure</span><span class="cli-tag" hidden>CLI</span></h3>
         <p></p>
-        <button class="snippet" data-copy>
-          <code></code><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
-        </button>
+        <div class="row-actions">
+          <a class="bin-list" hidden></a>
+          <button class="snippet" data-copy>
+            <code></code><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
+          </button>
+          <time hidden></time>
+        </div>
       </div>
       <a class="versions"><span></span><svg class="icon" aria-hidden="true"><use href="#next"/></svg></a>
     </article>
@@ -153,6 +172,13 @@
       <a id="raw" class="more" target="_blank" rel="noopener">JSONL <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
       <button id="shareLink" class="more" data-copy><span data-en="Copy link">复制链接</span><svg class="icon" aria-hidden="true"><use href="#share"/></svg></button>
     </div>
+    <section id="commands" hidden>
+      <h3 data-en="Install command-line tools">安装命令行工具</h3>
+      <label><span data-en="Command">选择命令</span> <select id="binary"></select></label>
+      <button id="install" class="snippet" data-copy>
+        <code></code><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>
+      </button>
+    </section>
     <h3 data-en="Versions · copy a lin.toml entry">版本记录 · 复制 lin.toml 声明</h3>
     <div id="versions" aria-live="polite"></div>
     <button id="retryVersions" hidden data-en="Try again">重新加载</button>
@@ -174,7 +200,8 @@
     </div>
     <ol>
       <li data-en="In a public GitHub repository, commit a root lin.toml with the repository name and a SemVer version such as 0.1.0.">在公开的 GitHub 仓库根目录提交 lin.toml，填写与仓库同名的包名和版本号，例如 0.1.0。</li>
-      <li data-en="Check with lin publish --dry-run (0.12.0-dev). Run lin publish to push only the version tag.">用 0.12.0-dev 运行 lin publish --dry-run 检查。通过后执行 lin publish 推送标签。</li>
+      <li data-en="Declare each command-line tool in a separate [[bin]] table with a name and entry. Skip this for libraries.">如果包提供命令行工具，为每个命令单独声明一个 [[bin]]，填写 name 和 entry。纯库可以跳过此步。</li>
+      <li data-en="Run lin publish --dry-run to check the package. Run lin publish to push its version tag without a v prefix.">运行 lin publish --dry-run 检查包，再用 lin publish 推送不带 v 前缀的版本标签。</li>
       <li data-en="Register the repository once using the link printed by the CLI. After approval the index checks tags every 15 minutes. Each version stays pinned to its original commit.">首次发布时，打开命令输出的链接申请登记。审核通过后，索引每 15 分钟检查新标签，已收录版本永久固定到原提交。</li>
     </ol>
     <div class="links">

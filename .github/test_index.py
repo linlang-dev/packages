@@ -167,6 +167,58 @@ class IndexTest(unittest.TestCase):
         with self.assertRaises(index.Invalid):
             index.validate_record("bob/app", bad_row)
 
+    def test_multiple_commands_and_default_name(self):
+        self.api.files[self.sha] += '\n[[bin]]\nentry = "cmd/demo"\n[[bin]]\nname = "demo-fmt"\n'
+        self.register()
+        row = json.loads(self.record.read_bytes())
+        self.assertEqual(row["bins"], ["demo", "demo-fmt"])
+        self.assertEqual(self.catalog()["bins"], row["bins"])
+        self.assertEqual(self.catalog()["indexed_at"], row["indexed_at"])
+        self.assertTrue(row["indexed_at"].endswith("Z"))
+        self.api.release("0.2.0-beta", '[[bin]]\nname = "preview"')
+        self.assertFalse(index.sync(self.root, self.api))
+        self.assertEqual(self.catalog()["bins"], row["bins"])
+        self.api.release("0.2.0")
+        self.assertFalse(index.sync(self.root, self.api))
+        self.assertNotIn("bins", self.catalog())
+
+    def test_malformed_command_declarations(self):
+        base = self.api.files[self.sha] + "\n"
+        for extra in ('[bin]\nname = "demo"', '[[bin]]\nname = "lin"', '[[bin]]\nname = 42',
+                      '[[bin]]\nname = "--force"', '[[bin]]\nname = "bad path"',
+                      '[[bin]]\nentry = "../cmd"', '[[bin]]\nentry = "D:/other"',
+                      '[[bin]]\nname = "demo"\n[[bin]]'):
+            with self.subTest(extra=extra), self.assertRaises(index.Invalid):
+                index.manifest_metadata(base + extra, self.name, "0.1.0", {})
+        self.register()
+        for fields in ({"bins": ["lin"]}, {"bins": ["test", "test"]}, {"indexed_at": "yesterday"}):
+            with self.assertRaises(index.Invalid):
+                index.validate_record(self.name, json.loads(self.record.read_bytes()) | fields)
+
+    def test_backfill_keeps_history_and_original_index_date(self):
+        self.register()
+        old = json.loads(self.record.read_bytes())
+        del old["indexed_at"]
+        line = json.dumps(old)
+        self.record.write_bytes((line + "\n").encode())
+        index.write_json(self.root / "index.json", {
+            "generated": "2026-12-12", "packages": index.catalog_rows(*index.load_index(self.root))
+        })
+        self.api.files[self.sha] += '\n[[bin]]\nname = "demo-cli"'
+        history = "@1000000000\n+" + line + "\n@1100000000\n+" + line + "\n"
+        with patch.object(index.subprocess, "check_output", return_value=history):
+            self.assertFalse(index.sync(self.root, self.api))
+        self.assertEqual(self.record.read_text(), line + "\n")
+        self.assertEqual(self.catalog()["indexed_at"], "2001-09-09T01:46:40Z")
+        self.assertEqual(self.catalog()["bins"], ["demo-cli"])
+        self.api.reads.clear()
+        self.assertFalse(index.sync(self.root, self.api))
+        self.assertEqual(self.api.reads, [])
+        self.api.release("0.2.0")
+        self.assertFalse(index.sync(self.root, self.api))
+        self.assertNotIn("bins", self.catalog())
+        self.assertNotEqual(self.catalog()["indexed_at"], "2001-09-09T01:46:40Z")
+
     def test_catalog_and_pr_integrity(self):
         self.register()
         with patch.object(index.subprocess, "check_output", return_value=b"alice/demo\0"):
@@ -237,6 +289,11 @@ class IndexTest(unittest.TestCase):
             "src/lib_test.lin": "import std.ffi\n@Test fun T() {}",
         })
         self.assertTrue(index.archive_is_pure(pure_tar, "src"))
+
+        cli_tar = self.make_tarball({"src/lib.lin": pure_src, "cmd/tool.lin": "import std.ffi"})
+        entries = index.manifest_entries('[package]\nname = "demo"\n[[bin]]\nentry = "cmd/tool.lin"')
+        self.assertFalse(index.archive_is_pure(cli_tar, *entries))
+        self.assertFalse(index.archive_is_pure(cli_tar, "src", "cmd"))
 
         ffi_tar = self.make_tarball({
             "src/lib.lin": "import std.ffi\npub fun Open() {}",
