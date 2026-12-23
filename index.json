@@ -730,6 +730,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/tiktoken",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/tiktoken",
+      "description": "Pure-Lin O(N log N) BPE tokenizer compatible with OpenAI cl100k_base and o200k_base (zero third-party dependencies).",
+      "description_zh": "纯 Lin 实现的 O(N log N) BPE 分词器，兼容 OpenAI cl100k_base 与 o200k_base（零第三方依赖）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T01:57:28Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/tls",
       "vers": "0.2.0",
       "git": "https://github.com/lin-community/tls",
