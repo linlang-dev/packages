@@ -1127,6 +1127,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/xml",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/xml",
+      "description": "Pure-Lin, zero-dependency XML 1.0 pull parser, flat-arena DOM, and strict-escaping writer with DTD/ENTITY expansion disabled by default.",
+      "description_zh": "纯 Lin 零依赖 XML 1.0 拉取式解析器、扁平 Arena DOM 与严格转义写入器，默认彻底禁用 DTD/ENTITY 展开。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T08:27:00Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/yaml",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/yaml",
