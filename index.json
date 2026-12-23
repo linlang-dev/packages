@@ -479,6 +479,16 @@
       "indexed_at": "2026-12-23T08:43:01Z"
     },
     {
+      "name": "lin-community/graphql",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/graphql",
+      "description": "Zero-dependency pure-Lin Sans-IO GraphQL (October 2021) lexer, flat-arena parser, fragment-expanding DoS validator, and immutable schema executor.",
+      "description_zh": "零依赖纯 Lin Sans-IO GraphQL（October 2021）词法器、扁平 Arena 解析器、片段展开防 DoS 校验器与不可变 Schema 执行器。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T14:07:06Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/grove",
       "vers": "0.3.2",
       "git": "https://github.com/lin-community/grove",
