@@ -372,6 +372,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/faker",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/faker",
+      "description": "Deterministic, zero-dependency fake data generator (en / zh-CN) with injected RNG.",
+      "description_zh": "确定性的零依赖假数据生成库（支持 en / zh-CN），使用注入式 RNG。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T08:37:18Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/font",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/font",
