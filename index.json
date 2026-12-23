@@ -339,12 +339,12 @@
     },
     {
       "name": "lin-community/jwt",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/jwt",
-      "description": "Pure-Lin RFC 7519 JSON Web Token (JWT) signing, constant-time verification (HS256/HS384/HS512), claims validation, and Bearer helpers.",
-      "description_zh": "纯 Lin 实现的 RFC 7519 JWT 签发、恒定时间验签（HS256/HS384/HS512）、声明校验与 OAuth2 Bearer 提取库。",
+      "description": "Pure-Lin RFC 7519/7515/7517 JWT/JWS signing and verification (HS256/384/512, EdDSA, ES256, RS256/384/512, PS256/384/512), JWKS parsing, claims validation, and Bearer helpers.",
+      "description_zh": "纯 Lin 实现的 RFC 7519/7515/7517 JWT/JWS 签发与验签（HS256/384/512、EdDSA、ES256、RS256/384/512、PS256/384/512）、JWKS 解析、声明校验与 OAuth2 Bearer 提取库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:50:03Z",
+      "indexed_at": "2026-12-23T01:49:00Z",
       "pure": true
     },
     {
