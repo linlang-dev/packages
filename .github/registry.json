@@ -58,10 +58,6 @@
     "repository_id": 1504803295,
     "owner_id": 370594606
   },
-  "lin-community/decimal": {
-    "repository_id": 1507945691,
-    "owner_id": 370594606
-  },
   "lin-community/derive": {
     "repository_id": 1501891805,
     "owner_id": 370594606
@@ -147,10 +143,6 @@
   },
   "lin-community/jpeg": {
     "repository_id": 1504080589,
-    "owner_id": 370594606
-  },
-  "lin-community/json-schema": {
-    "repository_id": 1507945771,
     "owner_id": 370594606
   },
   "lin-community/jwt": {
@@ -292,10 +284,6 @@
     "description_zh": "解析和比较语义版本号，检查版本是否满足指定约束。支持 SemVer 2.0.0。",
     "license": "Apache-2.0"
   },
-  "lin-community/sql-builder": {
-    "repository_id": 1507945849,
-    "owner_id": 370594606
-  },
   "lin-community/sqlite": {
     "repository_id": 1503436697,
     "owner_id": 370594606
@@ -306,10 +294,6 @@
   },
   "lin-community/tar": {
     "repository_id": 1501804597,
-    "owner_id": 370594606
-  },
-  "lin-community/tiktoken": {
-    "repository_id": 1507945924,
     "owner_id": 370594606
   },
   "lin-community/tls": {
