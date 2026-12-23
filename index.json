@@ -930,6 +930,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/vec-index",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/vec-index",
+      "description": "Pure Lin embedded vector search index with Flat, HNSW, SQ8 quantization, metadata filtering, and CRC32 snapshots",
+      "description_zh": "纯 Lin 嵌入式向量检索引擎，支持 Flat 精确检索、HNSW 图索引、SQ8 标量量化、元数据过滤与 CRC32 快照持久化",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T07:12:13Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/vecmath",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/vecmath",
