@@ -54,6 +54,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/asn1",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/asn1",
+      "description": "Pure-Lin, zero-dependency strict ASN.1 DER/PEM codec with Flat Arena TLV, OID registry (including SM2/SM3/ML-KEM/ML-DSA), and X.509 v3 / PKCS#10 CSR support.",
+      "description_zh": "纯 Lin 零依赖严格 ASN.1 DER/PEM 编解码器，基于扁平 Arena TLV，内置常用 OID（含 SM2/SM3/ML-KEM/ML-DSA），支持 X.509 v3 证书摘要与 PKCS#10 CSR 构建。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T06:53:05Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/audio",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/audio",
