@@ -785,6 +785,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/mp3",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/mp3",
+      "description": "Pure-Lin MPEG-1 Layer III (MP3) frame decoder, ID3v1/ID3v2.3/2.4 tag parser, and Xing/VBRI inspector.",
+      "description_zh": "纯 Lin 实现的 MPEG-1 Layer III（MP3）帧解码器、ID3v1/ID3v2.3/2.4 标签解析器与 Xing/VBRI 信息检查器。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T15:13:01Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/mqtt",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/mqtt",
