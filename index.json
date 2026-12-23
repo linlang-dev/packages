@@ -134,6 +134,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/chart",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/chart",
+      "description": "Pure-Lin SVG and anti-aliased PNG charting library supporting Line, Bar, Area, Scatter, Pie, Nice-Number auto scales, and three editorial themes.",
+      "description_zh": "纯 Lin 数据图表渲染库，支持矢量 SVG 与抗锯齿 PNG 双后端、折线/柱状/面积/散点/饼图、Nice-Number 自动刻度及三套现代主题。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T07:19:15Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cli-gen",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/cli-gen",
