@@ -960,6 +960,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/tilemap",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/tilemap",
+      "description": "Pure-Lin, zero-dependency, renderer-agnostic orthogonal Tiled JSON tilemap parser, collision/object query engine, and viewport culler.",
+      "description_zh": "纯 Lin 零依赖、与渲染器无关的正交 Tiled JSON 瓦片地图解析、碰撞/对象查询与视口裁剪库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T07:34:23Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/tls",
       "vers": "0.2.1",
       "git": "https://github.com/lin-community/tls",
