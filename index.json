@@ -805,6 +805,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/nacos",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/nacos",
+      "description": "Pure-Lin Nacos v2 OpenAPI and Consul HTTP API client: config get/publish/remove, MD5 long-polling watch, service registration, heartbeat, weighted healthy instance selection, Consul KV/health APIs, and resilience backoff retries.",
+      "description_zh": "纯 Lin 的 Nacos v2 OpenAPI 与 Consul HTTP API 客户端：配置读取/发布/删除、MD5 长轮询监听、服务注册/心跳/注销、健康实例加权轮询挑选、Consul KV 与健康服务接口，内置 resilience 退避重试。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T14:39:41Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/nats",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/nats",
