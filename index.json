@@ -348,6 +348,16 @@
       "indexed_at": "2026-12-22T17:00:31Z"
     },
     {
+      "name": "lin-community/json-schema",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/json-schema",
+      "description": "Pure-Lin JSON Schema Draft 2020-12 compiler and validator with a flat arena, precompiled regex patterns, and structured validation errors.",
+      "description_zh": "纯 Lin JSON Schema Draft 2020-12 编译器与校验器，采用扁平 Arena、预编译正则与结构化校验错误报告。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T01:56:57Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/jwt",
       "vers": "0.2.0",
       "git": "https://github.com/lin-community/jwt",
