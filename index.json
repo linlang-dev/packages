@@ -184,6 +184,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/cdp",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/cdp",
+      "description": "Pure-Lin Chrome DevTools Protocol (CDP) client with loopback HTTP target discovery and WebSocket JSON-RPC.",
+      "description_zh": "纯 Lin Chrome DevTools Protocol（CDP）客户端，支持环回 HTTP Target 发现与 WebSocket JSON-RPC 通信。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T17:58:15Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/chart",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/chart",
