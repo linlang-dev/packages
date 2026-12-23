@@ -124,6 +124,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/can",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/can",
+      "description": "Pure Lin @NoGC CAN 2.0A/2.0B/CAN-FD frame codec and DBC signal parser/encoder.",
+      "description_zh": "纯 Lin @NoGC CAN 2.0A/2.0B/CAN-FD 帧编解码与 DBC 信号解析/编码库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T07:13:45Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cli-gen",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/cli-gen",
