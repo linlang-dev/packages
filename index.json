@@ -273,6 +273,16 @@
       "indexed_at": "2026-12-22T17:00:02Z"
     },
     {
+      "name": "lin-community/diff",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/diff",
+      "description": "Pure-Lin Myers O(ND) linear-space diff with unified patch parse/apply and line/word/char comparison.",
+      "description_zh": "纯 Lin 线性空间 Myers O(ND) 差异库，支持 Unified Diff 解析与应用、路径安全校验及行/词/字符级对比。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T08:36:37Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/dns",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/dns",
