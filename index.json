@@ -952,6 +952,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/replay",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/replay",
+      "description": "Pure-Lin deterministic LREP binary frame-input recorder and replayer with CRC32 integrity, optional integer/fixed-point state hashes, and strict pre-allocation limits.",
+      "description_zh": "纯 Lin 确定性 LREP 帧输入二进制录制与回放库，支持 CRC32 校验、可选整数/定点数状态哈希以及严格的预分配上限防护。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T11:38:03Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/resilience",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/resilience",
