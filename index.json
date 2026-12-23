@@ -194,6 +194,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/clickhouse",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/clickhouse",
+      "description": "Lightweight pure-Lin ClickHouse HTTP client with parameterized queries, bounded JSONEachRow/TSV parsing, gzip batch inserts, and session header support.",
+      "description_zh": "轻量纯 Lin ClickHouse HTTP 客户端，支持参数化查询、有界 JSONEachRow/TSV 解析、gzip 批量写入与会话请求头。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T14:08:21Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/coap",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/coap",
