@@ -396,6 +396,10 @@
     "repository_id": 1501805849,
     "owner_id": 370594606
   },
+  "lin-community/tsdb-ring": {
+    "repository_id": 1508259954,
+    "owner_id": 370594606
+  },
   "lin-community/ulid": {
     "repository_id": 1501759314,
     "owner_id": 370594606
