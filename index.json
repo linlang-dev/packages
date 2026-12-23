@@ -84,6 +84,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/audio-mixer",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/audio-mixer",
+      "description": "Pure-Lin mono/stereo software audio mixer with linear resampling, pan, fades, looping, 2D distance attenuation, soft clipping, and voice limits.",
+      "description_zh": "纯 Lin 单声道/立体声软件混音器，支持线性重采样、声像、淡入淡出、循环、二维距离衰减、软限幅与声部硬上限。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T07:33:03Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/auth-extra",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/auth-extra",
