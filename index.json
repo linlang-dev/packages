@@ -244,6 +244,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/db",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/db",
+      "description": "Pure-Lin unified database abstraction layer (database/sql / JDBC-lite) with DbValue, Row, Tx, Savepoint, WithTx, MockDriver, and MySQL/PostgreSQL/sql-builder adapters.",
+      "description_zh": "纯 Lin 统一数据库抽象层（对标 database/sql 与 JDBC-lite），提供 DbValue、Row、Tx、Savepoint、WithTx、MockDriver 以及 MySQL、PostgreSQL 与 sql-builder 适配。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T14:05:49Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/decimal",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/decimal",
