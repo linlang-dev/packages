@@ -134,6 +134,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/brotli",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/brotli",
+      "description": "Pure-Lin zero-dependency RFC 7932 Brotli decompressor and LZ77/Huffman compressor.",
+      "description_zh": "纯 Lin 零依赖 RFC 7932 Brotli 解压器与 LZ77/Huffman 压缩器。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T08:35:13Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/bytes",
       "vers": "0.3.2",
       "git": "https://github.com/lin-community/bytes",
