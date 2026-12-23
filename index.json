@@ -520,12 +520,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/grove",
-      "description": "Pure-Lin batteries-included standard extension kit: structured logging, web framework, HTTP/HTTPS client, unified config, CLI toolkit, image processing, datetime, HTML, templates, rich test assertions/fixtures, high-level crypto primitives, and safe archive utilities.",
-      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件：结构化日志、安全 Web 框架、开箱即用的 HTTP/HTTPS 客户端、统一配置加载、CLI 工具箱、图像处理、日期时间、HTML 解析、模板引擎、富诊断测试断言/夹具、高层密码学原语与安全归档工具。",
+      "description": "Pure-Lin batteries-included standard extension kit (20 modules, zero FFI): structured logging, web framework, HTTP/HTTPS client with proxy & streaming download, unified config, CLI toolkit, image processing, datetime, HTML, templates, testing, crypto/JWT, safe archives, fs, id, csv, task, desktop shell core, and validate.",
+      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（20 模块永久封盘、零 FFI）：结构化日志、Web 框架、支持代理与流式下载的 HTTP/HTTPS 客户端、统一配置、CLI 工具箱、图像处理、日期时间、HTML、模板、测试断言、密码学/JWT、安全归档、fs、id、csv、task、desktop 纯 Lin 桌面核心与 validate 校验脱敏。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T09:43:41Z",
+      "indexed_at": "2026-12-23T16:11:45Z",
       "pure": true
     },
     {
