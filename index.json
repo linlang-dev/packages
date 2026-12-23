@@ -696,6 +696,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/memcached",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/memcached",
+      "description": "Zero-dependency pure-Lin Memcached client with Sans-IO ASCII text and binary (0x80/0x81) protocol codecs, strict key validation, and pre-allocation limits.",
+      "description_zh": "零依赖纯 Lin Memcached 客户端：内置 Sans-IO 文本协议与二进制协议（0x80/0x81）编解码器、严格键校验与分配前硬预算限制。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T14:07:41Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/miniaudio",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/miniaudio",
