@@ -1023,6 +1023,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/prop-test",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/prop-test",
+      "description": "Zero-dependency pure-Lin property-based testing with deterministic SplitMix64 RNG, composable generators, automatic shrinking, and bounded state-machine model checking.",
+      "description_zh": "零依赖纯 Lin 属性测试库，提供确定性 SplitMix64 随机数、可组合生成器、自动最小反例缩减（Shrinking）与有界状态机模型检查。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T15:14:16Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/protobuf",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/protobuf",
