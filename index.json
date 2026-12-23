@@ -873,6 +873,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/qr",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/qr",
+      "description": "Pure-Lin, zero-dependency ISO/IEC 18004 QR Code Version 1-40 and Code128 barcode encoder with SVG/ASCII/RGBA output.",
+      "description_zh": "纯 Lin 零依赖 ISO/IEC 18004 QR Code 1-40 版与 Code128 条码编码器，支持 SVG/ASCII/RGBA 输出。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T08:36:11Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/raylib",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/raylib",
