@@ -14,6 +14,16 @@
       "indexed_at": "2026-12-20T10:28:26Z"
     },
     {
+      "name": "lin-community/acme",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/acme",
+      "description": "Pure-Lin RFC 8555 ACME v2 client with Sans-IO state machine, EdDSA/ES256 JWS strict jwk/kid switching, pluggable HTTP-01/DNS-01 hooks, CSR finalization, certificate chain validation, and deterministic renewal checks.",
+      "description_zh": "纯 Lin RFC 8555 ACME v2 客户端，提供 Sans-IO 状态机、EdDSA/ES256 JWS 严格 jwk/kid 切换、可插拔 HTTP-01/DNS-01 钩子、CSR 终结、证书链校验与确定性续期判断。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T08:33:04Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/amqp",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/amqp",
