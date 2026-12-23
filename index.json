@@ -549,6 +549,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/highlight",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/highlight",
+      "description": "Zero-dependency pure-Lin single-pass lexical syntax highlighter for 10 languages with XSS-safe HTML (light/dark CSS themes) and 24-bit ANSI output.",
+      "description_zh": "零依赖纯 Lin 单遍词法语法高亮库，支持 10 种语言、XSS 安全 HTML（亮/暗双主题 CSS）与 24-bit ANSI 终端输出。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T15:12:26Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/hmac",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/hmac",
