@@ -1389,6 +1389,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/web-kit",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/web-kit",
+      "description": "Pure-Lin zero-reflection, white-box scan-resistant enterprise application framework built on grove.web (successor to sprout).",
+      "description_zh": "架在 grove.web 之上的纯 Lin 零反射、白盒抗扫描企业级应用骨架框架（sprout 更名继任包）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T15:37:20Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/webauthn",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/webauthn",
