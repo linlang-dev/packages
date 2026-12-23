@@ -35,12 +35,12 @@
     },
     {
       "name": "lin-community/android-bridge",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/android-bridge",
       "description": "Pure-Lin std.gen Android JNI & Kotlin bridge generator with Gradle/NDK starter template for 16KB-aligned Android shared libraries.",
       "description_zh": "基于 std.gen 的纯 Lin Android JNI 与 Kotlin 桥接代码生成器，附带 16KB 对齐 .so 的 Gradle/NDK 工程模板。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:48:36Z",
+      "indexed_at": "2026-12-23T08:42:25Z",
       "pure": true
     },
     {
@@ -235,12 +235,12 @@
     },
     {
       "name": "lin-community/dataframe",
-      "vers": "0.1.4",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/dataframe",
-      "description": "Pure-Lin columnar DataFrame, Series, CSV/NDJSON codecs, and Apache Parquet (Thrift Compact + RLE/Bit-Packing + Snappy) reader/writer.",
-      "description_zh": "纯 Lin 实现的列式 DataFrame、Series、CSV/NDJSON 编解码器及 Apache Parquet（Thrift Compact + RLE/位打包 + Snappy）读写库。",
+      "description": "Pure-Lin columnar DataFrame, Series, CSV/NDJSON codecs, and Apache Parquet Pro (Thrift Compact, RLE_DICTIONARY, DATA_PAGE_V2, RowGroup Statistics/Pushdown, Snappy/Gzip/Zstd/LZ4_RAW) reader/writer.",
+      "description_zh": "纯 Lin 实现的列式 DataFrame、Series、CSV/NDJSON 编解码器及 Apache Parquet Pro（Thrift Compact、RLE_DICTIONARY、DATA_PAGE_V2、RowGroup 统计与谓词下推、Snappy/Gzip/Zstd/LZ4_RAW）读写库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:48:58Z",
+      "indexed_at": "2026-12-23T08:42:40Z",
       "pure": true
     },
     {
@@ -255,12 +255,12 @@
     },
     {
       "name": "lin-community/derive",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/derive",
       "description": "Pure-Lin std.gen source generator for @Debug, @Clone, @Builder, and @Eq struct and enum derivations.",
       "description_zh": "基于 std.gen 的纯 Lin 派生代码生成器，支持 @Debug、@Clone、@Builder 与 @Eq 自动生成。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:49:02Z",
+      "indexed_at": "2026-12-23T08:42:43Z",
       "pure": true
     },
     {
@@ -314,12 +314,12 @@
     },
     {
       "name": "lin-community/dts",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/dts",
       "description": "Pure-Lin std.gen TypeScript .d.ts declaration generator for Lin WebAssembly and ES Module JS exports.",
       "description_zh": "基于 std.gen 的纯 Lin TypeScript .d.ts 类型声明生成器，面向 WebAssembly 与 ES Module JS 导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:49:11Z",
+      "indexed_at": "2026-12-23T08:42:48Z",
       "pure": true
     },
     {
@@ -393,12 +393,12 @@
     },
     {
       "name": "lin-community/font",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/font",
       "description": "Pure-Lin TrueType (glyf/loca) font parser, glyph outline extractor, and anti-aliased software rasterizer.",
       "description_zh": "纯 Lin 实现的 TrueType (glyf/loca) 字体解析、字形轮廓提取与抗锯齿软件光栅化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:49:17Z",
+      "indexed_at": "2026-12-23T08:42:55Z",
       "pure": true
     },
     {
@@ -461,12 +461,12 @@
     },
     {
       "name": "lin-community/godot",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/godot",
       "description": "Godot 4 GDExtension 4.2-4.4 C ABI SDK, math/Variant value types, extension registry, and std.gen binding & .gdextension manifest generator.",
       "description_zh": "Godot 4 GDExtension 4.2-4.4 C ABI 开发套件、数学与 Variant 值类型、扩展注册表以及基于 std.gen 的绑定与 .gdextension 清单生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:49:35Z"
+      "indexed_at": "2026-12-23T08:43:01Z"
     },
     {
       "name": "lin-community/grove",
@@ -540,12 +540,12 @@
     },
     {
       "name": "lin-community/ios-bridge",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/ios-bridge",
       "description": "Pure-Lin std.gen iOS C header, Clang modulemap, and Swift bridge generator with SwiftPM/XCFramework starter template.",
       "description_zh": "基于 std.gen 的纯 Lin iOS C 头文件、Clang modulemap 与 Swift 桥接代码生成器，附带 SwiftPM 与 XCFramework 工程模板。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:49:58Z",
+      "indexed_at": "2026-12-23T08:43:07Z",
       "pure": true
     },
     {
@@ -579,12 +579,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with CRC32C, RecordBatch v2, Produce/Fetch/Metadata/Admin/Consumer-Group APIs, and Producer/Consumer helpers.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 CRC32C、RecordBatch v2、Produce/Fetch/Metadata/Admin/消费者组协议以及 Producer/Consumer 封装。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:50:06Z",
+      "indexed_at": "2026-12-23T08:43:12Z",
       "pure": true
     },
     {
@@ -756,12 +756,12 @@
     },
     {
       "name": "lin-community/ohos-bridge",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/ohos-bridge",
       "description": "Pure-Lin OpenHarmony (ArkTS / Node-API) native bridge code generator with std.gen integration.",
       "description_zh": "基于 std.gen 的纯 Lin OpenHarmony（ArkTS / Node-API）原生桥接代码生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:50:36Z",
+      "indexed_at": "2026-12-23T08:43:25Z",
       "pure": true
     },
     {
@@ -854,12 +854,12 @@
     },
     {
       "name": "lin-community/pqc",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/pqc",
       "description": "Pure-Lin Post-Quantum Cryptography: FIPS 202 (SHA-3, SHAKE), FIPS 203 (ML-KEM-512/768/1024), and FIPS 204 (ML-DSA-44/65/87).",
       "description_zh": "纯 Lin 实现的后量子密码库：FIPS 202（SHA-3、SHAKE）、FIPS 203（ML-KEM-512/768/1024）与 FIPS 204（ML-DSA-44/65/87）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:14Z",
+      "indexed_at": "2026-12-23T08:43:33Z",
       "pure": true
     },
     {
@@ -894,12 +894,12 @@
     },
     {
       "name": "lin-community/protobuf",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/protobuf",
       "description": "Pure-Lin Protocol Buffers (proto2/proto3) binary wire codec, .proto schema parser, and std.gen source code generator.",
       "description_zh": "纯 Lin 实现的 Protocol Buffers（proto2/proto3）二进制线协议编解码器、.proto 模式解析器与 std.gen 代码生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:51:00Z",
+      "indexed_at": "2026-12-23T08:43:37Z",
       "pure": true
     },
     {
@@ -1131,12 +1131,12 @@
     },
     {
       "name": "lin-community/ulid",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/ulid",
       "description": "Pure-Lin lexicographically sortable ULID (with monotonic generator) and URL-safe NanoID generator.",
       "description_zh": "纯 Lin 实现的按字典序时间排序 ULID（支持单调递增生成）与 NanoID 短标识符库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T00:51:23Z",
+      "indexed_at": "2026-12-23T08:43:54Z",
       "pure": true
     },
     {
