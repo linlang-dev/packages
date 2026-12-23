@@ -84,6 +84,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/cache",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/cache",
+      "description": "Pure-Lin, zero-dependency concurrent cache with LRU and W-TinyLFU admission, deterministic TTL, hard capacity limits, and Singleflight request coalescing.",
+      "description_zh": "纯 Lin 零依赖并发缓存：支持 LRU 与 W-TinyLFU 准入、确定性 TTL、容量硬上限与 Singleflight 请求合并。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T06:35:03Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cli-gen",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/cli-gen",
