@@ -1151,6 +1151,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/rsa",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/rsa",
+      "description": "Pure-Lin RSA-2048/3072/4096 (PKCS#1 v1.5, PSS, OAEP) and deterministic RFC 6979 ECDSA (P-256, P-384, secp256k1).",
+      "description_zh": "纯 Lin RSA-2048/3072/4096（PKCS#1 v1.5、PSS、OAEP）与确定性 RFC 6979 ECDSA（P-256、P-384、secp256k1）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T17:55:52Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/rudp",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/rudp",
