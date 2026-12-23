@@ -1051,6 +1051,16 @@
       "indexed_at": "2026-12-22T17:01:34Z"
     },
     {
+      "name": "lin-community/search",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/search",
+      "description": "Pure-Lin unified search client for Meilisearch v1 and Elasticsearch / OpenSearch 8.x with strict index/ID validation, bounded JSON parsing, and Sans-IO codecs.",
+      "description_zh": "纯 Lin 统一搜索引擎客户端，覆盖 Meilisearch v1 与 Elasticsearch / OpenSearch 8.x，内置严格索引/ID 防穿越校验、有界 JSON 解析与 Sans-IO 编解码核。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T14:08:59Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/semver",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/semver",
