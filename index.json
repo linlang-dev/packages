@@ -668,6 +668,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/lin-audit",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/lin-audit",
+      "description": "Pure-Lin workspace linter, dependency auditor, and C1-C20 hygiene checker with Terminal, JSON, and SARIF 2.1.0 reporters.",
+      "description_zh": "纯 Lin 工作区静态检查、依赖审计与 C1-C20 规范扫描工具，支持终端彩色、JSON 与 SARIF 2.1.0 报告输出。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T15:13:36Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/linalg",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/linalg",
