@@ -545,6 +545,16 @@
       "indexed_at": "2026-12-22T17:00:48Z"
     },
     {
+      "name": "lin-community/modbus",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/modbus",
+      "description": "Zero-dependency pure-Lin Sans-IO Modbus RTU/TCP codec with @NoGC protocol core (CRC-16/MODBUS, FC01-FC06, FC15-FC16, exceptions 0x01..0x0B) and optional HAS_NET ModbusTcpClient.",
+      "description_zh": "零依赖纯 Lin Sans-IO Modbus RTU/TCP 编解码库，核心 CRC-16/MODBUS 与 PDU 标注 @NoGC（支持 FC01-FC06、FC15-FC16 与异常码 0x01..0x0B），并提供可选 HAS_NET ModbusTcpClient。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T07:12:51Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/mongo",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/mongo",

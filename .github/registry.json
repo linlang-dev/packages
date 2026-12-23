@@ -229,6 +229,10 @@
     "repository_id": 1504080895,
     "owner_id": 370594606
   },
+  "lin-community/modbus": {
+    "repository_id": 1508259960,
+    "owner_id": 370594606
+  },
   "lin-community/mongo": {
     "repository_id": 1504565508,
     "owner_id": 370594606
