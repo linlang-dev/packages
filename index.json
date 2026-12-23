@@ -618,6 +618,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/k8s",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/k8s",
+      "description": "Pure-Lin lightweight Kubernetes API client with kubeconfig YAML parsing, in-cluster auth, DNS-1123 path validation, generic CRUD/Patch, and Watch NDJSON streaming.",
+      "description_zh": "纯 Lin 轻量 Kubernetes API 客户端，支持 kubeconfig YAML 与 In-Cluster 凭据解析、DNS-1123 路径防穿越校验、通用资源增删改查/Patch 与 Watch NDJSON 流解析。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T14:37:44Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/kafka",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/kafka",

@@ -257,6 +257,10 @@
     "repository_id": 1501800607,
     "owner_id": 370594606
   },
+  "lin-community/k8s": {
+    "repository_id": 1508773197,
+    "owner_id": 370594606
+  },
   "lin-community/kafka": {
     "repository_id": 1504106711,
     "owner_id": 370594606
