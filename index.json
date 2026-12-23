@@ -245,12 +245,12 @@
     },
     {
       "name": "lin-community/create-lin",
-      "vers": "0.1.0",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/create-lin",
-      "description": "Zero-dependency offline CLI project scaffolder for web-kit/grove/db/orm/fullstack/desktop Lin applications.",
-      "description_zh": "面向 web-kit/grove/db/orm/fullstack/desktop 应用的零依赖离线 Lin 项目脚手架 CLI。",
+      "description": "Zero-dependency offline CLI project scaffolder for api/crud/fullstack/desktop/tui/mcp Lin applications with environment doctor.",
+      "description_zh": "面向 api/crud/fullstack/desktop/tui/mcp 应用的零依赖离线 Lin 项目脚手架 CLI，内置 doctor 环境探测。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T15:44:52Z",
+      "indexed_at": "2026-12-23T18:17:41Z",
       "pure": true
     },
     {
@@ -560,12 +560,12 @@
     },
     {
       "name": "lin-community/grove-webview",
-      "vers": "0.1.0",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/grove-webview",
       "description": "Thin cross-platform native WebView FFI plugin for grove.desktop (WebView2 / WKWebView / WebKit2GTK) built on dynload.",
       "description_zh": "面向 grove.desktop 的跨平台轻量原生 WebView FFI 插件（WebView2 / WKWebView / WebKit2GTK），基于 dynload 动态加载。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T16:54:33Z"
+      "indexed_at": "2026-12-23T18:18:04Z"
     },
     {
       "name": "lin-community/grpc",
@@ -1489,12 +1489,12 @@
     },
     {
       "name": "lin-community/web-kit",
-      "vers": "0.1.0",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/web-kit",
       "description": "Pure-Lin zero-reflection, white-box scan-resistant enterprise application framework built on grove.web (successor to sprout).",
       "description_zh": "架在 grove.web 之上的纯 Lin 零反射、白盒抗扫描企业级应用骨架框架（sprout 更名继任包）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T15:37:20Z",
+      "indexed_at": "2026-12-23T18:19:07Z",
       "pure": true
     },
     {
