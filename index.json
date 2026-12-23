@@ -1041,6 +1041,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/sprout",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/sprout",
+      "description": "Pure-Lin zero-reflection, white-box scan-resistant enterprise application framework built on grove.web.",
+      "description_zh": "架在 grove.web 之上的纯 Lin 零反射、白盒抗扫描企业级应用骨架框架。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T11:38:38Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/sql-builder",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/sql-builder",
