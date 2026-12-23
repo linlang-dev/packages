@@ -681,6 +681,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/sql-builder",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/sql-builder",
+      "description": "Pure-Lin zero-dependency type-safe SQL query builder (SELECT/INSERT/UPDATE/DELETE/JOIN/subquery) and deterministic versioned migration planner for PostgreSQL, MySQL, and SQLite.",
+      "description_zh": "纯 Lin 零依赖的类型安全 SQL 查询构建器（SELECT/INSERT/UPDATE/DELETE/JOIN/子查询）与确定性版本化迁移规划器，对齐 PostgreSQL、MySQL 与 SQLite 三种方言。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T01:56:05Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/sqlite",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/sqlite",
