@@ -84,6 +84,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/bridge-core",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/bridge-core",
+      "description": "Pure-Lin shared IR, source extraction, FFI validation, CLI binding, and std.gen runner core for mobile and native bridge generators.",
+      "description_zh": "面向移动与原生桥接生成器的纯 Lin 共享 IR、源码提取、FFI 校验、CLI 绑定与 std.gen 运行核心。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T06:54:16Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/bytes",
       "vers": "0.3.2",
       "git": "https://github.com/lin-community/bytes",
