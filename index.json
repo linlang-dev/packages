@@ -1247,6 +1247,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/xlsx",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/xlsx",
+      "description": "Pure-Lin OOXML .xlsx reader and writer with sparse cell storage, sharedStrings deduplication, and bounded ZIP/XML parsing.",
+      "description_zh": "纯 Lin 实现的 OOXML .xlsx 读写库，支持稀疏单元格存储、sharedStrings 去重与有界 ZIP/XML 安全解析。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T09:56:50Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/xml",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/xml",
