@@ -476,6 +476,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/mcp",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/mcp",
+      "description": "Pure-Lin Model Context Protocol (MCP) SDK: Sans-IO JSON-RPC 2.0 core, McpServer/McpClient, stdio framing, Streamable HTTP/SSE, strict schema checks.",
+      "description_zh": "纯 Lin MCP SDK：Sans-IO JSON-RPC 2.0、Server/Client、stdio/HTTP-SSE 与严格 schema 校验。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T06:35:52Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/mcu-hal",
       "vers": "0.2.2",
       "git": "https://github.com/lin-community/mcu-hal",
