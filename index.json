@@ -262,6 +262,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/gen-kit",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/gen-kit",
+      "description": "Pure-Lin deterministic source-code writer, escaping, casing, and identifier/keyword helpers for std.gen generators.",
+      "description_zh": "面向 std.gen 生成器的纯 Lin 确定性源码写入、转义、大小写与标识符/关键字工具库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T06:53:46Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/gfx-ffi",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/gfx-ffi",
