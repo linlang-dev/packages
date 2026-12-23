@@ -588,6 +588,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/kv",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/kv",
+      "description": "Pure-Lin zero-dependency embedded single-file persistent key-value store (Bitcask append-only log + WAL + in-memory hash index + online compaction + CRC32C).",
+      "description_zh": "纯 Lin 零依赖嵌入式单文件持久化键值存储（Bitcask 追加日志 + WAL + 内存哈希索引 + 在线压缩 + CRC32C 校验）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T09:23:40Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/linalg",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/linalg",
