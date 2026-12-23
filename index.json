@@ -34,6 +34,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/anim",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/anim",
+      "description": "Zero-dependency, pure-Lin, deterministic @NoGC Robert Penner easing functions, tweens, keyframe tracks, and event timelines.",
+      "description_zh": "零依赖、纯 Lin、确定性的 @NoGC Robert Penner 缓动函数、补间动画、关键帧轨道与事件时间线库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T07:32:17Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/ansi",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/ansi",
