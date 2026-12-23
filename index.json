@@ -124,6 +124,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/aws",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/aws",
+      "description": "Pure-Lin AWS core SDK with SigV4 signing and SQS, DynamoDB, and SES clients.",
+      "description_zh": "纯 Lin AWS 核心 SDK，内置 SigV4 签名与 SQS / DynamoDB / SES 客户端。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T18:02:23Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/bindgen",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/bindgen",
