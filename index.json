@@ -224,6 +224,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/create-lin",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/create-lin",
+      "description": "Zero-dependency offline CLI project scaffolder for web-kit/grove/db/orm/fullstack/desktop Lin applications.",
+      "description_zh": "面向 web-kit/grove/db/orm/fullstack/desktop 应用的零依赖离线 Lin 项目脚手架 CLI。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T15:44:52Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cron",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/cron",
