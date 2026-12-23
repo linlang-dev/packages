@@ -980,6 +980,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/text",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/text",
+      "description": "Pure-Lin 2D text layout and skyline glyph atlas foundation (wrapping, alignment, rich spans, quad/UV render lists) built on the font package.",
+      "description_zh": "纯 Lin 实现的 2D 文本布局与 Skyline 字形图集底座（自动换行、对齐、富文本 span、quad/UV 渲染列表），基于 font 包构建。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-23T08:28:26Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/tiktoken",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/tiktoken",
