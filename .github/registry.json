@@ -300,6 +300,10 @@
     "description_zh": "解析和比较语义版本号，检查版本是否满足指定约束。支持 SemVer 2.0.0。",
     "license": "Apache-2.0"
   },
+  "lin-community/socket-io": {
+    "repository_id": 1508061194,
+    "owner_id": 370594606
+  },
   "lin-community/sql-builder": {
     "repository_id": 1507945849,
     "owner_id": 370594606
