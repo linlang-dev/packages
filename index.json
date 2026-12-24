@@ -255,12 +255,12 @@
     },
     {
       "name": "lin-community/create-lin",
-      "vers": "0.3.1",
+      "vers": "0.3.2",
       "git": "https://github.com/lin-community/create-lin",
       "description": "Zero-dependency offline CLI project scaffolder for api/crud/fullstack/desktop/tui/mcp Lin applications with environment doctor.",
       "description_zh": "面向 api/crud/fullstack/desktop/tui/mcp 应用的零依赖离线 Lin 项目脚手架 CLI，内置 doctor 环境探测。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T04:22:58Z",
+      "indexed_at": "2026-12-24T07:25:55Z",
       "bins": [
         "create-lin"
       ],
@@ -1563,12 +1563,12 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.4.2",
+      "vers": "0.4.3",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T04:46:16Z",
+      "indexed_at": "2026-12-24T07:27:31Z",
       "pure": true
     },
     {
