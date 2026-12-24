@@ -35,12 +35,12 @@
     },
     {
       "name": "lin-community/amqp",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/amqp",
       "description": "Pure-Lin AMQP 0-9-1 (RabbitMQ) wire protocol codec and TCP client with field tables, basic properties, multi-frame bodies, publisher confirms, and consumers.",
       "description_zh": "纯 Lin 实现的 AMQP 0-9-1（RabbitMQ）线协议编解码器与 TCP 客户端，支持字段表、BasicProperties、多帧消息体、发布者确认与消费者。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:22Z",
+      "indexed_at": "2026-12-24T10:53:51Z",
       "pure": true
     },
     {
@@ -185,12 +185,12 @@
     },
     {
       "name": "lin-community/cache",
-      "vers": "0.1.1",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/cache",
       "description": "Pure-Lin, zero-dependency concurrent cache with LRU and W-TinyLFU admission, deterministic TTL, hard capacity limits, and Singleflight request coalescing.",
       "description_zh": "纯 Lin 零依赖并发缓存：支持 LRU 与 W-TinyLFU 准入、确定性 TTL、容量硬上限与 Singleflight 请求合并。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:51:55Z",
+      "indexed_at": "2026-12-24T10:54:04Z",
       "pure": true
     },
     {
@@ -245,12 +245,12 @@
     },
     {
       "name": "lin-community/cmdkit",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/cmdkit",
       "description": "Pure-Lin safe local command execution, port probing, listening-table parsing, and cross-platform service control toolkit.",
       "description_zh": "纯 Lin 安全本机命令执行、端口探测、监听表解析与跨平台服务控制工具箱。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T07:21:17Z",
+      "indexed_at": "2026-12-24T10:54:10Z",
       "pure": true
     },
     {
@@ -298,12 +298,12 @@
     },
     {
       "name": "lin-community/csv",
-      "vers": "0.1.4",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/csv",
       "description": "Pure-Lin RFC 4180 CSV and TSV parser, serializer, and header-mapped record codec.",
       "description_zh": "纯 Lin 实现的 RFC 4180 CSV/TSV 解析器、序列化器与表头字典映射库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:05Z",
+      "indexed_at": "2026-12-24T10:54:16Z",
       "pure": true
     },
     {
@@ -397,12 +397,12 @@
     },
     {
       "name": "lin-community/dts",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/dts",
       "description": "Pure-Lin std.gen TypeScript .d.ts declaration generator for Lin WebAssembly and ES Module JS exports.",
       "description_zh": "基于 std.gen 的纯 Lin TypeScript .d.ts 类型声明生成器，面向 WebAssembly 与 ES Module JS 导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:58Z",
+      "indexed_at": "2026-12-24T10:54:25Z",
       "pure": true
     },
     {
@@ -524,12 +524,12 @@
     },
     {
       "name": "lin-community/glob",
-      "vers": "0.1.5",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/glob",
       "description": "Pure-Lin glob pattern matcher supporting *, **, ?, character classes, brace alternation, and filesystem matching.",
       "description_zh": "纯 Lin 实现的 Glob 通配符匹配库，支持 *、**、?、字符类、花括号分支与目录遍历匹配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:34Z",
+      "indexed_at": "2026-12-24T10:54:37Z",
       "pure": true
     },
     {
@@ -544,12 +544,12 @@
     },
     {
       "name": "lin-community/gm",
-      "vers": "0.2.2",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/gm",
       "description": "Pure-Lin Chinese national cryptography (SM2, SM3, SM4) suite with HMAC/PBKDF2/HKDF-SM3, SM4 ECB/CBC/CTR/GCM, and SM2 signing and encryption.",
       "description_zh": "纯 Lin 实现的国密算法库（SM2、SM3、SM4），涵盖 HMAC/PBKDF2/HKDF-SM3、SM4 ECB/CBC/CTR/GCM 及 SM2 签名与加解密。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:04Z",
+      "indexed_at": "2026-12-24T10:54:40Z",
       "pure": true
     },
     {
@@ -583,12 +583,12 @@
     },
     {
       "name": "lin-community/grove-webview",
-      "vers": "0.4.0",
+      "vers": "0.4.1",
       "git": "https://github.com/lin-community/grove-webview",
       "description": "Thin cross-platform native WebView FFI plugin for grove.webview (WebView2 / WKWebView / WebKit2GTK) built on dynload.",
       "description_zh": "面向 grove.webview 的跨平台轻量原生 WebView FFI 插件（WebView2 / WKWebView / WebKit2GTK），基于 dynload 动态加载。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T09:12:26Z"
+      "indexed_at": "2026-12-24T10:54:45Z"
     },
     {
       "name": "lin-community/grpc",
@@ -622,22 +622,22 @@
     },
     {
       "name": "lin-community/highlight",
-      "vers": "0.1.1",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/highlight",
       "description": "Zero-dependency pure-Lin single-pass lexical syntax highlighter for 10 languages with XSS-safe HTML (light/dark CSS themes) and 24-bit ANSI output.",
       "description_zh": "零依赖纯 Lin 单遍词法语法高亮库，支持 10 种语言、XSS 安全 HTML（亮/暗双主题 CSS）与 24-bit ANSI 终端输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:44Z",
+      "indexed_at": "2026-12-24T10:54:49Z",
       "pure": true
     },
     {
       "name": "lin-community/hmac",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/hmac",
       "description": "Pure-Lin SHA-512, SHA-384, HMAC (SHA-256/384/512), constant-time verification, and HKDF key derivation.",
       "description_zh": "纯 Lin 实现的 SHA-512、SHA-384、HMAC（SHA-256/384/512）消息认证码与 HKDF 密钥派生库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T02:04:54Z",
+      "indexed_at": "2026-12-24T10:54:52Z",
       "pure": true
     },
     {
@@ -691,12 +691,12 @@
     },
     {
       "name": "lin-community/json-schema",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/json-schema",
       "description": "Pure-Lin JSON Schema Draft 2020-12 compiler and validator with a flat arena, precompiled regex patterns, and structured validation errors.",
       "description_zh": "纯 Lin JSON Schema Draft 2020-12 编译器与校验器，采用扁平 Arena、预编译正则与结构化校验错误报告。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:53Z",
+      "indexed_at": "2026-12-24T10:54:58Z",
       "pure": true
     },
     {
@@ -764,12 +764,12 @@
     },
     {
       "name": "lin-community/linalg",
-      "vers": "0.2.3",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/linalg",
       "description": "Pure-Lin dense Vector, Matrix, and N-dimensional Tensor linear algebra library (LU, QR, Cholesky, linear solvers, and eigensolvers).",
       "description_zh": "纯 Lin 实现的稠密向量、矩阵与多维张量线性代数库，支持 LU/QR/Cholesky 分解、线性方程组求解、最小二乘与特征值计算。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:23Z",
+      "indexed_at": "2026-12-24T10:55:05Z",
       "pure": true
     },
     {
@@ -822,12 +822,12 @@
     },
     {
       "name": "lin-community/mcp",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/mcp",
       "description": "Pure-Lin Model Context Protocol (MCP) SDK: Sans-IO JSON-RPC 2.0 core, McpServer/McpClient, stdio framing, Streamable HTTP/SSE, strict schema checks.",
       "description_zh": "纯 Lin MCP SDK：Sans-IO JSON-RPC 2.0、Server/Client、stdio/HTTP-SSE 与严格 schema 校验。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:39Z",
+      "indexed_at": "2026-12-24T10:55:12Z",
       "pure": true
     },
     {
@@ -1069,12 +1069,12 @@
     },
     {
       "name": "lin-community/pqc",
-      "vers": "0.1.5",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/pqc",
       "description": "Pure-Lin Post-Quantum Cryptography: FIPS 202 (SHA-3, SHAKE), FIPS 203 (ML-KEM-512/768/1024), and FIPS 204 (ML-DSA-44/65/87).",
       "description_zh": "纯 Lin 实现的后量子密码库：FIPS 202（SHA-3、SHAKE）、FIPS 203（ML-KEM-512/768/1024）与 FIPS 204（ML-DSA-44/65/87）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:47Z",
+      "indexed_at": "2026-12-24T10:55:34Z",
       "pure": true
     },
     {
@@ -1089,22 +1089,22 @@
     },
     {
       "name": "lin-community/prometheus",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/prometheus",
       "description": "Zero-dependency Prometheus text exposition format metrics (Counter, Gauge, Histogram, Summary) and std.http exporter for Lin.",
       "description_zh": "零依赖 Prometheus 指标收集与文本导出库，支持 Counter、Gauge、Histogram、Summary、多维标签与 std.http 端点导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T03:09:02Z",
+      "indexed_at": "2026-12-24T10:55:37Z",
       "pure": true
     },
     {
       "name": "lin-community/prompt",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/prompt",
       "description": "Pure-Lin interactive CLI prompts and TUI components (Input, Password, Confirm, Select, MultiSelect, FuzzySelect) with VT100/ANSI key decoding and headless testing.",
       "description_zh": "纯 Lin 交互式命令行提示与 TUI 组件库（Input、Password、Confirm、Select、MultiSelect、FuzzySelect），内置 VT100/ANSI 按键解码与无头测试支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:53:33Z",
+      "indexed_at": "2026-12-24T10:55:40Z",
       "pure": true
     },
     {
@@ -1389,12 +1389,12 @@
     },
     {
       "name": "lin-community/tiktoken",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/tiktoken",
       "description": "Pure-Lin O(N log N) BPE tokenizer compatible with OpenAI cl100k_base and o200k_base (zero third-party dependencies).",
       "description_zh": "纯 Lin 实现的 O(N log N) BPE 分词器，兼容 OpenAI cl100k_base 与 o200k_base（零第三方依赖）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:53:58Z",
+      "indexed_at": "2026-12-24T10:56:06Z",
       "pure": true
     },
     {
@@ -1429,22 +1429,22 @@
     },
     {
       "name": "lin-community/toml",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/toml",
       "description": "Pure-Lin TOML v1.0 parser, document AST, path query helpers, and deterministic serializer.",
       "description_zh": "纯 Lin 实现的 TOML v1.0 解析器、文档树查询与确定性序列化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T03:09:25Z",
+      "indexed_at": "2026-12-24T10:56:11Z",
       "pure": true
     },
     {
       "name": "lin-community/tsdb-ring",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/tsdb-ring",
       "description": "Pure-Lin, zero-dependency, @NoGC fixed-capacity ring compression buffer for edge time-series using Gorilla XOR F64 and Delta-of-Delta timestamps.",
       "description_zh": "纯 Lin 零依赖 @NoGC 边缘时序定长环形压缩缓冲库（Gorilla XOR F64 + Delta-of-Delta 时间戳变长编码）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:05Z",
+      "indexed_at": "2026-12-24T10:56:13Z",
       "pure": true
     },
     {
@@ -1469,22 +1469,22 @@
     },
     {
       "name": "lin-community/ulid",
-      "vers": "0.1.9",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/ulid",
       "description": "Pure-Lin lexicographically sortable ULID (with monotonic generator) and URL-safe NanoID generator.",
       "description_zh": "纯 Lin 实现的按字典序时间排序 ULID（支持单调递增生成）与 NanoID 短标识符库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:10Z",
+      "indexed_at": "2026-12-24T10:56:18Z",
       "pure": true
     },
     {
       "name": "lin-community/url",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/url",
       "description": "Pure-Lin RFC 3986 URL, query string, percent-encoding, and form-urlencoded parser and builder.",
       "description_zh": "纯 Lin 实现的 RFC 3986 URL、Query 参数、百分号编解码与表单解析库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:54:19Z",
+      "indexed_at": "2026-12-24T10:56:20Z",
       "pure": true
     },
     {
@@ -1499,12 +1499,12 @@
     },
     {
       "name": "lin-community/vec-index",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/vec-index",
       "description": "Pure Lin embedded vector search index with SIMD kernels, Flat, HNSW, F16/SQ8 quantization, metadata filtering, and CRC32 snapshots",
       "description_zh": "纯 Lin 嵌入式向量检索引擎，支持 SIMD 距离核、Flat 精确检索、HNSW 图索引、F16/SQ8 量化、元数据过滤与 CRC32 快照持久化",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:54:22Z",
+      "indexed_at": "2026-12-24T10:56:24Z",
       "pure": true
     },
     {
@@ -1528,12 +1528,12 @@
     },
     {
       "name": "lin-community/web-api",
-      "vers": "0.1.4",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/web-api",
       "description": "Pure-Lin browser Web APIs command protocol & JS/WASM host bridge for DOM, Canvas 2D, Fetch, WebAudio, Storage, and Timers.",
       "description_zh": "纯 Lin 实现的浏览器 Web API 命令协议与 JS/WASM 宿主桥接库，覆盖 DOM、Canvas 2D、Fetch、WebAudio、Storage 与定时器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:19Z",
+      "indexed_at": "2026-12-24T10:56:28Z",
       "pure": true
     },
     {
@@ -1567,12 +1567,12 @@
     },
     {
       "name": "lin-community/webui",
-      "vers": "0.1.9",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/webui",
       "description": "Pure-Lin reactive Web UI component framework with Signals, keyed VDOM diff/patch, XSS-safe SSR HTML rendering, and JS/WASM hydration.",
       "description_zh": "纯 Lin 响应式 Web UI 组件框架，提供 Signals 细粒度响应式、带 Key 的虚拟 DOM Diff/Patch、XSS 安全 SSR HTML 渲染及 JS/WASM 浏览器挂载水合桥接。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:23Z",
+      "indexed_at": "2026-12-24T10:56:33Z",
       "pure": true
     },
     {
@@ -1586,12 +1586,12 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.4.3",
+      "vers": "0.5.0",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T07:27:31Z",
+      "indexed_at": "2026-12-24T10:56:37Z",
       "pure": true
     },
     {
@@ -1616,12 +1616,12 @@
     },
     {
       "name": "lin-community/yaml",
-      "vers": "0.1.5",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/yaml",
       "description": "Pure-Lin YAML 1.2 Core Schema parser, multi-document loader, serializer, and std.json bridge.",
       "description_zh": "纯 Lin 实现的 YAML 1.2 解析器、多文档加载器、序列化器与 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T03:09:37Z",
+      "indexed_at": "2026-12-24T10:56:41Z",
       "pure": true
     },
     {
