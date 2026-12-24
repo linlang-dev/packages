@@ -245,12 +245,12 @@
     },
     {
       "name": "lin-community/create-lin",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/create-lin",
       "description": "Zero-dependency offline CLI project scaffolder for api/crud/fullstack/desktop/tui/mcp Lin applications with environment doctor.",
       "description_zh": "面向 api/crud/fullstack/desktop/tui/mcp 应用的零依赖离线 Lin 项目脚手架 CLI，内置 doctor 环境探测。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:01Z",
+      "indexed_at": "2026-12-24T04:22:58Z",
       "bins": [
         "create-lin"
       ],
@@ -553,12 +553,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.4.1",
+      "vers": "0.4.2",
       "git": "https://github.com/lin-community/grove",
-      "description": "Pure-Lin batteries-included standard extension kit (27 modules, 20 direct deps, zero FFI): structured logging, web framework with native HTTPS/SSE/WS, HTTP/HTTPS client, unified config, CLI toolkit, image processing, datetime, HTML, templates, testing, crypto/JWT, safe archives, fs, id, csv, task, desktop shell core, validate, regex, ws, tls, decimal, xml, xlsx, and gm (SM2/SM3/SM4).",
-      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（27 模块、20 直接依赖封顶、零 FFI）：结构化日志、支持原生 HTTPS/SSE/WS 的 Web 框架、HTTP/HTTPS 客户端、统一配置、CLI 工具箱、图像处理、日期时间、HTML、模板、测试断言、密码学/JWT、安全归档、fs、id、csv、task、desktop 桌面核心、validate、regex、ws、tls、decimal、xml、xlsx 与 gm 国密门面。",
+      "description": "Pure-Lin batteries-included standard extension kit (28 modules, 19 direct deps, zero FFI): structured logging, web framework with native HTTPS/SSE/WS, HTTP/HTTPS client, unified config, CLI toolkit, image processing, datetime with embedded IANA zones (tzdb), HTML, templates, testing, crypto/JWT, safe archives, fs, id, csv, task, desktop shell core, validate, regex, ws, tls, decimal, xml, xlsx, gm (SM2/SM3/SM4), and embedded kv store.",
+      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（28 模块、19 直接依赖、零 FFI）：结构化日志、支持原生 HTTPS/SSE/WS 的 Web 框架、HTTP/HTTPS 客户端、统一配置、CLI 工具箱、图像处理、含内嵌 IANA 时区（tzdb）的日期时间、HTML、模板、测试断言、密码学/JWT、安全归档、fs、id、csv、task、desktop 桌面核心、validate、regex、ws、tls、decimal、xml、xlsx、gm 国密门面与 kv 嵌入式存储。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:50:06Z",
+      "indexed_at": "2026-12-24T04:23:19Z",
       "pure": true
     },
     {
