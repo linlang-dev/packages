@@ -15,12 +15,12 @@
     },
     {
       "name": "lin-community/acme",
-      "vers": "0.1.1",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/acme",
       "description": "Pure-Lin RFC 8555 ACME v2 client with Sans-IO state machine, EdDSA/ES256 JWS strict jwk/kid switching, pluggable HTTP-01/DNS-01 hooks, CSR finalization, certificate chain validation, and deterministic renewal checks.",
       "description_zh": "纯 Lin RFC 8555 ACME v2 客户端，提供 Sans-IO 状态机、EdDSA/ES256 JWS 严格 jwk/kid 切换、可插拔 HTTP-01/DNS-01 钩子、CSR 终结、证书链校验与确定性续期判断。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:18Z",
+      "indexed_at": "2026-12-24T13:06:00Z",
       "pure": true
     },
     {
@@ -125,12 +125,12 @@
     },
     {
       "name": "lin-community/aws",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/aws",
       "description": "Pure-Lin AWS core SDK with SigV4 signing and SQS, DynamoDB, and SES clients.",
       "description_zh": "纯 Lin AWS 核心 SDK，内置 SigV4 签名与 SQS / DynamoDB / SES 客户端。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:31Z",
+      "indexed_at": "2026-12-24T13:06:08Z",
       "pure": true
     },
     {
@@ -205,22 +205,22 @@
     },
     {
       "name": "lin-community/cdp",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/cdp",
       "description": "Pure-Lin Chrome DevTools Protocol (CDP) client with loopback HTTP target discovery and WebSocket JSON-RPC.",
       "description_zh": "纯 Lin Chrome DevTools Protocol（CDP）客户端，支持环回 HTTP Target 发现与 WebSocket JSON-RPC 通信。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:36Z",
+      "indexed_at": "2026-12-24T13:06:15Z",
       "pure": true
     },
     {
       "name": "lin-community/chart",
-      "vers": "0.1.1",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/chart",
       "description": "Pure-Lin SVG and anti-aliased PNG charting library supporting Line, Bar, Area, Scatter, Pie, Nice-Number auto scales, and three editorial themes.",
       "description_zh": "纯 Lin 数据图表渲染库，支持矢量 SVG 与抗锯齿 PNG 双后端、折线/柱状/面积/散点/饼图、Nice-Number 自动刻度及三套现代主题。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:38Z",
+      "indexed_at": "2026-12-24T13:06:17Z",
       "pure": true
     },
     {
@@ -235,12 +235,12 @@
     },
     {
       "name": "lin-community/clickhouse",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/clickhouse",
       "description": "Lightweight pure-Lin ClickHouse HTTP client with parameterized queries, bounded JSONEachRow/TSV parsing, gzip batch inserts, and session header support.",
       "description_zh": "轻量纯 Lin ClickHouse HTTP 客户端，支持参数化查询、有界 JSONEachRow/TSV 解析、gzip 批量写入与会话请求头。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:40Z",
+      "indexed_at": "2026-12-24T13:06:20Z",
       "pure": true
     },
     {
@@ -318,12 +318,12 @@
     },
     {
       "name": "lin-community/db",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/db",
       "description": "Pure-Lin unified database abstraction layer (database/sql / JDBC-lite) with DbValue, Row, Tx, Savepoint, WithTx, MockDriver, and MySQL/PostgreSQL/sql-builder adapters.",
       "description_zh": "纯 Lin 统一数据库抽象层（对标 database/sql 与 JDBC-lite），提供 DbValue、Row、Tx、Savepoint、WithTx、MockDriver 以及 MySQL、PostgreSQL 与 sql-builder 适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T02:35:33Z",
+      "indexed_at": "2026-12-24T13:06:26Z",
       "pure": true
     },
     {
@@ -711,12 +711,12 @@
     },
     {
       "name": "lin-community/k8s",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/k8s",
       "description": "Pure-Lin lightweight Kubernetes API client with kubeconfig YAML parsing, in-cluster auth, DNS-1123 path validation, generic CRUD/Patch, and Watch NDJSON streaming.",
       "description_zh": "纯 Lin 轻量 Kubernetes API 客户端，支持 kubeconfig YAML 与 In-Cluster 凭据解析、DNS-1123 路径防穿越校验、通用资源增删改查/Patch 与 Watch NDJSON 流解析。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:29Z",
+      "indexed_at": "2026-12-24T13:06:54Z",
       "pure": true
     },
     {
@@ -731,12 +731,12 @@
     },
     {
       "name": "lin-community/keyring",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/keyring",
       "description": "Pure-Lin encrypted secret vault and keyring abstraction using Argon2id and AES-256-GCM with atomic writes and zeroization.",
       "description_zh": "纯 Lin 加密凭据保险库与 Keyring 抽象，基于 Argon2id 与 AES-256-GCM，支持原子落盘与内存密钥清零。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:32Z",
+      "indexed_at": "2026-12-24T13:06:57Z",
       "pure": true
     },
     {
@@ -951,12 +951,12 @@
     },
     {
       "name": "lin-community/oauth2",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/oauth2",
       "description": "Pure-Lin Sans-IO OAuth 2.0 (RFC 6749 / RFC 7636 PKCE / RFC 8628) and OIDC Core 1.0 client with JWKS caching, ID token validation, and thin TLS 1.3 HTTPS transport.",
       "description_zh": "纯 Lin 实现的 Sans-IO OAuth 2.0（RFC 6749 / RFC 7636 PKCE / RFC 8628）与 OIDC Core 1.0 客户端，内置 JWKS 缓存、ID Token 全量校验与轻量 TLS 1.3 HTTPS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:52Z",
+      "indexed_at": "2026-12-24T13:07:13Z",
       "pure": true
     },
     {
@@ -1009,12 +1009,12 @@
     },
     {
       "name": "lin-community/otel",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/otel",
       "description": "Pure-Lin OpenTelemetry SDK (W3C Trace Context, Tracing, Metrics) and OTLP/HTTP JSON v1.3 exporter.",
       "description_zh": "纯 Lin OpenTelemetry SDK（W3C Trace Context、链路追踪 Tracing、指标 Metrics）与 OTLP/HTTP JSON v1.3 导出器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:59Z",
+      "indexed_at": "2026-12-24T13:07:18Z",
       "pure": true
     },
     {
@@ -1329,22 +1329,22 @@
     },
     {
       "name": "lin-community/ssg",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/ssg",
       "description": "Pure-Lin static site generator with TOML/YAML frontmatter, Markdown + syntax highlighting, grove.tmpl layouts, incremental builds, symlink-safe IO, and RSS 2.0 / Atom 1.0 / Sitemap feeds.",
       "description_zh": "纯 Lin 静态站点生成器，支持 TOML/YAML Frontmatter、Markdown 与代码高亮、grove.tmpl 布局模板、内容哈希增量构建、防符号链接穿越与 RSS 2.0 / Atom 1.0 / Sitemap 输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:30Z",
+      "indexed_at": "2026-12-24T13:07:41Z",
       "pure": true
     },
     {
       "name": "lin-community/supervisor",
-      "vers": "0.1.1",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/supervisor",
       "description": "Pure-Lin OTP-style coroutine and task supervisor with OneForOne/OneForAll restart strategies, exponential backoff via resilience.RetryPolicy, restart-intensity tripping, optional health probes, and LIFO graceful shutdown.",
       "description_zh": "纯 Lin Erlang/OTP 风格协程与子任务监督树：支持 OneForOne / OneForAll 重启策略、复用 resilience.RetryPolicy 的指数退避、重启强度熔断、可选健康探针回调与 LIFO 逆序优雅停机。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:31Z",
+      "indexed_at": "2026-12-24T13:07:43Z",
       "pure": true
     },
     {
@@ -1538,12 +1538,12 @@
     },
     {
       "name": "lin-community/web-kit",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/web-kit",
       "description": "Pure-Lin zero-reflection, white-box scan-resistant enterprise application framework built on grove.web (successor to sprout).",
       "description_zh": "架在 grove.web 之上的纯 Lin 零反射、白盒抗扫描企业级应用骨架框架（sprout 更名继任包）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:49Z",
+      "indexed_at": "2026-12-24T13:07:58Z",
       "pure": true
     },
     {
