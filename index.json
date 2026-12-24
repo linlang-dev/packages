@@ -572,12 +572,12 @@
     },
     {
       "name": "lin-community/grpc",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/grpc",
       "description": "Pure-Lin RFC 9113 HTTP/2, RFC 7541 HPACK (with Huffman coding), and gRPC client/server over h2c or TLS 1.3 (ALPN h2).",
       "description_zh": "纯 Lin 实现的 RFC 9113 HTTP/2、RFC 7541 HPACK（含哈夫曼编解码）与 gRPC 客户端/服务端库（支持 h2c 与 ALPN h2 TLS 1.3）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:15Z",
+      "indexed_at": "2026-12-24T03:08:24Z",
       "pure": true
     },
     {
@@ -681,12 +681,12 @@
     },
     {
       "name": "lin-community/jwt",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/jwt",
       "description": "Pure-Lin RFC 7519/7515/7517 JWT/JWS signing and verification (HS256/384/512, EdDSA, ES256, RS256/384/512, PS256/384/512), JWKS parsing, claims validation, and Bearer helpers.",
       "description_zh": "纯 Lin 实现的 RFC 7519/7515/7517 JWT/JWS 签发与验签（HS256/384/512、EdDSA、ES256、RS256/384/512、PS256/384/512）、JWKS 解析、声明校验与 OAuth2 Bearer 提取库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:27Z",
+      "indexed_at": "2026-12-24T03:08:32Z",
       "pure": true
     },
     {
@@ -701,12 +701,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with CRC32C, RecordBatch v2, Produce/Fetch/Metadata/Admin/Consumer-Group APIs, and Producer/Consumer helpers.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 CRC32C、RecordBatch v2、Produce/Fetch/Metadata/Admin/消费者组协议以及 Producer/Consumer 封装。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:30Z",
+      "indexed_at": "2026-12-24T03:08:34Z",
       "pure": true
     },
     {
@@ -792,12 +792,12 @@
     },
     {
       "name": "lin-community/markdown",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/markdown",
       "description": "Pure-Lin CommonMark and GFM Markdown AST parser, safe HTML renderer, and heading/TOC extractor.",
       "description_zh": "纯 Lin 实现的 CommonMark 与 GFM Markdown AST 解析器、防 XSS HTML 渲染器与目录提取库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:53:04Z",
+      "indexed_at": "2026-12-24T03:08:41Z",
       "pure": true
     },
     {
@@ -881,22 +881,22 @@
     },
     {
       "name": "lin-community/msgpack",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/msgpack",
       "description": "Pure-Lin MessagePack and RFC 8949 CBOR binary serialization codecs with std.json interoperability.",
       "description_zh": "纯 Lin 实现的 MessagePack 与 RFC 8949 CBOR 二进制序列化编解码及 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:46Z",
+      "indexed_at": "2026-12-24T03:08:47Z",
       "pure": true
     },
     {
       "name": "lin-community/mysql",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/mysql",
       "description": "Pure-Lin MySQL wire protocol client with TLS 1.3 (CLIENT_SSL), mysql_native_password, caching_sha2_password (fast-auth + RSA-OAEP full-auth), prepared statements, transactions, and connection pooling.",
       "description_zh": "纯 Lin 实现的 MySQL 客户端协议库，支持 TLS 1.3（CLIENT_SSL）、mysql_native_password、caching_sha2_password（快速认证与纯 Lin RSA-OAEP 完整认证）、二进制预处理语句、事务与连接池。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:47Z",
+      "indexed_at": "2026-12-24T03:08:49Z",
       "pure": true
     },
     {
@@ -1039,12 +1039,12 @@
     },
     {
       "name": "lin-community/postgres",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/postgres",
       "description": "Pure-Lin PostgreSQL v3.0 wire protocol client with SCRAM-SHA-256/MD5/cleartext auth, extended parameterized queries, prepared statements, transactions, and connection pooling.",
       "description_zh": "纯 Lin 实现的 PostgreSQL v3.0 线协议客户端，支持 SCRAM-SHA-256/MD5/明文认证、参数化扩展查询、预编译语句、事务与连接池。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:05Z",
+      "indexed_at": "2026-12-24T03:08:59Z",
       "pure": true
     },
     {
@@ -1069,12 +1069,12 @@
     },
     {
       "name": "lin-community/prometheus",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/prometheus",
       "description": "Zero-dependency Prometheus text exposition format metrics (Counter, Gauge, Histogram, Summary) and std.http exporter for Lin.",
       "description_zh": "零依赖 Prometheus 指标收集与文本导出库，支持 Counter、Gauge、Histogram、Summary、多维标签与 std.http 端点导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:53:31Z",
+      "indexed_at": "2026-12-24T03:09:02Z",
       "pure": true
     },
     {
@@ -1099,12 +1099,12 @@
     },
     {
       "name": "lin-community/protobuf",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/protobuf",
       "description": "Pure-Lin Protocol Buffers (proto2/proto3) binary wire codec, .proto schema parser, and std.gen source code generator.",
       "description_zh": "纯 Lin 实现的 Protocol Buffers（proto2/proto3）二进制线协议编解码器、.proto 模式解析器与 std.gen 代码生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:10Z",
+      "indexed_at": "2026-12-24T03:09:05Z",
       "pure": true
     },
     {
@@ -1198,12 +1198,12 @@
     },
     {
       "name": "lin-community/s3",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/s3",
       "description": "Pure-Lin S3-compatible object storage client with AWS Signature Version 4 signing, presigned URLs, and XML response parsing.",
       "description_zh": "纯 Lin 实现的 S3 兼容对象存储客户端，内置 AWS SigV4 签名、预签名 URL 与 XML 响应解析（支持 AWS S3、MinIO、Cloudflare R2、阿里云 OSS）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:20Z",
+      "indexed_at": "2026-12-24T03:09:12Z",
       "pure": true
     },
     {
@@ -1386,12 +1386,12 @@
     },
     {
       "name": "lin-community/toml",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/toml",
       "description": "Pure-Lin TOML v1.0 parser, document AST, path query helpers, and deterministic serializer.",
       "description_zh": "纯 Lin 实现的 TOML v1.0 解析器、文档树查询与确定性序列化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:03Z",
+      "indexed_at": "2026-12-24T03:09:25Z",
       "pure": true
     },
     {
@@ -1573,12 +1573,12 @@
     },
     {
       "name": "lin-community/yaml",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/yaml",
       "description": "Pure-Lin YAML 1.2 Core Schema parser, multi-document loader, serializer, and std.json bridge.",
       "description_zh": "纯 Lin 实现的 YAML 1.2 解析器、多文档加载器、序列化器与 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:29Z",
+      "indexed_at": "2026-12-24T03:09:37Z",
       "pure": true
     },
     {
