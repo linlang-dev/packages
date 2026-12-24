@@ -255,12 +255,12 @@
     },
     {
       "name": "lin-community/coap",
-      "vers": "0.1.8",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/coap",
       "description": "Pure-Lin RFC 7252 CoAP IoT protocol binary codec, RFC 7959 Block1/Block2 options, and std.net UDP client/server.",
       "description_zh": "纯 Lin 实现的 RFC 7252 CoAP 物联网协议二进制编解码器、RFC 7959 分块传输选项与 std.net UDP 客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:52:42Z",
+      "indexed_at": "2026-12-24T11:17:31Z",
       "pure": true
     },
     {
@@ -288,12 +288,12 @@
     },
     {
       "name": "lin-community/crypto",
-      "vers": "0.2.1",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/crypto",
       "description": "Pure-Lin modern cryptography primitives: AES-128/192/256-GCM, ChaCha20-Poly1305, XChaCha20-Poly1305, X25519, Ed25519, SHA-256/384/512, HMAC, HKDF, and PBKDF2.",
       "description_zh": "纯 Lin 现代密码学原语库，涵盖 AES-128/192/256-GCM、ChaCha20-Poly1305、XChaCha20-Poly1305、X25519、Ed25519、SHA-256/384/512、HMAC、HKDF 与 PBKDF2。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T02:04:06Z",
+      "indexed_at": "2026-12-24T11:17:34Z",
       "pure": true
     },
     {
@@ -338,12 +338,12 @@
     },
     {
       "name": "lin-community/derive",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/derive",
       "description": "Pure-Lin std.gen source generator for @Debug, @Clone, @Builder, and @Eq struct and enum derivations.",
       "description_zh": "基于 std.gen 的纯 Lin 派生代码生成器，支持 @Debug、@Clone、@Builder 与 @Eq 自动生成。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:51Z",
+      "indexed_at": "2026-12-24T11:17:38Z",
       "pure": true
     },
     {
@@ -612,12 +612,12 @@
     },
     {
       "name": "lin-community/gzip",
-      "vers": "0.2.6",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/gzip",
       "description": "Pure-Lin RFC 1951 DEFLATE, RFC 1950 zlib, and RFC 1952 gzip compression and decompression library.",
       "description_zh": "纯 Lin 实现的 RFC 1951 DEFLATE、RFC 1950 zlib 与 RFC 1952 gzip 压缩与解压缩库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T02:04:50Z",
+      "indexed_at": "2026-12-24T11:17:54Z",
       "pure": true
     },
     {
@@ -901,12 +901,12 @@
     },
     {
       "name": "lin-community/msgpack",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/msgpack",
       "description": "Pure-Lin MessagePack and RFC 8949 CBOR binary serialization codecs with std.json interoperability.",
       "description_zh": "纯 Lin 实现的 MessagePack 与 RFC 8949 CBOR 二进制序列化编解码及 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T03:08:47Z",
+      "indexed_at": "2026-12-24T11:18:12Z",
       "pure": true
     },
     {
@@ -1369,12 +1369,12 @@
     },
     {
       "name": "lin-community/tar",
-      "vers": "0.1.11",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/tar",
       "description": "Pure-Lin POSIX ustar and GNU/PAX-compatible tar archive reader, writer, and safe filesystem extractor.",
       "description_zh": "纯 Lin 实现的 POSIX ustar 兼容 tar 归档读写、长路径扩展与安全目录解压库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T02:06:09Z",
+      "indexed_at": "2026-12-24T11:18:39Z",
       "pure": true
     },
     {
