@@ -234,6 +234,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/cmdkit",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/cmdkit",
+      "description": "Pure-Lin safe local command execution, port probing, listening-table parsing, and cross-platform service control toolkit.",
+      "description_zh": "纯 Lin 安全本机命令执行、端口探测、监听表解析与跨平台服务控制工具箱。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-24T07:21:17Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/coap",
       "vers": "0.1.8",
       "git": "https://github.com/lin-community/coap",
