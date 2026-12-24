@@ -751,12 +751,12 @@
     },
     {
       "name": "lin-community/lin-audit",
-      "vers": "0.2.0",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/lin-audit",
       "description": "Pure-Lin workspace linter, dependency auditor, and C1-C20 hygiene checker with Terminal, JSON, and SARIF 2.1.0 reporters.",
       "description_zh": "纯 Lin 工作区静态检查、依赖审计与 C1-C20 规范扫描工具，支持终端彩色、JSON 与 SARIF 2.1.0 报告输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:34Z",
+      "indexed_at": "2026-12-24T10:11:27Z",
       "bins": [
         "lin-audit"
       ],
@@ -1257,12 +1257,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.1.0",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/smart-socket",
-      "description": "Pure-Lin minimalist high-performance TCP/TLS long-connection engine: reusable ReadBuffer/WriteBuffer with batch coalescing, closure-struct Protocol codecs, full-duplex sessions, plugin chain, heartbeat/monitor/rate-limiter plugins, and SessionHub broadcasting.",
-      "description_zh": "纯 Lin 极简高性能 TCP/TLS 长连接引擎：可复用 ReadBuffer/WriteBuffer 与自动聚合批量写、闭包结构体 Protocol 编解码器、全双工会话、可插拔插件链、心跳/监控/限流插件与 SessionHub 分组广播。",
+      "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
+      "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T07:23:17Z",
+      "indexed_at": "2026-12-24T10:11:58Z",
       "pure": true
     },
     {
