@@ -288,22 +288,22 @@
     },
     {
       "name": "lin-community/dataframe",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/dataframe",
       "description": "Pure-Lin columnar DataFrame, Series, CSV/NDJSON codecs, and Apache Parquet Pro (Thrift Compact, RLE_DICTIONARY, DATA_PAGE_V2, RowGroup Statistics/Pushdown, Snappy/Gzip/Zstd/LZ4_RAW) reader/writer.",
       "description_zh": "纯 Lin 实现的列式 DataFrame、Series、CSV/NDJSON 编解码器及 Apache Parquet Pro（Thrift Compact、RLE_DICTIONARY、DATA_PAGE_V2、RowGroup 统计与谓词下推、Snappy/Gzip/Zstd/LZ4_RAW）读写库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:49:45Z",
+      "indexed_at": "2026-12-24T02:35:31Z",
       "pure": true
     },
     {
       "name": "lin-community/db",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/db",
       "description": "Pure-Lin unified database abstraction layer (database/sql / JDBC-lite) with DbValue, Row, Tx, Savepoint, WithTx, MockDriver, and MySQL/PostgreSQL/sql-builder adapters.",
       "description_zh": "纯 Lin 统一数据库抽象层（对标 database/sql 与 JDBC-lite），提供 DbValue、Row、Tx、Savepoint、WithTx、MockDriver 以及 MySQL、PostgreSQL 与 sql-builder 适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:49Z",
+      "indexed_at": "2026-12-24T02:35:33Z",
       "pure": true
     },
     {
@@ -721,12 +721,12 @@
     },
     {
       "name": "lin-community/kv",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/kv",
       "description": "Pure-Lin zero-dependency embedded single-file persistent key-value store (Bitcask append-only log + WAL + in-memory hash index + online compaction + CRC32C).",
       "description_zh": "纯 Lin 零依赖嵌入式单文件持久化键值存储（Bitcask 追加日志 + WAL + 内存哈希索引 + 在线压缩 + CRC32C 校验）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:58Z",
+      "indexed_at": "2026-12-24T02:36:06Z",
       "pure": true
     },
     {
@@ -744,12 +744,12 @@
     },
     {
       "name": "lin-community/linalg",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/linalg",
       "description": "Pure-Lin dense Vector, Matrix, and N-dimensional Tensor linear algebra library (LU, QR, Cholesky, linear solvers, and eigensolvers).",
       "description_zh": "纯 Lin 实现的稠密向量、矩阵与多维张量线性代数库，支持 LU/QR/Cholesky 分解、线性方程组求解、最小二乘与特征值计算。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:50:21Z",
+      "indexed_at": "2026-12-24T02:36:09Z",
       "pure": true
     },
     {
@@ -979,12 +979,12 @@
     },
     {
       "name": "lin-community/orm",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/orm",
       "description": "Pure-Lin compile-time zero-reflection ORM combining MyBatis-Plus entity codegen, sqlc SQL-First templates, QueryWrapper, pagination, soft-delete, and optimistic locking.",
       "description_zh": "纯 Lin 编译期零反射 ORM，融合 MyBatis-Plus 实体代码生成、sqlc SQL-First 模板、QueryWrapper、分页、软删除与乐观锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:57Z",
+      "indexed_at": "2026-12-24T02:36:29Z",
       "pure": true
     },
     {
@@ -1178,12 +1178,12 @@
     },
     {
       "name": "lin-community/rsa",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/rsa",
       "description": "Pure-Lin RSA-2048/3072/4096 (PKCS#1 v1.5, PSS, OAEP) and deterministic RFC 6979 ECDSA (P-256, P-384, secp256k1).",
       "description_zh": "纯 Lin RSA-2048/3072/4096（PKCS#1 v1.5、PSS、OAEP）与确定性 RFC 6979 ECDSA（P-256、P-384、secp256k1）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:50:58Z",
+      "indexed_at": "2026-12-24T02:36:44Z",
       "pure": true
     },
     {
@@ -1366,22 +1366,22 @@
     },
     {
       "name": "lin-community/tlcp",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/tlcp",
       "description": "Pure-Lin GM/T 0024-2014 TLCP 1.1 dual-certificate (signing + encryption) transport layer supporting ECC_SM4_GCM_SM3 (0xE053), ECC_SM4_CBC_SM3 (0xE013), optional mTLS, and GM/T 0009 SM2Cipher DER wire interop.",
       "description_zh": "纯 Lin GM/T 0024-2014 TLCP 1.1 国密双证书（签名证+加密证）传输层协议库，支持 ECC_SM4_GCM_SM3 (0xE053)、ECC_SM4_CBC_SM3 (0xE013)、可选双向 mTLS 与 GM/T 0009 SM2Cipher ASN.1 DER 线格式互通。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:39Z",
+      "indexed_at": "2026-12-24T02:36:59Z",
       "pure": true
     },
     {
       "name": "lin-community/tls",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/tls",
       "description": "Pure-Lin RFC 8446 TLS 1.3 client, server, X.509 v3 certificate verifier, X25519MLKEM768 post-quantum hybrid key exchange, and HTTPS/1.1 client.",
       "description_zh": "纯 Lin RFC 8446 TLS 1.3 客户端与服务端、X.509 v3 证书解析与校验、X25519MLKEM768 抗量子混合密钥交换及原生 HTTPS/1.1 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T01:34:54Z",
+      "indexed_at": "2026-12-24T02:37:02Z",
       "pure": true
     },
     {
@@ -1456,22 +1456,22 @@
     },
     {
       "name": "lin-community/vec-index",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/vec-index",
       "description": "Pure Lin embedded vector search index with SIMD kernels, Flat, HNSW, F16/SQ8 quantization, metadata filtering, and CRC32 snapshots",
       "description_zh": "纯 Lin 嵌入式向量检索引擎，支持 SIMD 距离核、Flat 精确检索、HNSW 图索引、F16/SQ8 量化、元数据过滤与 CRC32 快照持久化",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:14Z",
+      "indexed_at": "2026-12-24T02:37:09Z",
       "pure": true
     },
     {
       "name": "lin-community/vecmath",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/vecmath",
       "description": "Pure-Lin 2D/3D/4D vectors, 3x3 and 4x4 transformation matrices, quaternions, and AABB geometry math.",
       "description_zh": "纯 Lin 实现的 2D/3D/4D 向量、3x3/4x4 变换矩阵、四元数与包围盒几何数学库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:51:20Z",
+      "indexed_at": "2026-12-24T02:37:12Z",
       "pure": true
     },
     {
@@ -1543,12 +1543,12 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.4.0",
+      "vers": "0.4.1",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:25Z",
+      "indexed_at": "2026-12-24T02:37:19Z",
       "pure": true
     },
     {
@@ -1602,12 +1602,12 @@
     },
     {
       "name": "lin-community/zstd-pure",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/zstd-pure",
       "description": "Pure-Lin RFC 8878 Zstandard (zstd) compression and decompression library with XXH64 checksum support.",
       "description_zh": "纯 Lin 实现的 RFC 8878 Zstandard (zstd) 压缩与解压缩库，支持 XXH64 校验和。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:32Z",
+      "indexed_at": "2026-12-24T02:37:25Z",
       "pure": true
     }
   ]
