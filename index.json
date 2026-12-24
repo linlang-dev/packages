@@ -436,12 +436,12 @@
     },
     {
       "name": "lin-community/engine-io",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/engine-io",
-      "description": "Pure-Lin Engine.IO protocol v4 server transport: HTTP long-polling, WebSocket, heartbeat, binary messages, and polling-to-WebSocket upgrade.",
-      "description_zh": "纯 Lin 实现的 Engine.IO v4 服务端传输层：HTTP 长轮询、WebSocket、心跳、二进制消息与 polling 到 WebSocket 升级。",
+      "description": "Pure-Lin Engine.IO protocol v4 server transport: HTTP long-polling, WebSocket, heartbeat, binary messages, pre-encoded broadcast, native TLS 1.3, and polling-to-WebSocket upgrade.",
+      "description_zh": "纯 Lin 实现的 Engine.IO v4 服务端传输层：HTTP 长轮询、WebSocket、心跳、二进制消息、预编码广播、原生 TLS 1.3 与 polling 到 WebSocket 升级。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:52:56Z",
+      "indexed_at": "2026-12-24T08:05:22Z",
       "pure": true
     },
     {
@@ -573,12 +573,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.4.3",
+      "vers": "0.5.0",
       "git": "https://github.com/lin-community/grove",
-      "description": "Pure-Lin batteries-included standard extension kit (28 modules, 19 direct deps, zero FFI): structured logging, web framework with native HTTPS/SSE/WS, HTTP/HTTPS client, unified config, CLI toolkit, image processing, datetime with embedded IANA zones (tzdb), HTML, templates, testing, crypto/JWT, safe archives, fs, id, csv, task, webview shell core (V2 SSE/binary/assets/HITL), validate, regex, ws, tls, decimal, xml, xlsx, gm (SM2/SM3/SM4), and embedded kv store.",
-      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（28 模块、19 直接依赖、零 FFI）：结构化日志、支持原生 HTTPS/SSE/WS 的 Web 框架、HTTP/HTTPS 客户端、统一配置、CLI 工具箱、图像处理、含内嵌 IANA 时区（tzdb）的日期时间、HTML、模板、测试断言、密码学/JWT、安全归档、fs、id、csv、task、webview 宿主核心（V2 事件流/二进制 IPC/资源挂载/HITL）、validate、regex、ws、tls、decimal、xml、xlsx、gm 国密门面与 kv 嵌入式存储。",
+      "description": "Pure-Lin batteries-included standard extension kit (26 modules, 16 direct deps, zero FFI): structured logging, web framework with native HTTPS/SSE/WS, HTTP/HTTPS client, unified config, CLI toolkit, datetime with embedded IANA zones (tzdb), HTML, templates, testing with net helpers, crypto/JWT, safe archives, fs, id, csv, task with RateLimiter/CircuitBreaker, webview shell core, validate, regex, ws, tls, decimal, kv store, cron scheduler, and JSON Schema validator.",
+      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（26 模块、16 直接依赖、零 FFI）：结构化日志、支持原生 HTTPS/SSE/WS 的 Web 框架、HTTP/HTTPS 客户端、统一配置、CLI 工具箱、含内嵌 IANA 时区（tzdb）的日期时间、HTML、模板、含网络助手的测试断言、密码学/JWT、安全归档、fs、id、csv、含限流与熔断器的 task、webview 宿主核心、validate、regex、ws、tls、decimal、kv 嵌入式存储、cron 定时调度与 JSON Schema 校验。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T06:51:30Z",
+      "indexed_at": "2026-12-24T08:05:35Z",
       "pure": true
     },
     {
