@@ -573,12 +573,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.5.1",
+      "vers": "0.5.2",
       "git": "https://github.com/lin-community/grove",
       "description": "Pure-Lin batteries-included standard extension kit (26 modules, 16 direct deps, zero FFI): structured logging, web framework with native HTTPS/SSE/WS, HTTP/HTTPS client, unified config, CLI toolkit, datetime with embedded IANA zones (tzdb), HTML, templates, testing with net helpers, crypto/JWT, safe archives, fs, id, csv, task with RateLimiter/CircuitBreaker, webview shell core, validate, regex, ws, tls, decimal, kv store, cron scheduler, and JSON Schema validator.",
       "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（26 模块、16 直接依赖、零 FFI）：结构化日志、支持原生 HTTPS/SSE/WS 的 Web 框架、HTTP/HTTPS 客户端、统一配置、CLI 工具箱、含内嵌 IANA 时区（tzdb）的日期时间、HTML、模板、含网络助手的测试断言、密码学/JWT、安全归档、fs、id、csv、含限流与熔断器的 task、webview 宿主核心、validate、regex、ws、tls、decimal、kv 嵌入式存储、cron 定时调度与 JSON Schema 校验。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T08:46:06Z",
+      "indexed_at": "2026-12-24T09:46:24Z",
       "pure": true
     },
     {
@@ -721,12 +721,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with CRC32C, RecordBatch v2, Produce/Fetch/Metadata/Admin/Consumer-Group APIs, and Producer/Consumer helpers.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 CRC32C、RecordBatch v2、Produce/Fetch/Metadata/Admin/消费者组协议以及 Producer/Consumer 封装。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T03:08:34Z",
+      "indexed_at": "2026-12-24T09:46:36Z",
       "pure": true
     },
     {
@@ -1406,12 +1406,12 @@
     },
     {
       "name": "lin-community/tls",
-      "vers": "0.3.4",
+      "vers": "0.3.5",
       "git": "https://github.com/lin-community/tls",
       "description": "Pure-Lin RFC 8446 TLS 1.3 client, server, X.509 v3 certificate verifier, X25519MLKEM768 post-quantum hybrid key exchange, and HTTPS/1.1 client.",
       "description_zh": "纯 Lin RFC 8446 TLS 1.3 客户端与服务端、X.509 v3 证书解析与校验、X25519MLKEM768 抗量子混合密钥交换及原生 HTTPS/1.1 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:54:14Z",
+      "indexed_at": "2026-12-24T09:47:29Z",
       "pure": true
     },
     {
@@ -1632,12 +1632,12 @@
     },
     {
       "name": "lin-community/zstd-pure",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/zstd-pure",
       "description": "Pure-Lin RFC 8878 Zstandard (zstd) compression and decompression library with XXH64 checksum support.",
       "description_zh": "纯 Lin 实现的 RFC 8878 Zstandard (zstd) 压缩与解压缩库，支持 XXH64 校验和。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:54:31Z",
+      "indexed_at": "2026-12-24T09:47:47Z",
       "pure": true
     }
   ]
