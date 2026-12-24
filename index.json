@@ -563,12 +563,12 @@
     },
     {
       "name": "lin-community/grove-webview",
-      "vers": "0.2.1",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/grove-webview",
-      "description": "Thin cross-platform native WebView FFI plugin for grove.desktop (WebView2 / WKWebView / WebKit2GTK) built on dynload.",
-      "description_zh": "面向 grove.desktop 的跨平台轻量原生 WebView FFI 插件（WebView2 / WKWebView / WebKit2GTK），基于 dynload 动态加载。",
+      "description": "Thin cross-platform native WebView FFI plugin for grove.webview (WebView2 / WKWebView / WebKit2GTK) built on dynload.",
+      "description_zh": "面向 grove.webview 的跨平台轻量原生 WebView FFI 插件（WebView2 / WKWebView / WebKit2GTK），基于 dynload 动态加载。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:14Z"
+      "indexed_at": "2026-12-24T07:04:18Z"
     },
     {
       "name": "lin-community/grpc",
