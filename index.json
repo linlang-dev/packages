@@ -95,12 +95,12 @@
     },
     {
       "name": "lin-community/audio",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/audio",
       "description": "Pure-Lin audio buffer, RIFF WAVE, RFC 9639 FLAC lossless codec, RFC 3533 Ogg container, and DSP pipeline.",
       "description_zh": "纯 Lin 实现的音频缓冲区、RIFF WAVE、RFC 9639 FLAC 无损编解码器、RFC 3533 Ogg 容器与 DSP 信号处理管线。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T04:43:59Z",
+      "indexed_at": "2026-12-24T13:54:29Z",
       "pure": true
     },
     {
@@ -387,12 +387,12 @@
     },
     {
       "name": "lin-community/draw2d",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/draw2d",
       "description": "Zero-dependency 2D software framebuffer, @NoGC raster primitives (RGB565/RGBA8888/Mono1), clipping, and built-in bitmap font renderer.",
       "description_zh": "零依赖极简 2D 帧缓冲与 @NoGC 绘图辅助库，支持 RGB565/RGBA8888/单色位图、裁剪、几何光栅化与内置点阵字体。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T04:44:24Z",
+      "indexed_at": "2026-12-24T13:54:48Z",
       "pure": true
     },
     {
@@ -416,12 +416,12 @@
     },
     {
       "name": "lin-community/ecs",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/ecs",
       "description": "Pure-Lin zero-dependency Entity Component System with generational sparse-set component storage, deferred CommandBuffer, and deterministic queries.",
       "description_zh": "纯 Lin 零依赖实体组件系统，提供带代际校验的稀疏集组件存储、延迟 CommandBuffer 与确定性查询。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:52:54Z",
+      "indexed_at": "2026-12-24T13:54:51Z",
       "pure": true
     },
     {
@@ -573,12 +573,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.6.0",
+      "vers": "0.6.1",
       "git": "https://github.com/lin-community/grove",
       "description": "Pure-Lin batteries-included standard extension kit (26 modules, 16 direct deps, zero FFI): structured logging, web framework with native HTTPS/SSE/WS, HTTP/HTTPS client, unified config, CLI toolkit, datetime with embedded IANA zones (tzdb), HTML, templates, testing with net helpers, crypto/JWT, safe archives, fs, id, csv, task with RateLimiter/CircuitBreaker, webview shell core, validate, regex, ws, tls, decimal, kv store, cron scheduler, and JSON Schema validator.",
       "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（26 模块、16 直接依赖、零 FFI）：结构化日志、支持原生 HTTPS/SSE/WS 的 Web 框架、HTTP/HTTPS 客户端、统一配置、CLI 工具箱、含内嵌 IANA 时区（tzdb）的日期时间、HTML、模板、含网络助手的测试断言、密码学/JWT、安全归档、fs、id、csv、含限流与熔断器的 task、webview 宿主核心、validate、regex、ws、tls、decimal、kv 嵌入式存储、cron 定时调度与 JSON Schema 校验。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T12:49:10Z",
+      "indexed_at": "2026-12-24T13:55:03Z",
       "pure": true
     },
     {
@@ -751,12 +751,12 @@
     },
     {
       "name": "lin-community/lin-audit",
-      "vers": "0.3.1",
+      "vers": "0.3.2",
       "git": "https://github.com/lin-community/lin-audit",
       "description": "Pure-Lin workspace linter, dependency auditor, and C1-C20 hygiene checker with Terminal, JSON, and SARIF 2.1.0 reporters.",
       "description_zh": "纯 Lin 工作区静态检查、依赖审计与 C1-C20 规范扫描工具，支持终端彩色、JSON 与 SARIF 2.1.0 报告输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T11:58:41Z",
+      "indexed_at": "2026-12-24T13:55:15Z",
       "bins": [
         "lin-audit"
       ],
@@ -1019,12 +1019,12 @@
     },
     {
       "name": "lin-community/pathfinding",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/pathfinding",
       "description": "Pure-Lin zero-dependency 2D grid pathfinding: Dijkstra, A*, Jump Point Search (JPS), Flow Field, and line-of-sight path smoothing with reusable workspaces.",
       "description_zh": "纯 Lin 零依赖二维网格寻路库：提供 Dijkstra、A*、跳点搜索（JPS）、流场（Flow Field）、视线路径平滑与可复用零分配工作区。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:42Z",
+      "indexed_at": "2026-12-24T13:55:34Z",
       "pure": true
     },
     {
@@ -1270,12 +1270,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/smart-socket",
       "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
       "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T10:11:58Z",
+      "indexed_at": "2026-12-24T13:55:51Z",
       "pure": true
     },
     {
