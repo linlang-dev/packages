@@ -85,12 +85,12 @@
     },
     {
       "name": "lin-community/asn1",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/asn1",
       "description": "Pure-Lin, zero-dependency strict ASN.1 DER/PEM codec with Flat Arena TLV, OID registry (including SM2/SM3/ML-KEM/ML-DSA), and X.509 v3 / PKCS#10 CSR support.",
       "description_zh": "纯 Lin 零依赖严格 ASN.1 DER/PEM 编解码器，基于扁平 Arena TLV，内置常用 OID（含 SM2/SM3/ML-KEM/ML-DSA），支持 X.509 v3 证书摘要与 PKCS#10 CSR 构建。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:51:43Z",
+      "indexed_at": "2026-12-24T02:03:42Z",
       "pure": true
     },
     {
@@ -165,12 +165,12 @@
     },
     {
       "name": "lin-community/bytes",
-      "vers": "0.3.3",
+      "vers": "0.3.4",
       "git": "https://github.com/lin-community/bytes",
       "description": "Pure-Lin binary encoding, hex, byte-slice, ASCII, UTF-8, and ZigZag utilities (big/little-endian integers, hex encode/decode/nibble, slice append/copy/clone/range, strict RFC 3629 UTF-8 validation, UTF-8 BOM, ASCII case folding, byte search, ZigZag 32/64, LEB128/ZigZag varint and SLEB128).",
       "description_zh": "纯 Lin 二进制编解码、十六进制、字节切片、ASCII、UTF-8 与 ZigZag 工具库（大小端整数读写、Hex 编解码/半字节、切片追加/拷贝/克隆/范围、严格 RFC 3629 UTF-8 校验、UTF-8 BOM、ASCII 大小写折叠、字节子串查找、ZigZag 32/64、LEB128/ZigZag varint 与 SLEB128）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:51:53Z",
+      "indexed_at": "2026-12-24T02:03:52Z",
       "pure": true
     },
     {
@@ -235,12 +235,12 @@
     },
     {
       "name": "lin-community/coap",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/coap",
       "description": "Pure-Lin RFC 7252 CoAP IoT protocol binary codec, RFC 7959 Block1/Block2 options, and std.net UDP client/server.",
       "description_zh": "纯 Lin 实现的 RFC 7252 CoAP 物联网协议二进制编解码器、RFC 7959 分块传输选项与 std.net UDP 客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:42Z",
+      "indexed_at": "2026-12-24T02:04:01Z",
       "pure": true
     },
     {
@@ -268,12 +268,12 @@
     },
     {
       "name": "lin-community/crypto",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/crypto",
       "description": "Pure-Lin modern cryptography primitives: AES-128/192/256-GCM, ChaCha20-Poly1305, XChaCha20-Poly1305, X25519, Ed25519, SHA-256/384/512, HMAC, HKDF, and PBKDF2.",
       "description_zh": "纯 Lin 现代密码学原语库，涵盖 AES-128/192/256-GCM、ChaCha20-Poly1305、XChaCha20-Poly1305、X25519、Ed25519、SHA-256/384/512、HMAC、HKDF 与 PBKDF2。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:45Z",
+      "indexed_at": "2026-12-24T02:04:06Z",
       "pure": true
     },
     {
@@ -387,12 +387,12 @@
     },
     {
       "name": "lin-community/dynload",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/dynload",
       "description": "Cross-platform safe dynamic library loading foundation for Lin: candidate path resolution, Channel-serialized loader lock, atomic swap registry with process-lifetime handle retirement, and std.ffi dlopen/LoadLibraryA wrappers.",
       "description_zh": "面向 Lin 的跨平台安全动态库加载底座：候选路径解析、Channel 串行加载锁、带句柄退休的原子切换注册表，以及基于 std.ffi 的 dlopen/LoadLibraryA 薄封装。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:17Z"
+      "indexed_at": "2026-12-24T02:04:20Z"
     },
     {
       "name": "lin-community/ecs",
@@ -456,12 +456,12 @@
     },
     {
       "name": "lin-community/font",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/font",
       "description": "Pure-Lin TrueType (glyf/loca) font parser, glyph outline extractor, and anti-aliased software rasterizer.",
       "description_zh": "纯 Lin 实现的 TrueType (glyf/loca) 字体解析、字形轮廓提取与抗锯齿软件光栅化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:27Z",
+      "indexed_at": "2026-12-24T02:04:29Z",
       "pure": true
     },
     {
@@ -524,12 +524,12 @@
     },
     {
       "name": "lin-community/gm",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/gm",
       "description": "Pure-Lin Chinese national cryptography (SM2, SM3, SM4) suite with HMAC/PBKDF2/HKDF-SM3, SM4 ECB/CBC/CTR/GCM, and SM2 signing and encryption.",
       "description_zh": "纯 Lin 实现的国密算法库（SM2、SM3、SM4），涵盖 HMAC/PBKDF2/HKDF-SM3、SM4 ECB/CBC/CTR/GCM 及 SM2 签名与加解密。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:37Z",
+      "indexed_at": "2026-12-24T02:04:39Z",
       "pure": true
     },
     {
@@ -582,22 +582,22 @@
     },
     {
       "name": "lin-community/gui",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/gui",
       "description": "Pure-Lin renderer-agnostic immediate-mode cross-platform GUI library with flex/grid layout, themes, widgets, DrawList, and software RGBA rasterizer.",
       "description_zh": "纯 Lin 渲染器无关的即时模式跨平台 GUI 库，内置弹性/网格布局引擎、明暗主题、完整控件集、DrawList 命令流与软件 RGBA 光栅化器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:17Z",
+      "indexed_at": "2026-12-24T02:04:47Z",
       "pure": true
     },
     {
       "name": "lin-community/gzip",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/gzip",
       "description": "Pure-Lin RFC 1951 DEFLATE, RFC 1950 zlib, and RFC 1952 gzip compression and decompression library.",
       "description_zh": "纯 Lin 实现的 RFC 1951 DEFLATE、RFC 1950 zlib 与 RFC 1952 gzip 压缩与解压缩库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:19Z",
+      "indexed_at": "2026-12-24T02:04:50Z",
       "pure": true
     },
     {
@@ -612,12 +612,12 @@
     },
     {
       "name": "lin-community/hmac",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/hmac",
       "description": "Pure-Lin SHA-512, SHA-384, HMAC (SHA-256/384/512), constant-time verification, and HKDF key derivation.",
       "description_zh": "纯 Lin 实现的 SHA-512、SHA-384、HMAC（SHA-256/384/512）消息认证码与 HKDF 密钥派生库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:52:46Z",
+      "indexed_at": "2026-12-24T02:04:54Z",
       "pure": true
     },
     {
@@ -1188,12 +1188,12 @@
     },
     {
       "name": "lin-community/rudp",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/rudp",
       "description": "Pure-Lin reliable UDP session layer: stateless-cookie handshake, packet acks, reliable/unreliable channels, RTT/RTO, keepalive, rate limiting, quantization helpers, and a deterministic link simulator.",
       "description_zh": "纯 Lin 可靠 UDP 会话层：无状态 cookie 握手、包确认、可靠/不可靠通道、RTT/RTO、保活、限速、量化工具与确定性网络模拟器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:18Z",
+      "indexed_at": "2026-12-24T02:05:53Z",
       "pure": true
     },
     {
@@ -1326,12 +1326,12 @@
     },
     {
       "name": "lin-community/tar",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/tar",
       "description": "Pure-Lin POSIX ustar and GNU/PAX-compatible tar archive reader, writer, and safe filesystem extractor.",
       "description_zh": "纯 Lin 实现的 POSIX ustar 兼容 tar 归档读写、长路径扩展与安全目录解压库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:30:34Z",
+      "indexed_at": "2026-12-24T02:06:09Z",
       "pure": true
     },
     {
@@ -1563,12 +1563,12 @@
     },
     {
       "name": "lin-community/xml",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/xml",
       "description": "Pure-Lin, zero-dependency XML 1.0 pull parser, flat-arena DOM, and strict-escaping writer with DTD/ENTITY expansion disabled by default.",
       "description_zh": "纯 Lin 零依赖 XML 1.0 拉取式解析器、扁平 Arena DOM 与严格转义写入器，默认彻底禁用 DTD/ENTITY 展开。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:54:28Z",
+      "indexed_at": "2026-12-24T02:06:35Z",
       "pure": true
     },
     {
