@@ -553,12 +553,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.3.3",
+      "vers": "0.4.0",
       "git": "https://github.com/lin-community/grove",
-      "description": "Pure-Lin batteries-included standard extension kit (20 modules, zero FFI): structured logging, web framework, HTTP/HTTPS client with proxy & streaming download, unified config, CLI toolkit, image processing, datetime, HTML, templates, testing, crypto/JWT, safe archives, fs, id, csv, task, desktop shell core, and validate.",
-      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（20 模块永久封盘、零 FFI）：结构化日志、Web 框架、支持代理与流式下载的 HTTP/HTTPS 客户端、统一配置、CLI 工具箱、图像处理、日期时间、HTML、模板、测试断言、密码学/JWT、安全归档、fs、id、csv、task、desktop 纯 Lin 桌面核心与 validate 校验脱敏。",
+      "description": "Pure-Lin batteries-included standard extension kit (27 modules, 20 direct deps, zero FFI): structured logging, web framework with native HTTPS/SSE/WS, HTTP/HTTPS client, unified config, CLI toolkit, image processing, datetime, HTML, templates, testing, crypto/JWT, safe archives, fs, id, csv, task, desktop shell core, validate, regex, ws, tls, decimal, xml, xlsx, and gm (SM2/SM3/SM4).",
+      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（27 模块、20 直接依赖封顶、零 FFI）：结构化日志、支持原生 HTTPS/SSE/WS 的 Web 框架、HTTP/HTTPS 客户端、统一配置、CLI 工具箱、图像处理、日期时间、HTML、模板、测试断言、密码学/JWT、安全归档、fs、id、csv、task、desktop 桌面核心、validate、regex、ws、tls、decimal、xml、xlsx 与 gm 国密门面。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T16:11:45Z",
+      "indexed_at": "2026-12-24T00:34:21Z",
       "pure": true
     },
     {
