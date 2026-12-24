@@ -265,12 +265,12 @@
     },
     {
       "name": "lin-community/create-lin",
-      "vers": "0.3.3",
+      "vers": "0.3.4",
       "git": "https://github.com/lin-community/create-lin",
       "description": "Zero-dependency offline CLI project scaffolder for api/crud/fullstack/desktop/tui/mcp Lin applications with environment doctor.",
       "description_zh": "面向 api/crud/fullstack/desktop/tui/mcp 应用的零依赖离线 Lin 项目脚手架 CLI，内置 doctor 环境探测。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T13:14:16Z",
+      "indexed_at": "2026-12-24T14:26:31Z",
       "bins": [
         "create-lin"
       ],
