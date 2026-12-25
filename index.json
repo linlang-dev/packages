@@ -1585,6 +1585,15 @@
       "indexed_at": "2026-12-22T17:02:00Z"
     },
     {
+      "name": "lin-community/window",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/window",
+      "description": "Cross-platform native window, event queue, RGBA8888 presentation, and surface handle bindings via dynload (zero third-party C DLLs), with deterministic MockWindow backend.",
+      "description_zh": "基于 dynload 动态加载的跨平台原生窗口、事件队列、RGBA8888 软件呈现与渲染表面句柄库（零第三方 C DLL），内置确定性 MockWindow 无头后端。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-25T16:49:15Z"
+    },
+    {
       "name": "lin-community/ws",
       "vers": "0.5.0",
       "git": "https://github.com/lin-community/ws",
