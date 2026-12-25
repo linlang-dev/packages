@@ -1047,6 +1047,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/pdf",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/pdf",
+      "description": "Pure-Lin PDF 1.4-2.0 parser, stream filter decoder (Flate/Predictor, ASCIIHex, ASCII85, LZW, RunLength, DCT), ToUnicode CMap CJK/Latin text and coordinate extractor, outlines, metadata, and basic AcroForm reader.",
+      "description_zh": "纯 Lin 实现的 PDF 1.4–2.0 解析器，支持传统 XRef/交叉引用流/对象流与增量更新、6 类流滤镜（含 PNG/TIFF Predictor 与 JPEG）、ToUnicode CMap 中英文文本与坐标提取、书签、元数据与基础 AcroForm 读取。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-25T16:51:37Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/pdf-gen",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/pdf-gen",
