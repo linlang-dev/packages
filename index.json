@@ -841,6 +841,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/media",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/media",
+      "description": "Pure-Lin Sans-IO media container demuxer/muxer (MP4, WebM, FLV, MPEG-TS, GIF, APNG), SIMD color conversion (YUV420p/NV12/RGBA), and pixel filter pipeline.",
+      "description_zh": "纯 Lin 无 IO 媒体容器解复用/复用库（MP4、WebM、FLV、MPEG-TS、GIF、APNG），内置 SIMD 色彩空间互转（YUV420p/NV12/RGBA）与像素滤镜链。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-25T16:50:38Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/memcached",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/memcached",
