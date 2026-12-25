@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "packages": [
     {
       "name": "izouxv/lin-grpc",
@@ -387,12 +387,12 @@
     },
     {
       "name": "lin-community/draw2d",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/draw2d",
       "description": "Zero-dependency 2D software framebuffer, @NoGC raster primitives (RGB565/RGBA8888/Mono1), clipping, and built-in bitmap font renderer.",
       "description_zh": "零依赖极简 2D 帧缓冲与 @NoGC 绘图辅助库，支持 RGB565/RGBA8888/单色位图、裁剪、几何光栅化与内置点阵字体。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T13:54:48Z",
+      "indexed_at": "2026-12-25T15:09:51Z",
       "pure": true
     },
     {
@@ -476,12 +476,12 @@
     },
     {
       "name": "lin-community/font",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/font",
       "description": "Pure-Lin TrueType (glyf/loca) font parser, glyph outline extractor, and anti-aliased software rasterizer.",
       "description_zh": "纯 Lin 实现的 TrueType (glyf/loca) 字体解析、字形轮廓提取与抗锯齿软件光栅化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T02:04:29Z",
+      "indexed_at": "2026-12-25T15:09:59Z",
       "pure": true
     },
     {
@@ -534,12 +534,12 @@
     },
     {
       "name": "lin-community/gltf",
-      "vers": "0.1.4",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/gltf",
-      "description": "Pure-Lin glTF 2.0 / GLB static mesh loader with safe limits, accessors, node transforms, materials, textures, and GPU-agnostic decoded output.",
-      "description_zh": "纯 Lin 实现的 glTF 2.0 / GLB 静态网格加载器，内置安全上限、访问器解码、节点变换、材质纹理与 GPU 无关输出。",
+      "description": "Pure-Lin glTF 2.0 / GLB loader with safe limits, accessors, node transforms, materials, textures, skins, keyframe animations, cameras, and GPU-agnostic decoded output.",
+      "description_zh": "纯 Lin 实现的 glTF 2.0 / GLB 加载器，内置安全上限、访问器解码、节点变换、材质纹理、骨骼蒙皮、关键帧动画、相机与 GPU 无关输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T04:44:39Z",
+      "indexed_at": "2026-12-25T15:10:04Z",
       "pure": true
     },
     {
@@ -1039,12 +1039,12 @@
     },
     {
       "name": "lin-community/physics2d",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/physics2d",
       "description": "Pure-Lin deterministic 2D physics: fixed-step stepping, O(N) spatial hash broadphase, convex narrowphase, and a no-GC sequential impulse solver.",
       "description_zh": "纯 Lin 确定性 2D 物理库：固定步长推进、O(N) 空间哈希宽相、凸形状窄相与无 GC 顺序冲量求解器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:44Z",
+      "indexed_at": "2026-12-25T15:10:42Z",
       "pure": true
     },
     {
@@ -1509,12 +1509,12 @@
     },
     {
       "name": "lin-community/vecmath",
-      "vers": "0.2.3",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/vecmath",
       "description": "Pure-Lin 2D/3D/4D vectors, 3x3 and 4x4 transformation matrices, quaternions, and AABB geometry math.",
       "description_zh": "纯 Lin 实现的 2D/3D/4D 向量、3x3/4x4 变换矩阵、四元数与包围盒几何数学库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T04:46:08Z",
+      "indexed_at": "2026-12-25T15:11:18Z",
       "pure": true
     },
     {
