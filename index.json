@@ -1078,12 +1078,12 @@
     },
     {
       "name": "lin-community/physics3d",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/physics3d",
       "description": "Pure-Lin deterministic 3D rigid-body physics engine: dynamic SAH BVH broadphase, GJK+EPA convex narrowphase, 4-point manifold clipping, no-GC SoA sequential impulse solver, island sleeping, and spatial queries.",
       "description_zh": "纯 Lin 确定性 3D 刚体物理引擎：动态 SAH BVH 宽相、GJK+EPA 凸体窄相、4 点接触流形裁剪、无 GC SoA 顺序冲量求解器、睡眠岛与空间查询。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-25T16:50:08Z",
+      "indexed_at": "2026-12-25T17:30:35Z",
       "pure": true
     },
     {
