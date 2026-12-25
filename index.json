@@ -515,12 +515,12 @@
     },
     {
       "name": "lin-community/gfx-ffi",
-      "vers": "0.1.5",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/gfx-ffi",
-      "description": "Cross-platform dynamic core.ffi + std.ffi bindings for Vulkan 1.3 and OpenGL 4.6 with pure-Lin vertex layout and 4x4 matrix helpers.",
-      "description_zh": "基于 core.ffi + std.ffi 动态加载的跨平台 Vulkan 1.3 与 OpenGL 4.6 绑定库，内置纯 Lin 顶点布局与 4x4 矩阵工具。",
+      "description": "Cross-platform dynamic core.ffi + std.ffi bindings for Vulkan 1.3 and OpenGL 3.3 Core / 4.6 with pure-Lin vertex layout, 4x4 matrix helpers, and managed GPU objects.",
+      "description_zh": "基于 core.ffi + std.ffi 动态加载的跨平台 Vulkan 1.3 与 OpenGL 3.3 Core / 4.6 绑定库，内置纯 Lin 顶点布局、4x4 矩阵工具与高层 GPU 对象封装。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:01Z"
+      "indexed_at": "2026-12-25T16:53:10Z"
     },
     {
       "name": "lin-community/glfw",
@@ -611,12 +611,12 @@
     },
     {
       "name": "lin-community/gui",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/gui",
       "description": "Pure-Lin renderer-agnostic immediate-mode cross-platform GUI library with flex/grid layout, themes, widgets, DrawList, and software RGBA rasterizer.",
       "description_zh": "纯 Lin 渲染器无关的即时模式跨平台 GUI 库，内置弹性/网格布局引擎、明暗主题、完整控件集、DrawList 命令流与软件 RGBA 光栅化器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:10Z",
+      "indexed_at": "2026-12-25T16:53:19Z",
       "pure": true
     },
     {
