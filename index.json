@@ -475,6 +475,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/ffmpeg",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/ffmpeg",
+      "description": "Cross-platform dynamic FFI bindings for FFmpeg 6/7/8 (libavformat, libavcodec, libavutil, libswscale, libswresample) via dynload, with an offline mock backend for headless CI.",
+      "description_zh": "基于 dynload 动态加载的跨平台 FFmpeg 6/7/8（libavformat、libavcodec、libavutil、libswscale、libswresample）绑定库，内置无头 CI 离线 Mock 后端。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-25T16:51:06Z"
+    },
+    {
       "name": "lin-community/font",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/font",
