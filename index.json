@@ -851,12 +851,12 @@
     },
     {
       "name": "lin-community/media",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/media",
       "description": "Pure-Lin Sans-IO media container demuxer/muxer (MP4, WebM, FLV, MPEG-TS, GIF, APNG), SIMD color conversion (YUV420p/NV12/RGBA), and pixel filter pipeline.",
       "description_zh": "纯 Lin 无 IO 媒体容器解复用/复用库（MP4、WebM、FLV、MPEG-TS、GIF、APNG），内置 SIMD 色彩空间互转（YUV420p/NV12/RGBA）与像素滤镜链。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-25T16:50:38Z",
+      "indexed_at": "2026-12-25T18:36:54Z",
       "pure": true
     },
     {
@@ -1207,12 +1207,12 @@
     },
     {
       "name": "lin-community/render3d",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/render3d",
       "description": "Pure-Lin 3D scene graph, glTF skinning, BVH picking, 2x2-quad SIMD software rasterizer, and LWG3 WebGPU wire encoder.",
       "description_zh": "纯 Lin 3D 场景图、glTF 蒙皮、BVH 射线拾取、2x2 Quad SIMD 软件光栅化器与 LWG3 WebGPU 二进制命令流编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-25T16:49:40Z",
+      "indexed_at": "2026-12-25T18:37:24Z",
       "pure": true
     },
     {
