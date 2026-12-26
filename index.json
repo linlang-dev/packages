@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "packages": [
     {
       "name": "izouxv/lin-grpc",
@@ -75,12 +75,12 @@
     },
     {
       "name": "lin-community/argon2",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/argon2",
       "description": "Pure-Lin RFC 9106 Argon2id/Argon2i/Argon2d password hashing and PHC string format library.",
       "description_zh": "纯 Lin 实现的 RFC 9106 Argon2id/Argon2i/Argon2d 密码哈希与 PHC 字符串格式库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T16:59:47Z",
+      "indexed_at": "2026-12-26T20:24:54Z",
       "pure": true
     },
     {
@@ -145,12 +145,12 @@
     },
     {
       "name": "lin-community/bindgen",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/bindgen",
       "description": "Pure-Lin C header to std.ffi binding generator supporting static and dynamic FFI modes via built-in C parser or Clang AST JSON.",
       "description_zh": "纯 Lin 实现的 C 头文件到 std.ffi 绑定生成器，支持内置 C 解析器与 Clang AST JSON 双前端及静态/动态双输出模式。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T16:59:51Z",
+      "indexed_at": "2026-12-26T20:24:59Z",
       "pure": true
     },
     {
@@ -225,12 +225,12 @@
     },
     {
       "name": "lin-community/cli-gen",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/cli-gen",
       "description": "Pure-Lin std.gen source generator for strongly typed CLI argument parsing, help text, and subcommand dispatch.",
       "description_zh": "基于 std.gen 的纯 Lin 命令行源码生成器，为注解结构体生成强类型参数解析、帮助文本与子命令分发。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T16:59:55Z",
+      "indexed_at": "2026-12-26T20:25:05Z",
       "pure": true
     },
     {
@@ -377,12 +377,12 @@
     },
     {
       "name": "lin-community/dotenv",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/dotenv",
       "description": "Lightweight, zero-dependency .env file parser and environment loader.",
       "description_zh": "轻量零依赖 .env 文件解析与环境变量加载器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:00:06Z",
+      "indexed_at": "2026-12-26T20:25:16Z",
       "pure": true
     },
     {
@@ -691,12 +691,12 @@
     },
     {
       "name": "lin-community/jpeg",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/jpeg",
       "description": "JPEG (libjpeg-turbo / TurboJPEG) FFI bindings and idiomatic image encoding/decoding wrapper for Lin via dynamic loading.",
-      "description_zh": "基于动态加载的 Lin 语言 JPEG (libjpeg-turbo / TurboJPEG) 绑定与惯用图像编解码封装库。",
+      "description_zh": "基于 core.ffi / std.ffi 动态加载的 Lin 语言 JPEG (libjpeg-turbo / TurboJPEG) 绑定与惯用图像编解码封装库（含默认解码资源预算）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:00:31Z"
+      "indexed_at": "2026-12-26T20:25:37Z"
     },
     {
       "name": "lin-community/json-schema",
@@ -760,12 +760,12 @@
     },
     {
       "name": "lin-community/lin-audit",
-      "vers": "0.3.2",
+      "vers": "0.4.0",
       "git": "https://github.com/lin-community/lin-audit",
       "description": "Pure-Lin workspace linter, dependency auditor, and C1-C20 hygiene checker with Terminal, JSON, and SARIF 2.1.0 reporters.",
       "description_zh": "纯 Lin 工作区静态检查、依赖审计与 C1-C20 规范扫描工具，支持终端彩色、JSON 与 SARIF 2.1.0 报告输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T13:55:15Z",
+      "indexed_at": "2026-12-26T20:25:42Z",
       "bins": [
         "lin-audit"
       ],
@@ -811,12 +811,12 @@
     },
     {
       "name": "lin-community/lz4",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/lz4",
       "description": "Pure-Lin, zero-dependency LZ4 block and frame compression library with xxHash32.",
       "description_zh": "纯 Lin 零依赖 LZ4 块与帧压缩解压库（内置 xxHash32 校验）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:00:43Z",
+      "indexed_at": "2026-12-26T20:25:46Z",
       "pure": true
     },
     {
@@ -871,12 +871,12 @@
     },
     {
       "name": "lin-community/miniaudio",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/miniaudio",
       "description": "miniaudio C API dynamic FFI bindings and idiomatic Lin wrappers for high-level audio engine/sound playback, spatialization, and low-level audio devices.",
       "description_zh": "基于 std.ffi 动态加载的 Lin 语言 miniaudio 绑定与惯用封装，覆盖高阶音频引擎/声音播放/空间化与低阶音频设备配置。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:00:48Z"
+      "indexed_at": "2026-12-26T20:25:51Z"
     },
     {
       "name": "lin-community/modbus",
@@ -910,12 +910,12 @@
     },
     {
       "name": "lin-community/mqtt",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/mqtt",
-      "description": "Pure-Lin MQTT 3.1.1 and MQTT 5.0 packet codec and TCP client library built on std.net.",
-      "description_zh": "基于 std.net 的纯 Lin MQTT 3.1.1 与 MQTT 5.0 协议编解码及客户端库。",
+      "description": "Pure-Lin MQTT 3.1.1 and MQTT 5.0 packet codec and TCP/TLS 1.3 client library built on std.net.",
+      "description_zh": "基于 std.net 的纯 Lin MQTT 3.1.1 与 MQTT 5.0 协议编解码及 TCP/TLS 1.3 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:00:54Z",
+      "indexed_at": "2026-12-26T20:25:55Z",
       "pure": true
     },
     {
@@ -950,12 +950,12 @@
     },
     {
       "name": "lin-community/nats",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/nats",
       "description": "Pure-Lin NATS text protocol client library built on std.net with decoupled streaming codec and header support.",
       "description_zh": "基于 std.net 的纯 Lin NATS 文本协议客户端库，提供解耦的流式编解码器与消息头支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:00:59Z",
+      "indexed_at": "2026-12-26T20:25:59Z",
       "pure": true
     },
     {
@@ -999,12 +999,12 @@
     },
     {
       "name": "lin-community/openal",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/openal",
       "description": "OpenAL 1.1 (OpenAL Soft) dynamic FFI bindings and idiomatic 3D spatial audio wrappers for Lin.",
-      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 OpenAL 1.1（OpenAL Soft）绑定与惯用 3D 空间音频封装库。",
+      "description_zh": "基于 core.ffi / std.ffi 动态加载的 Lin 语言 OpenAL 1.1（OpenAL Soft）绑定与惯用 3D 空间音频封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:06Z"
+      "indexed_at": "2026-12-26T20:26:03Z"
     },
     {
       "name": "lin-community/openapi",
@@ -1088,12 +1088,12 @@
     },
     {
       "name": "lin-community/png",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/png",
       "description": "Pure-Lin PNG image encoder and decoder supporting 8-bit color types and all 5 filters.",
       "description_zh": "纯 Lin 实现的 PNG 图像编解码库，支持常见 8 位色彩类型与全部 5 种扫描行滤波器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:10Z",
+      "indexed_at": "2026-12-26T20:26:10Z",
       "pure": true
     },
     {
@@ -1178,31 +1178,31 @@
     },
     {
       "name": "lin-community/raylib",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/raylib",
-      "description": "Raylib 5 dynamic FFI bindings and idiomatic 2D/3D graphics, input, and audio wrapper for Lin.",
-      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 Raylib 5 绑定与惯用 2D/3D 图形、输入及音频封装库。",
+      "description": "Raylib 5 dynamic FFI bindings (core.ffi/std.ffi) and idiomatic 2D/3D graphics, input, and audio wrapper for Lin.",
+      "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 Raylib 5 绑定与惯用 2D/3D 图形、输入及音频封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:23Z"
+      "indexed_at": "2026-12-26T20:26:17Z"
     },
     {
       "name": "lin-community/redis",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/redis",
       "description": "Pure-Lin RESP2/RESP3 Redis client library built on std.net with streaming codec, command wrappers, and bounded connection pooling.",
       "description_zh": "基于 std.net 的纯 Lin RESP2/RESP3 Redis 客户端库，支持流式编解码、常用命令封装与有界连接池。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T20:47:33Z",
+      "indexed_at": "2026-12-26T20:26:19Z",
       "pure": true
     },
     {
       "name": "lin-community/regex",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/regex",
       "description": "Pure-Lin, zero-dependency, linear-time regular expression engine using Thompson NFA and PikeVM.",
       "description_zh": "基于 Thompson NFA 与 PikeVM 的纯 Lin 零依赖线性时间正则表达式引擎。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:29Z",
+      "indexed_at": "2026-12-26T20:26:20Z",
       "pure": true
     },
     {
@@ -1277,12 +1277,12 @@
     },
     {
       "name": "lin-community/sdl3",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/sdl3",
       "description": "SDL3 core C API dynamic FFI bindings and idiomatic Lin wrappers for windowing, events, 2D rendering, audio, and timers.",
-      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 SDL3 核心绑定与惯用封装，覆盖窗口、事件、2D 渲染、音频与定时器。",
+      "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 SDL3 核心绑定与惯用封装，覆盖窗口、事件、2D 渲染、音频与定时器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:34Z"
+      "indexed_at": "2026-12-26T20:26:26Z"
     },
     {
       "name": "lin-community/search",
@@ -1369,12 +1369,12 @@
     },
     {
       "name": "lin-community/sqlite",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/sqlite",
-      "description": "SQLite3 FFI bindings for Lin via std.ffi dynamic loading with prepared statements, typed bindings, and transactions.",
-      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 SQLite3 绑定库，支持预处理语句、类型化绑定与事务。",
+      "description": "SQLite3 FFI bindings for Lin via core.ffi + std.ffi dynamic loading with prepared statements, typed bindings, and transactions.",
+      "description_zh": "基于 core.ffi + std.ffi 动态加载的 Lin 语言 SQLite3 绑定库，支持预处理语句、类型化绑定与事务。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:40Z"
+      "indexed_at": "2026-12-26T20:26:32Z"
     },
     {
       "name": "lin-community/ssg",
@@ -1538,12 +1538,12 @@
     },
     {
       "name": "lin-community/uuid",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/uuid",
       "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.",
       "description_zh": "纯 Lin RFC 9562 UUID v4/v7 生成与解析器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:48Z",
+      "indexed_at": "2026-12-26T20:26:43Z",
       "pure": true
     },
     {
@@ -1607,12 +1607,12 @@
     },
     {
       "name": "lin-community/webp",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/webp",
       "description": "WebP (libwebp) FFI bindings and idiomatic image encoding/decoding wrapper for Lin via dynamic loading.",
       "description_zh": "基于动态加载的 Lin 语言 WebP (libwebp) 绑定与惯用图像编解码封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:01:56Z"
+      "indexed_at": "2026-12-26T20:26:49Z"
     },
     {
       "name": "lin-community/webui",
@@ -1626,12 +1626,12 @@
     },
     {
       "name": "lin-community/wgpu",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/wgpu",
       "description": "WebGPU (wgpu-native) C API dynamic FFI bindings and idiomatic Lin wrappers for GPU compute and rendering.",
-      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 WebGPU (wgpu-native) C API 绑定与惯用封装，覆盖实例、适配器、设备、队列、缓冲区、着色器模块与命令编码器。",
+      "description_zh": "基于 core.ffi 动态加载的 Lin 语言 WebGPU (wgpu-native) C API 绑定与惯用封装，覆盖实例、适配器、设备、队列、缓冲区、着色器模块与命令编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:02:00Z"
+      "indexed_at": "2026-12-26T20:26:51Z"
     },
     {
       "name": "lin-community/window",
@@ -1684,22 +1684,22 @@
     },
     {
       "name": "lin-community/zip",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/zip",
       "description": "Pure-Lin ZIP archive reader and writer with Store and Deflate support.",
       "description_zh": "纯 Lin 实现的 ZIP 归档读写库，支持 Store 与 Deflate 压缩。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:02:08Z",
+      "indexed_at": "2026-12-26T20:26:56Z",
       "pure": true
     },
     {
       "name": "lin-community/zstd",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/zstd",
       "description": "Zstandard (libzstd) FFI bindings and idiomatic compression/decompression wrapper for Lin via dynamic loading.",
       "description_zh": "基于动态加载的 Lin 语言 Zstandard (libzstd) 绑定与惯用压缩/解压封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-22T17:02:11Z"
+      "indexed_at": "2026-12-26T20:26:57Z"
     },
     {
       "name": "lin-community/zstd-pure",
