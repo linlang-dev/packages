@@ -611,12 +611,12 @@
     },
     {
       "name": "lin-community/grpc",
-      "vers": "0.1.7",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/grpc",
       "description": "Pure-Lin RFC 9113 HTTP/2, RFC 7541 HPACK (with Huffman coding), and gRPC client/server over h2c or TLS 1.3 (ALPN h2).",
       "description_zh": "纯 Lin 实现的 RFC 9113 HTTP/2、RFC 7541 HPACK（含哈夫曼编解码）与 gRPC 客户端/服务端库（支持 h2c 与 ALPN h2 TLS 1.3）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T03:08:24Z",
+      "indexed_at": "2026-12-28T04:23:27Z",
       "pure": true
     },
     {
@@ -651,12 +651,12 @@
     },
     {
       "name": "lin-community/hmac",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/hmac",
-      "description": "Pure-Lin SHA-512, SHA-384, HMAC (SHA-256/384/512), constant-time verification, and HKDF key derivation.",
-      "description_zh": "纯 Lin 实现的 SHA-512、SHA-384、HMAC（SHA-256/384/512）消息认证码与 HKDF 密钥派生库。",
+      "description": "Pure-Lin SHA-224/256/384/512, MD5, BLAKE2s, HMAC (RFC 2104/2202/4231), constant-time verification, and HKDF.",
+      "description_zh": "纯 Lin 实现的 SHA-224/256/384/512、MD5、BLAKE2s、HMAC 消息认证码与 HKDF 密钥派生库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T10:54:52Z",
+      "indexed_at": "2026-12-28T04:23:31Z",
       "pure": true
     },
     {
@@ -1359,12 +1359,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/smart-socket",
       "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
       "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T13:55:51Z",
+      "indexed_at": "2026-12-28T04:24:13Z",
       "pure": true
     },
     {
@@ -1518,12 +1518,12 @@
     },
     {
       "name": "lin-community/tls",
-      "vers": "0.3.6",
+      "vers": "0.4.0",
       "git": "https://github.com/lin-community/tls",
       "description": "Pure-Lin RFC 8446 TLS 1.3 client, server, X.509 v3 certificate verifier, X25519MLKEM768 post-quantum hybrid key exchange, and HTTPS/1.1 client.",
       "description_zh": "纯 Lin RFC 8446 TLS 1.3 客户端与服务端、X.509 v3 证书解析与校验、X25519MLKEM768 抗量子混合密钥交换及原生 HTTPS/1.1 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T11:59:41Z",
+      "indexed_at": "2026-12-28T04:24:23Z",
       "pure": true
     },
     {
@@ -1694,12 +1694,12 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.5.0",
+      "vers": "0.5.1",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T10:56:37Z",
+      "indexed_at": "2026-12-28T04:24:34Z",
       "pure": true
     },
     {
