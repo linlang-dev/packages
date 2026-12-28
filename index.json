@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-28",
   "packages": [
     {
       "name": "izouxv/lin-grpc",
@@ -151,6 +151,16 @@
       "description_zh": "纯 Lin 实现的 C 头文件到 std.ffi 绑定生成器，支持内置 C 解析器与 Clang AST JSON 双前端及静态/动态双输出模式。",
       "license": "Apache-2.0",
       "indexed_at": "2026-12-26T20:24:59Z",
+      "pure": true
+    },
+    {
+      "name": "lin-community/blake3",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/blake3",
+      "description": "Pure-Lin BLAKE3 cryptographic hash, keyed hash, XOF, and key derivation library with @NoGC compression.",
+      "description_zh": "纯 Lin 实现的 BLAKE3 密码学哈希、带密钥哈希、XOF 与密钥派生库，热路径 @NoGC 零堆分配。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-28T04:19:53Z",
       "pure": true
     },
     {
