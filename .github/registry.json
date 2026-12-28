@@ -564,6 +564,10 @@
     "repository_id": 1508334398,
     "owner_id": 370594606
   },
+  "lin-community/smux": {
+    "repository_id": 1514586285,
+    "owner_id": 370594606
+  },
   "lin-community/socket-io": {
     "repository_id": 1508061194,
     "owner_id": 370594606
