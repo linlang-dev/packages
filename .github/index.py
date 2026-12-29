@@ -132,6 +132,13 @@ def metadata(source):
     return fields
 
 
+def validate_features(features, message="invalid features"):
+    require(isinstance(features, list) and all(
+        isinstance(f, str) and f and f == f.strip() and f.isprintable()
+        for f in features
+    ), message)
+
+
 def validate_deps(deps, versions, name, target=""):
     require(isinstance(deps, dict), "invalid dependencies")
     names = set()
@@ -141,18 +148,33 @@ def validate_deps(deps, versions, name, target=""):
         require(ALIAS.fullmatch(alias) and alias not in names and alias not in {"core", "std"},
                 "invalid or duplicate import name")
         names.add(alias)
+        optional = False
+        features = None
         if isinstance(spec, str):
             package, req = key, spec
         else:
-            require(isinstance(spec, dict) and set(spec) <= {"version", "pkg", "package"}
+            require(isinstance(spec, dict)
+                    and set(spec) <= {"version", "pkg", "package", "optional", "features", "default-features"}
                     and not ("pkg" in spec and "package" in spec), "use public index dependencies")
             package = spec.get("pkg", spec.get("package", key))
             req = spec.get("version")
+            if "optional" in spec:
+                require(type(spec["optional"]) is bool, "invalid optional flag")
+                optional = spec["optional"]
+            if "default-features" in spec:
+                require(type(spec["default-features"]) is bool, "invalid default-features flag")
+            if "features" in spec:
+                validate_features(spec["features"], "invalid dependency features")
+                features = list(spec["features"])
         require(isinstance(package, str) and package != name and package in versions and isinstance(req, str)
                 and any(matches(tag, req) for tag in versions[package]), "unresolved public dependency")
         entry = {"name": alias, "pkg": package, "req": req}
         if target:
             entry["target"] = target
+        if optional:
+            entry["optional"] = True
+        if features is not None:
+            entry["features"] = features
         records.append(entry)
     return records
 
@@ -313,7 +335,7 @@ def source(name):
 def validate_record_deps(name, deps):
     require(isinstance(deps, list), f"{name}: invalid deps")
     for item in deps:
-        require(isinstance(item, dict) and set(item) <= {"name", "pkg", "req", "target"}
+        require(isinstance(item, dict) and set(item) <= {"name", "pkg", "req", "target", "optional", "features"}
                 and {"name", "pkg", "req"} <= set(item), f"{name}: invalid dep entry")
         alias, pkg, req = item["name"], item["pkg"], item["req"]
         require(isinstance(alias, str) and ALIAS.fullmatch(alias) and alias not in {"core", "std"},
@@ -324,6 +346,10 @@ def validate_record_deps(name, deps):
         if "target" in item:
             tgt = item["target"]
             require(isinstance(tgt, str) and tgt and tgt.isprintable(), f"{name}: invalid dep target")
+        if "optional" in item:
+            require(type(item["optional"]) is bool, f"{name}: invalid dep optional flag")
+        if "features" in item:
+            validate_features(item["features"], f"{name}: invalid dep features")
 
 
 def validate_activity(row):
