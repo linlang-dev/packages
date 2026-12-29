@@ -1707,6 +1707,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/serial",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/serial",
+      "description": "Cross-OS serial/UART port adapter with SerialPort DIP trait, LoopbackSerialPort, NMEA 0183 and Modbus RTU framing helpers, and dynload 0.1.5 POSIX termios / Win32 bridge.",
+      "description_zh": "跨平台串口/UART 适配器：提供 SerialPort 依赖倒置抽象、LoopbackSerialPort 回环实现、NMEA 0183 与 Modbus RTU 帧处理辅助函数，以及基于 dynload 0.1.5 的 POSIX termios / Win32 动态桥。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:44:44Z"
+    },
+    {
       "name": "lin-community/smart-http",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/smart-http",
