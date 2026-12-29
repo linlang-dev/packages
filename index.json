@@ -210,12 +210,12 @@
     },
     {
       "name": "lin-community/ble",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/ble",
-      "description": "Cross-OS BLE GATT central and scanner adapter with 16/32/128-bit UUIDs, AD-structure parser, ScanFilter, connection state machine, BleAdapter DIP trait, MockBleAdapter, and dynload 0.1.5 native shim bridge.",
-      "description_zh": "跨平台 BLE GATT 中心设备与扫描适配器：支持 16/32/128 位 UUID、蓝牙 Core Spec AD 结构解析器、扫描过滤、连接状态机、BleAdapter 依赖倒置抽象、MockBleAdapter 与基于 dynload 0.1.5 的原生桥接。",
+      "description": "Cross-OS BLE GATT central and scanner adapter with 16/32/128-bit UUIDs, AD-structure parser, ScanFilter, connection state machine, BleAdapter DIP trait, MockBleAdapter, and dynload native shim bridge.",
+      "description_zh": "跨平台 BLE GATT 中心设备与扫描适配器：支持 16/32/128 位 UUID、蓝牙 Core Spec AD 结构解析器、扫描过滤、连接状态机、BleAdapter 依赖倒置抽象、MockBleAdapter 与基于 dynload 的原生桥接。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:39:06Z"
+      "indexed_at": "2026-12-29T15:39:20Z"
     },
     {
       "name": "lin-community/bridge-core",
@@ -721,12 +721,12 @@
     },
     {
       "name": "lin-community/gfx-ffi",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/gfx-ffi",
       "description": "Cross-platform dynamic core.ffi + std.ffi bindings for Vulkan 1.3 and OpenGL 3.3 Core / 4.6 with pure-Lin vertex layout, 4x4 matrix helpers, and managed GPU objects.",
       "description_zh": "基于 core.ffi + std.ffi 动态加载的跨平台 Vulkan 1.3 与 OpenGL 3.3 Core / 4.6 绑定库，内置纯 Lin 顶点布局、4x4 矩阵工具与高层 GPU 对象封装。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:12Z"
+      "indexed_at": "2026-12-29T15:39:54Z"
     },
     {
       "name": "lin-community/git",
@@ -740,12 +740,12 @@
     },
     {
       "name": "lin-community/glfw",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/glfw",
       "description": "GLFW 3.4 dynamic FFI bindings and idiomatic Lin wrappers for cross-platform windowing, input, clipboard, monitors, and high-resolution timing.",
       "description_zh": "基于 dynload 动态加载的 Lin 语言 GLFW 3.4 C API 绑定与惯用封装，覆盖窗口管理、输入回调、剪贴板、多显示器查询与高精度计时。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:14Z"
+      "indexed_at": "2026-12-29T15:39:57Z"
     },
     {
       "name": "lin-community/glob",
@@ -887,12 +887,12 @@
     },
     {
       "name": "lin-community/hvf",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/hvf",
-      "description": "macOS Hypervisor.framework backend implementing vmm.backend.HypervisorBackend via dynload 0.1.5 dynamic symbol resolution with zero hard-linked frameworks.",
-      "description_zh": "基于 dynload 0.1.5 动态符号解析实现 vmm.backend.HypervisorBackend 契约的 macOS Hypervisor.framework 虚拟化后端，无需静态硬链接系统框架。",
+      "description": "macOS Hypervisor.framework backend implementing vmm.backend.HypervisorBackend via dynload dynamic symbol resolution with zero hard-linked frameworks.",
+      "description_zh": "基于 dynload 动态符号解析实现 vmm.backend.HypervisorBackend 契约的 macOS Hypervisor.framework 虚拟化后端，无需静态硬链接系统框架。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:51:08Z"
+      "indexed_at": "2026-12-29T15:40:08Z"
     },
     {
       "name": "lin-community/i18n",
@@ -986,12 +986,12 @@
     },
     {
       "name": "lin-community/jpeg",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/jpeg",
       "description": "JPEG (libjpeg-turbo / TurboJPEG) FFI bindings and idiomatic image encoding/decoding wrapper for Lin via dynamic loading.",
       "description_zh": "基于 core.ffi / std.ffi 动态加载的 Lin 语言 JPEG (libjpeg-turbo / TurboJPEG) 绑定与惯用图像编解码封装库（含默认解码资源预算）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:33Z"
+      "indexed_at": "2026-12-29T15:40:16Z"
     },
     {
       "name": "lin-community/json-schema",
@@ -1055,12 +1055,12 @@
     },
     {
       "name": "lin-community/kvm",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/kvm",
-      "description": "Linux /dev/kvm ioctl hypervisor backend implementing vmm.backend.HypervisorBackend via dynload 0.1.5 with exact x86_64/aarch64 UAPI ioctl numbers and kvm_run ABI layouts.",
-      "description_zh": "基于 dynload 0.1.5 实现 vmm.backend.HypervisorBackend 契约的 Linux /dev/kvm ioctl 虚拟化后端，提供精确的 x86_64/aarch64 UAPI ioctl 编号与 kvm_run 内存布局。",
+      "description": "Linux /dev/kvm ioctl hypervisor backend implementing vmm.backend.HypervisorBackend via dynload with exact x86_64/aarch64 UAPI ioctl numbers and kvm_run ABI layouts.",
+      "description_zh": "基于 dynload 实现 vmm.backend.HypervisorBackend 契约的 Linux /dev/kvm ioctl 虚拟化后端，提供精确的 x86_64/aarch64 UAPI ioctl 编号与 kvm_run 内存布局。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:51:55Z"
+      "indexed_at": "2026-12-29T15:40:22Z"
     },
     {
       "name": "lin-community/ldap",
@@ -1156,12 +1156,12 @@
     },
     {
       "name": "lin-community/llama",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/llama",
       "description": "llama.cpp C API dynamic FFI bindings and idiomatic Lin wrappers for local LLM inference.",
       "description_zh": "基于 dynload 动态加载的 Lin 语言 llama.cpp C API 绑定与惯用封装，覆盖模型加载、上下文管理、分词器、采样器链与批处理解码推理。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:42Z"
+      "indexed_at": "2026-12-29T15:40:29Z"
     },
     {
       "name": "lin-community/llm",
@@ -1287,12 +1287,12 @@
     },
     {
       "name": "lin-community/miniaudio",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/miniaudio",
       "description": "miniaudio C API dynamic FFI bindings and idiomatic Lin wrappers for high-level audio engine/sound playback, spatialization, and low-level audio devices.",
       "description_zh": "基于 std.ffi 动态加载的 Lin 语言 miniaudio 绑定与惯用封装，覆盖高阶音频引擎/声音播放/空间化与低阶音频设备配置。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:53Z"
+      "indexed_at": "2026-12-29T15:40:39Z"
     },
     {
       "name": "lin-community/mmdb",
@@ -1456,12 +1456,12 @@
     },
     {
       "name": "lin-community/onnxruntime",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/onnxruntime",
       "description": "ONNX Runtime C API dynamic FFI bindings and idiomatic Lin wrappers for ML inference.",
       "description_zh": "基于 dynload 动态加载的 Lin 语言 ONNX Runtime C API 绑定与惯用封装，覆盖 OrtApi 获取、环境、会话、选项、张量与推理执行。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:07Z"
+      "indexed_at": "2026-12-29T15:40:51Z"
     },
     {
       "name": "lin-community/opcua",
@@ -1475,12 +1475,12 @@
     },
     {
       "name": "lin-community/openal",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/openal",
       "description": "OpenAL 1.1 (OpenAL Soft) dynamic FFI bindings and idiomatic 3D spatial audio wrappers for Lin.",
       "description_zh": "基于 core.ffi / std.ffi 动态加载的 Lin 语言 OpenAL 1.1（OpenAL Soft）绑定与惯用 3D 空间音频封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:09Z"
+      "indexed_at": "2026-12-29T15:40:54Z"
     },
     {
       "name": "lin-community/openapi",
@@ -1902,12 +1902,12 @@
     },
     {
       "name": "lin-community/sdl3",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/sdl3",
       "description": "SDL3 core C API dynamic FFI bindings and idiomatic Lin wrappers for windowing, events, 2D rendering, audio, and timers.",
       "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 SDL3 核心绑定与惯用封装，覆盖窗口、事件、2D 渲染、音频与定时器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:38Z"
+      "indexed_at": "2026-12-29T15:41:22Z"
     },
     {
       "name": "lin-community/search",
@@ -1931,12 +1931,12 @@
     },
     {
       "name": "lin-community/serial",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/serial",
-      "description": "Cross-OS serial/UART port adapter with SerialPort DIP trait, LoopbackSerialPort, NMEA 0183 and Modbus RTU framing helpers, and dynload 0.1.5 POSIX termios / Win32 bridge.",
-      "description_zh": "跨平台串口/UART 适配器：提供 SerialPort 依赖倒置抽象、LoopbackSerialPort 回环实现、NMEA 0183 与 Modbus RTU 帧处理辅助函数，以及基于 dynload 0.1.5 的 POSIX termios / Win32 动态桥。",
+      "description": "Cross-OS serial/UART port adapter with SerialPort DIP trait, LoopbackSerialPort, NMEA 0183 and Modbus RTU framing helpers, and dynload POSIX termios / Win32 bridge.",
+      "description_zh": "跨平台串口/UART 适配器：提供 SerialPort 依赖倒置抽象、LoopbackSerialPort 回环实现、NMEA 0183 与 Modbus RTU 帧处理辅助函数，以及基于 dynload 的 POSIX termios / Win32 动态桥。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:44:44Z"
+      "indexed_at": "2026-12-29T15:41:26Z"
     },
     {
       "name": "lin-community/service",
@@ -2441,12 +2441,12 @@
     },
     {
       "name": "lin-community/wgpu",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/wgpu",
       "description": "WebGPU (wgpu-native) C API dynamic FFI bindings and idiomatic Lin wrappers for GPU compute and rendering.",
       "description_zh": "基于 core.ffi 与 dynload 动态加载的 Lin 语言 WebGPU (wgpu-native) C API 绑定与惯用封装，覆盖实例、适配器、设备、队列、缓冲区、着色器模块与命令编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:10:13Z"
+      "indexed_at": "2026-12-29T15:41:59Z"
     },
     {
       "name": "lin-community/window",
