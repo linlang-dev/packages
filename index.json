@@ -494,12 +494,12 @@
     },
     {
       "name": "lin-community/dns",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/dns",
       "description": "Pure-Lin RFC 1035 DNS codec (Sans-IO) and client with UDP (EDNS0 + TC=1 TCP fallback), DNS-over-TLS (RFC 7858), and DNS-over-HTTPS (RFC 8484).",
       "description_zh": "纯 Lin 实现的 RFC 1035 DNS 报文编解码库（Sans-IO）及客户端，支持 UDP（EDNS0 与 TC=1 自动回退 TCP）、DoT（RFC 7858）与 DoH（RFC 8484）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:01:47Z",
+      "indexed_at": "2026-12-29T18:00:38Z",
       "pure": true
     },
     {
@@ -929,12 +929,12 @@
     },
     {
       "name": "lin-community/image",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/image",
       "description": "Pure-Lin PNG, JPEG (ITU-T T.81 / JFIF), and WebP Lossless (VP8L / RFC 9649) image codec and RGBA8 pixel buffer manipulation library.",
       "description_zh": "纯 Lin 实现的 PNG、JPEG (ITU-T T.81 / JFIF) 与无损 WebP (VP8L / RFC 9649) 图像编解码与 RGBA8 像素缓冲处理库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:20:05Z",
+      "indexed_at": "2026-12-29T18:01:09Z",
       "pure": true
     },
     {
