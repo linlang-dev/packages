@@ -1376,6 +1376,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/rtos",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/rtos",
+      "description": "Zero-GC deterministic pure-Lin RTOS kernel core with O(1) priority bitmap scheduler, priority inheritance mutexes, tickless delta timer wheel, bounded IPC primitives, and software watchdog.",
+      "description_zh": "零 GC 确定性纯 Lin 实时操作系统（RTOS）内核核心：O(1) 优先级位图调度器、优先级继承互斥锁、无滴答增量时间轮、有界静态 IPC 原语与软件看门狗。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:02:31Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/rudp",
       "vers": "0.1.7",
       "git": "https://github.com/lin-community/rudp",
