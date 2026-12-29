@@ -811,12 +811,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.8.1",
+      "vers": "0.8.2",
       "git": "https://github.com/lin-community/grove",
       "description": "Pure-Lin batteries-included standard extension kit (32 modules, 38 optional direct deps, zero FFI) with native Lin [features] for zero-dependency core builds, slim default, or opt-in net/tls-native/gm/quic/auth/ops/compress-extra/render.",
       "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（32 模块、38 可选直接依赖、零 FFI），支持原生 Lin [features] 零外部依赖核构建、轻量默认集，以及按需启用 net/tls-native/gm/quic/auth/ops/compress-extra/render。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:54:10Z",
+      "indexed_at": "2026-12-29T18:28:59Z",
       "pure": true
     },
     {
@@ -870,12 +870,12 @@
     },
     {
       "name": "lin-community/highlight",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/highlight",
       "description": "Zero-dependency pure-Lin single-pass lexical syntax highlighter for 10 languages with XSS-safe HTML (light/dark CSS themes) and 24-bit ANSI output.",
       "description_zh": "零依赖纯 Lin 单遍词法语法高亮库，支持 10 种语言、XSS 安全 HTML（亮/暗双主题 CSS）与 24-bit ANSI 终端输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:54:02Z",
+      "indexed_at": "2026-12-29T18:29:07Z",
       "pure": true
     },
     {
@@ -1038,12 +1038,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.3.3",
+      "vers": "0.3.4",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with TLS 1.3, SASL PLAIN/SCRAM, RecordBatch v2 gzip compression, multi-broker leader routing, and Consumer Group rebalance state machine.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 TLS 1.3、SASL PLAIN/SCRAM 认证、RecordBatch v2 gzip 压缩、多 Broker Leader 路由与消费者组再均衡状态机。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:02:41Z",
+      "indexed_at": "2026-12-29T18:29:26Z",
       "pure": true
     },
     {
