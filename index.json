@@ -48,12 +48,12 @@
     },
     {
       "name": "lin-community/amqp",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/amqp",
       "description": "Pure-Lin AMQP 0-9-1 (RabbitMQ) wire protocol codec and TCP client with field tables, basic properties, multi-frame bodies, publisher confirms, and consumers.",
       "description_zh": "纯 Lin 实现的 AMQP 0-9-1（RabbitMQ）线协议编解码器与 TCP 客户端，支持字段表、BasicProperties、多帧消息体、发布者确认与消费者。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:01:13Z",
+      "indexed_at": "2026-12-29T19:38:47Z",
       "pure": true
     },
     {
@@ -88,12 +88,12 @@
     },
     {
       "name": "lin-community/arbor",
-      "vers": "0.4.1",
+      "vers": "0.4.2",
       "git": "https://github.com/lin-community/arbor",
       "description": "Full-stack web framework rooted in Lin (companion to grove): Single-Port 4-in-1 (HTTP+WS+SSE+MCP), compile-time zero-reflection @Attribute + std.gen, std.hot Ed25519 signed live-reload, @Embed SPA & rolling migrations, vertical slices, and opt-in MLPS3/GM-TLCP/PQC compliance.",
       "description_zh": "根植 Lin 原生的全栈 Web 框架（与 grove 生态一脉相承）：内置单端口四合一（HTTP+WS+SSE+MCP）、编译期零反射 @Attribute + std.gen、std.hot Ed25519 签名热更新、@Embed 单二进制 SPA 与滚动迁移、纵向切片及可选三级等保/国密 TLCP/抗量子合规栈。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T16:19:36Z",
+      "indexed_at": "2026-12-29T19:38:51Z",
       "bins": [
         "arbor"
       ]
@@ -213,12 +213,12 @@
     },
     {
       "name": "lin-community/blake3",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/blake3",
       "description": "Pure-Lin BLAKE3 cryptographic hash, keyed hash, XOF, and key derivation library with @NoGC compression.",
       "description_zh": "纯 Lin 实现的 BLAKE3 密码学哈希、带密钥哈希、XOF 与密钥派生库，热路径 @NoGC 零堆分配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:12:38Z",
+      "indexed_at": "2026-12-29T19:38:59Z",
       "pure": true
     },
     {
@@ -312,12 +312,12 @@
     },
     {
       "name": "lin-community/chart",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/chart",
       "description": "Pure-Lin SVG and anti-aliased PNG charting library supporting Line, Bar, Area, Scatter, Pie, Nice-Number auto scales, and three editorial themes.",
       "description_zh": "纯 Lin 数据图表渲染库，支持矢量 SVG 与抗锯齿 PNG 双后端、折线/柱状/面积/散点/饼图、Nice-Number 自动刻度及三套现代主题。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:26:43Z",
+      "indexed_at": "2026-12-29T19:39:06Z",
       "pure": true
     },
     {
@@ -1008,12 +1008,12 @@
     },
     {
       "name": "lin-community/json-schema",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/json-schema",
       "description": "Pure-Lin JSON Schema Draft 2020-12 compiler and validator with a flat arena, precompiled regex patterns, and structured validation errors.",
       "description_zh": "纯 Lin JSON Schema Draft 2020-12 编译器与校验器，采用扁平 Arena、预编译正则与结构化校验错误报告。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:29:35Z",
+      "indexed_at": "2026-12-29T19:39:49Z",
       "pure": true
     },
     {
@@ -1197,12 +1197,12 @@
     },
     {
       "name": "lin-community/loom-ui",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/loom-ui",
       "description": "Pure-Lin zero-dependency responsive Web UI component library with Lin Cyan dual themes, zero-trust SSR escaping, and ops widgets.",
       "description_zh": "纯 Lin 零依赖响应式 Web UI 组件库，内置 Lin Cyan 亮/暗双主题 Token、零信任 SSR 转义与运维大盘组件。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:57:54Z",
+      "indexed_at": "2026-12-29T19:40:01Z",
       "pure": true
     },
     {
@@ -1280,12 +1280,12 @@
     },
     {
       "name": "lin-community/memcached",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/memcached",
       "description": "Zero-dependency pure-Lin Memcached client with Sans-IO ASCII text and binary (0x80/0x81) protocol codecs, strict key validation, and pre-allocation limits.",
       "description_zh": "零依赖纯 Lin Memcached 客户端：内置 Sans-IO 文本协议与二进制协议（0x80/0x81）编解码器、严格键校验与分配前硬预算限制。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:14:44Z",
+      "indexed_at": "2026-12-29T19:40:07Z",
       "pure": true
     },
     {
@@ -1319,22 +1319,22 @@
     },
     {
       "name": "lin-community/modbus",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/modbus",
       "description": "Zero-dependency pure-Lin Sans-IO Modbus RTU/TCP codec with @NoGC protocol core (CRC-16/MODBUS, FC01-FC06, FC15-FC16, exceptions 0x01..0x0B) and optional HAS_NET ModbusTcpClient.",
       "description_zh": "零依赖纯 Lin Sans-IO Modbus RTU/TCP 编解码库，核心 CRC-16/MODBUS 与 PDU 标注 @NoGC（支持 FC01-FC06、FC15-FC16 与异常码 0x01..0x0B），并提供可选 HAS_NET ModbusTcpClient。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:55Z",
+      "indexed_at": "2026-12-29T19:40:10Z",
       "pure": true
     },
     {
       "name": "lin-community/mongo",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/mongo",
       "description": "Pure-Lin MongoDB 8.0+ wire protocol driver with TLS 1.3, replica set topology discovery & primary failover, BSON codec, SCRAM-SHA-256 auth, connection pooling, CRUD, bulk writes, and snapshot transactions.",
       "description_zh": "纯 Lin 实现的 MongoDB 8.0+ 驱动，内置原生 TLS 1.3、副本集拓扑发现与主节点故障转移、BSON 编解码、SCRAM-SHA-256 认证、有界连接池、CRUD、跨集合批写与快照事务。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:14:53Z",
+      "indexed_at": "2026-12-29T19:40:12Z",
       "pure": true
     },
     {
@@ -1517,22 +1517,22 @@
     },
     {
       "name": "lin-community/orm",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/orm",
       "description": "Pure-Lin L2 compile-time ORM with db.ConnectionPool sessions, N+1-free HasMany/BelongsTo preloading, L2 schema migrator, QueryWrapper, sqlc templates, soft-delete, and optimistic locking.",
       "description_zh": "纯 Lin L2 编译期 ORM，支持 db.ConnectionPool 会话与事务、无 N+1 HasMany/BelongsTo 批量预加载、L2 Schema 迁移器、QueryWrapper、sqlc 模板、软删除与乐观锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:55:37Z",
+      "indexed_at": "2026-12-29T19:40:24Z",
       "pure": true
     },
     {
       "name": "lin-community/otel",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/otel",
       "description": "Pure-Lin OpenTelemetry SDK (W3C Trace Context, Tracing, Metrics) and OTLP/HTTP JSON v1.3 exporter.",
       "description_zh": "纯 Lin OpenTelemetry SDK（W3C Trace Context、链路追踪 Tracing、指标 Metrics）与 OTLP/HTTP JSON v1.3 导出器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:30:15Z",
+      "indexed_at": "2026-12-29T19:40:26Z",
       "pure": true
     },
     {
@@ -1556,12 +1556,12 @@
     },
     {
       "name": "lin-community/pdf",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/pdf",
       "description": "Pure-Lin PDF 1.4-2.0 parser, stream filter decoder (Flate/Predictor, ASCIIHex, ASCII85, LZW, RunLength, DCT), ToUnicode CMap CJK/Latin text and coordinate extractor, outlines, metadata, and basic AcroForm reader.",
       "description_zh": "纯 Lin 实现的 PDF 1.4–2.0 解析器，支持传统 XRef/交叉引用流/对象流与增量更新、6 类流滤镜（含 PNG/TIFF Predictor 与 JPEG）、ToUnicode CMap 中英文文本与坐标提取、书签、元数据与基础 AcroForm 读取。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:58:35Z",
+      "indexed_at": "2026-12-29T19:40:29Z",
       "pure": true
     },
     {
@@ -1576,12 +1576,12 @@
     },
     {
       "name": "lin-community/physics2d",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/physics2d",
       "description": "Pure-Lin deterministic 2D physics: fixed-step stepping, O(N) spatial hash broadphase, convex narrowphase, and a no-GC sequential impulse solver.",
       "description_zh": "纯 Lin 确定性 2D 物理库：固定步长推进、O(N) 空间哈希宽相、凸形状窄相与无 GC 顺序冲量求解器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:15Z",
+      "indexed_at": "2026-12-29T19:40:31Z",
       "pure": true
     },
     {
@@ -1676,12 +1676,12 @@
     },
     {
       "name": "lin-community/prometheus",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/prometheus",
       "description": "Zero-dependency Prometheus text exposition format metrics (Counter, Gauge, Histogram, Summary) and std.http exporter for Lin.",
       "description_zh": "零依赖 Prometheus 指标收集与文本导出库，支持 Counter、Gauge、Histogram、Summary、多维标签与 std.http 端点导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:30:28Z",
+      "indexed_at": "2026-12-29T19:40:38Z",
       "pure": true
     },
     {
@@ -1775,22 +1775,22 @@
     },
     {
       "name": "lin-community/regex",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/regex",
       "description": "Pure-Lin, zero-dependency, linear-time regular expression engine using Thompson NFA and PikeVM.",
       "description_zh": "基于 Thompson NFA 与 PikeVM 的纯 Lin 零依赖线性时间正则表达式引擎。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:15:58Z",
+      "indexed_at": "2026-12-29T19:40:45Z",
       "pure": true
     },
     {
       "name": "lin-community/render3d",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/render3d",
       "description": "Pure-Lin 3D scene graph, glTF skinning, BVH picking, 2x2-quad SIMD software rasterizer, and LWG3 WebGPU wire encoder.",
       "description_zh": "纯 Lin 3D 场景图、glTF 蒙皮、BVH 射线拾取、2x2 Quad SIMD 软件光栅化器与 LWG3 WebGPU 二进制命令流编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:28:26Z",
+      "indexed_at": "2026-12-29T19:40:47Z",
       "pure": true
     },
     {
@@ -2036,12 +2036,12 @@
     },
     {
       "name": "lin-community/sql-builder",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/sql-builder",
       "description": "Pure-Lin zero-dependency type-safe SQL query builder (SELECT/INSERT/UPDATE/DELETE/JOIN/subquery) and deterministic versioned migration planner for PostgreSQL, MySQL, and SQLite.",
       "description_zh": "纯 Lin 零依赖的类型安全 SQL 查询构建器（SELECT/INSERT/UPDATE/DELETE/JOIN/子查询）与确定性版本化迁移规划器，对齐 PostgreSQL、MySQL 与 SQLite 三种方言。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:56:33Z",
+      "indexed_at": "2026-12-29T19:41:03Z",
       "pure": true
     },
     {
@@ -2065,12 +2065,12 @@
     },
     {
       "name": "lin-community/ssh",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/ssh",
       "description": "Pure-Lin RFC 4251-4254 SSH-2 client with curve25519-sha256, AEAD transport, Fail-Closed known_hosts, multiplexed session channels, and SFTP v3",
       "description_zh": "纯 Lin RFC 4251-4254 SSH-2 客户端库，支持 curve25519-sha256、AEAD 加密传输、默认 Fail-Closed known_hosts、多路复用会话通道与 SFTP v3",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:04:23Z",
+      "indexed_at": "2026-12-29T19:41:06Z",
       "pure": true
     },
     {
@@ -2095,12 +2095,12 @@
     },
     {
       "name": "lin-community/svg",
-      "vers": "0.1.1",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/svg",
       "description": "Pure-Lin SVG 1.1/Tiny DOM parser & serializer (xml), strict XSS/SSRF sanitizer, full Path d command parser (M/L/H/V/C/S/Q/T/A/Z), 2D affine transforms, linear/radial gradients, and draw2d/image RGBA/PNG rasterizer.",
       "description_zh": "纯 Lin SVG 1.1/Tiny 解析与序列化库（复用 xml）：含严格 XSS/SSRF 净化器、完整 Path d 指令解析（M/L/H/V/C/S/Q/T/A/Z）、2D 仿射变换、线性/径向渐变以及 draw2d/image RGBA 与 PNG 光栅化。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:54:01Z",
+      "indexed_at": "2026-12-29T19:41:10Z",
       "pure": true
     },
     {
@@ -2287,12 +2287,12 @@
     },
     {
       "name": "lin-community/url",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/url",
       "description": "Pure-Lin RFC 3986 URL, query string, percent-encoding, and form-urlencoded parser and builder.",
       "description_zh": "纯 Lin 实现的 RFC 3986 URL、Query 参数、百分号编解码与表单解析库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:21:58Z",
+      "indexed_at": "2026-12-29T19:41:22Z",
       "pure": true
     },
     {
@@ -2395,12 +2395,12 @@
     },
     {
       "name": "lin-community/web-kit",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/web-kit",
       "description": "Pure-Lin zero-reflection, white-box scan-resistant enterprise application framework built on grove.web (successor to sprout).",
       "description_zh": "架在 grove.web 之上的纯 Lin 零反射、白盒抗扫描企业级应用骨架框架（sprout 更名继任包）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:57:10Z",
+      "indexed_at": "2026-12-29T19:41:30Z",
       "pure": true
     },
     {
@@ -2482,12 +2482,12 @@
     },
     {
       "name": "lin-community/xlsx",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/xlsx",
       "description": "Pure-Lin OOXML .xlsx reader and writer with sparse cell storage, sharedStrings deduplication, and bounded ZIP/XML parsing.",
       "description_zh": "纯 Lin 实现的 OOXML .xlsx 读写库，支持稀疏单元格存储、sharedStrings 去重与有界 ZIP/XML 安全解析。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:00:27Z",
+      "indexed_at": "2026-12-29T19:41:37Z",
       "pure": true
     },
     {
