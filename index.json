@@ -1736,12 +1736,12 @@
     },
     {
       "name": "lin-community/quic",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/quic",
       "description": "Pure-Lin RFC 9000/9001/9002 QUIC v1, RFC 9114 HTTP/3, and RFC 9204 QPACK transport engine with Sans-IO state machine, header protection, anti-amplification Retry, connection migration, and native UDP adapter.",
       "description_zh": "纯 Lin RFC 9000/9001/9002 QUIC v1、RFC 9114 HTTP/3 与 RFC 9204 QPACK 传输引擎，提供严格 Sans-IO 状态机、包号保护、防放大 Retry、连接迁移与原生 UDP 适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:55:58Z",
+      "indexed_at": "2026-12-29T18:35:58Z",
       "pure": true
     },
     {
