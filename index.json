@@ -416,6 +416,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/diagram",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/diagram",
+      "description": "Pure-Lin L2 diagram and DAG layout engine: Sugiyama layered layout (DFS cycle breaking, longest-path layering, barycenter crossing reduction), orthogonal obstacle-avoiding edge routing, interactive hit-testing, Flowchart/StateMachine/Architecture builders, DiagramExporter DIP, XSS-safe SVG exporter (svg + icons), and RGBA bitmap exporter (draw2d).",
+      "description_zh": "纯 Lin L2 图表与 DAG 自动布局引擎：Sugiyama 分层布局（DFS 破环、最长路径分层、重心法减少交叉）、正交避障连线路由、交互式拾取检测、流程图/状态机/架构图构建器、DiagramExporter 依赖倒置接口、XSS 安全 SVG 导出（svg + icons）与 RGBA 位图渲染（draw2d）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:57:55Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/dialogs",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/dialogs",
