@@ -15,12 +15,12 @@
     },
     {
       "name": "lin-community/acme",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/acme",
       "description": "Pure-Lin RFC 8555 ACME v2 client with Sans-IO state machine, EdDSA/ES256 JWS strict jwk/kid switching, pluggable HTTP-01/DNS-01 hooks, CSR finalization, certificate chain validation, and deterministic renewal checks.",
       "description_zh": "纯 Lin RFC 8555 ACME v2 客户端，提供 Sans-IO 状态机、EdDSA/ES256 JWS 严格 jwk/kid 切换、可插拔 HTTP-01/DNS-01 钩子、CSR 终结、证书链校验与确定性续期判断。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:00:58Z",
+      "indexed_at": "2026-12-29T14:01:10Z",
       "pure": true
     },
     {
@@ -35,12 +35,12 @@
     },
     {
       "name": "lin-community/amqp",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/amqp",
       "description": "Pure-Lin AMQP 0-9-1 (RabbitMQ) wire protocol codec and TCP client with field tables, basic properties, multi-frame bodies, publisher confirms, and consumers.",
       "description_zh": "纯 Lin 实现的 AMQP 0-9-1（RabbitMQ）线协议编解码器与 TCP 客户端，支持字段表、BasicProperties、多帧消息体、发布者确认与消费者。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:49:25Z",
+      "indexed_at": "2026-12-29T14:01:13Z",
       "pure": true
     },
     {
@@ -469,12 +469,12 @@
     },
     {
       "name": "lin-community/dns",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/dns",
       "description": "Pure-Lin RFC 1035 DNS codec (Sans-IO) and client with UDP (EDNS0 + TC=1 TCP fallback), DNS-over-TLS (RFC 7858), and DNS-over-HTTPS (RFC 8484).",
       "description_zh": "纯 Lin 实现的 RFC 1035 DNS 报文编解码库（Sans-IO）及客户端，支持 UDP（EDNS0 与 TC=1 自动回退 TCP）、DoT（RFC 7858）与 DoH（RFC 8484）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:56:26Z",
+      "indexed_at": "2026-12-29T14:01:47Z",
       "pure": true
     },
     {
@@ -884,12 +884,12 @@
     },
     {
       "name": "lin-community/i18n",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/i18n",
       "description": "Pure-Lin internationalization library with BCP-47 locale parsing & fallback chains, CLDR cardinal/ordinal plural rules, safe named interpolation, and TOML/JSON/KV/@Embed bundle loaders.",
       "description_zh": "纯 Lin 国际化（i18n）库：支持 BCP-47 语言标签解析与回退链、CLDR 基数/序数复数规则、安全命名插值与 TOML/JSON/KV/@Embed 资源包加载。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:12:57Z",
+      "indexed_at": "2026-12-29T14:02:27Z",
       "pure": true
     },
     {
@@ -1013,12 +1013,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with TLS 1.3, SASL PLAIN/SCRAM, RecordBatch v2 gzip compression, multi-broker leader routing, and Consumer Group rebalance state machine.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 TLS 1.3、SASL PLAIN/SCRAM 认证、RecordBatch v2 gzip 压缩、多 Broker Leader 路由与消费者组再均衡状态机。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:50:30Z",
+      "indexed_at": "2026-12-29T14:02:41Z",
       "pure": true
     },
     {
@@ -1324,12 +1324,12 @@
     },
     {
       "name": "lin-community/mqtt",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/mqtt",
       "description": "Pure-Lin MQTT 3.1.1 and MQTT 5.0 packet codec and TCP/TLS 1.3 client library built on std.net.",
       "description_zh": "基于 std.net 的纯 Lin MQTT 3.1.1 与 MQTT 5.0 协议编解码及 TCP/TLS 1.3 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:50:50Z",
+      "indexed_at": "2026-12-29T14:03:10Z",
       "pure": true
     },
     {
@@ -1364,12 +1364,12 @@
     },
     {
       "name": "lin-community/nats",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/nats",
       "description": "Pure-Lin NATS text protocol client library built on std.net with decoupled streaming codec and header support.",
       "description_zh": "基于 std.net 的纯 Lin NATS 文本协议客户端库，提供解耦的流式编解码器与消息头支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:50:54Z",
+      "indexed_at": "2026-12-29T14:03:16Z",
       "pure": true
     },
     {
@@ -1701,12 +1701,12 @@
     },
     {
       "name": "lin-community/queue",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/queue",
       "description": "Pure-Lin distributed background job queue with JobBroker DIP trait (Memory/Redis/SQL adapters), strict & weighted priority queues, delayed RunAt jobs, cron recurring scheduler, UniqueKey TTL deduplication, exponential backoff retry, DLQ, bounded worker pool, and Prometheus stats.",
       "description_zh": "纯 Lin 分布式后台任务队列：提供 JobBroker DIP 抽象（Memory/Redis/SQL 适配器）、严格与加权优先级调度、延迟任务、Cron 周期调度、UniqueKey TTL 去重锁、指数退避重试、死信队列（查看/重放/清空）、有界协程工作池与 Prometheus 指标导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:25:03Z",
+      "indexed_at": "2026-12-29T14:03:48Z",
       "pure": true
     },
     {
@@ -1971,12 +1971,12 @@
     },
     {
       "name": "lin-community/smtp",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/smtp",
       "description": "Pure-Lin SMTP client with Sans-IO protocol state machine, plaintext/SMTPS/STARTTLS transport over tls, PLAIN/LOGIN auth, and RFC 5322 MIME builder for text, HTML, and attachments.",
       "description_zh": "纯 Lin 实现的 SMTP 客户端：Sans-IO 协议状态机、基于 tls 的明文/SMTPS/STARTTLS 传输、PLAIN/LOGIN 认证，以及支持文本、HTML 与附件的 RFC 5322 MIME 构建器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:16:41Z",
+      "indexed_at": "2026-12-29T14:04:15Z",
       "pure": true
     },
     {
@@ -2040,12 +2040,12 @@
     },
     {
       "name": "lin-community/ssh",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/ssh",
       "description": "Pure-Lin RFC 4251-4254 SSH-2 client with curve25519-sha256, AEAD transport, Fail-Closed known_hosts, multiplexed session channels, and SFTP v3",
       "description_zh": "纯 Lin RFC 4251-4254 SSH-2 客户端库，支持 curve25519-sha256、AEAD 加密传输、默认 Fail-Closed known_hosts、多路复用会话通道与 SFTP v3",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:04:12Z",
+      "indexed_at": "2026-12-29T14:04:23Z",
       "pure": true
     },
     {
@@ -2390,12 +2390,12 @@
     },
     {
       "name": "lin-community/webhook",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/webhook",
       "description": "Pure-Lin Standard Webhooks / Svix compatible signing & verification and outbound webhook dispatcher with fail-closed SSRF protection, exponential backoff + jitter, circuit breaker, and DLQ callbacks.",
       "description_zh": "纯 Lin Standard Webhooks / Svix 兼容签名验签与出站分发库：支持多密钥轮换与重放窗口、基于 ip-trie + url 的 fail-closed SSRF 防线（含重定向重校验）、指数退避与抖动、熔断器及死信队列回调。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:19:40Z",
+      "indexed_at": "2026-12-29T14:04:58Z",
       "pure": true
     },
     {
