@@ -294,6 +294,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/config",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/config",
+      "description": "Pure-Lin layered configuration loader with defaults, TOML/YAML/JSON/.env files, env prefix mapping, dotted-path typed queries, secret redaction, and debounced atomic hot reload.",
+      "description_zh": "纯 Lin 分层配置加载器：支持默认值、TOML/YAML/JSON/.env 文件、环境变量前缀映射、点路径强类型查询、敏感字段脱敏与防抖原子热重载。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:11:42Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/create-lin",
       "vers": "0.3.5",
       "git": "https://github.com/lin-community/create-lin",
