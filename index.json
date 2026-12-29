@@ -1636,12 +1636,12 @@
     },
     {
       "name": "lin-community/postgres",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/postgres",
       "description": "Pure-Lin PostgreSQL v3.0 wire protocol client with SCRAM-SHA-256/MD5/cleartext auth, extended parameterized queries, prepared statements, transactions, connection pooling, and lin-community/db driver adapter.",
       "description_zh": "纯 Lin 实现的 PostgreSQL v3.0 线协议客户端，支持 SCRAM-SHA-256/MD5/明文认证、参数化扩展查询、预编译语句、事务、连接池与 lin-community/db 驱动适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:55:48Z",
+      "indexed_at": "2026-12-29T17:50:17Z",
       "pure": true
     },
     {
