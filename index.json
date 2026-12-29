@@ -475,6 +475,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/duckdb",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/duckdb",
+      "description": "DuckDB C API FFI bindings for Lin via dynload dynamic loading with prepared statements, appender batch inserts, transactions, and db.DbConn adapter.",
+      "description_zh": "基于 dynload 动态加载的 Lin 语言 DuckDB C API 绑定库，支持预处理语句、Appender 批量写入、事务与 db.DbConn 统一适配。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:47:15Z"
+    },
+    {
       "name": "lin-community/dynload",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/dynload",
