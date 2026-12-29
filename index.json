@@ -2502,12 +2502,12 @@
     },
     {
       "name": "lin-community/yaml",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/yaml",
       "description": "Pure-Lin YAML 1.2 Core Schema parser, multi-document loader, serializer, and std.json bridge.",
       "description_zh": "纯 Lin 实现的 YAML 1.2 解析器、多文档加载器、序列化器与 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:22:19Z",
+      "indexed_at": "2026-12-29T17:23:56Z",
       "pure": true
     },
     {
