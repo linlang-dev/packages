@@ -120,12 +120,12 @@
     },
     {
       "name": "lin-community/asn1",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/asn1",
       "description": "Pure-Lin, zero-dependency strict ASN.1 DER/PEM codec with Flat Arena TLV, OID registry (including SM2/SM3/ML-KEM/ML-DSA), and X.509 v3 / PKCS#10 CSR support.",
       "description_zh": "纯 Lin 零依赖严格 ASN.1 DER/PEM 编解码器，基于扁平 Arena TLV，内置常用 OID（含 SM2/SM3/ML-KEM/ML-DSA），支持 X.509 v3 证书摘要与 PKCS#10 CSR 构建。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:28:25Z",
+      "indexed_at": "2026-12-29T20:29:15Z",
       "pure": true
     },
     {
@@ -362,12 +362,12 @@
     },
     {
       "name": "lin-community/config",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/config",
       "description": "Pure-Lin layered configuration loader with defaults, TOML/YAML/JSON/.env files, env prefix mapping, dotted-path typed queries, secret redaction, and debounced atomic hot reload.",
       "description_zh": "纯 Lin 分层配置加载器：支持默认值、TOML/YAML/JSON/.env 文件、环境变量前缀映射、点路径强类型查询、敏感字段脱敏与防抖原子热重载。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:54:03Z",
+      "indexed_at": "2026-12-29T20:29:32Z",
       "pure": true
     },
     {
@@ -484,12 +484,12 @@
     },
     {
       "name": "lin-community/diff",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/diff",
       "description": "Pure-Lin Myers O(ND) linear-space diff with unified patch parse/apply and line/word/char comparison.",
       "description_zh": "纯 Lin 线性空间 Myers O(ND) 差异库，支持 Unified Diff 解析与应用、路径安全校验及行/词/字符级对比。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:37:52Z",
+      "indexed_at": "2026-12-29T20:29:40Z",
       "pure": true
     },
     {
@@ -762,12 +762,12 @@
     },
     {
       "name": "lin-community/glob",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/glob",
       "description": "Pure-Lin glob pattern matcher supporting *, **, ?, character classes, brace alternation, and filesystem matching.",
       "description_zh": "纯 Lin 实现的 Glob 通配符匹配库，支持 *、**、?、字符类、花括号分支与目录遍历匹配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:38:20Z",
+      "indexed_at": "2026-12-29T20:29:59Z",
       "pure": true
     },
     {
@@ -979,12 +979,12 @@
     },
     {
       "name": "lin-community/ip-trie",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/ip-trie",
       "description": "Pure-Lin dual-stack IPv4/IPv6 CIDR longest-prefix-match trie backed by a flat arena.",
       "description_zh": "基于扁平 Arena 的纯 Lin 双栈 IPv4/IPv6 CIDR 最长前缀匹配树。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:29:32Z",
+      "indexed_at": "2026-12-29T20:30:14Z",
       "pure": true
     },
     {
@@ -1656,12 +1656,12 @@
     },
     {
       "name": "lin-community/pqc",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/pqc",
       "description": "Pure-Lin Post-Quantum Cryptography: FIPS 202 (SHA-3, SHAKE), FIPS 203 (ML-KEM-512/768/1024), and FIPS 204 (ML-DSA-44/65/87).",
       "description_zh": "纯 Lin 实现的后量子密码库：FIPS 202（SHA-3、SHAKE）、FIPS 203（ML-KEM-512/768/1024）与 FIPS 204（ML-DSA-44/65/87）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:30:25Z",
+      "indexed_at": "2026-12-29T20:30:58Z",
       "pure": true
     },
     {
@@ -1885,12 +1885,12 @@
     },
     {
       "name": "lin-community/s3",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/s3",
       "description": "Pure-Lin S3-compatible object storage client with AWS Signature Version 4 signing, presigned URLs, and XML response parsing.",
       "description_zh": "纯 Lin 实现的 S3 兼容对象存储客户端，内置 AWS SigV4 签名、预签名 URL 与 XML 响应解析（支持 AWS S3、MinIO、Cloudflare R2、阿里云 OSS）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:56:16Z",
+      "indexed_at": "2026-12-29T20:31:13Z",
       "pure": true
     },
     {
@@ -1934,12 +1934,12 @@
     },
     {
       "name": "lin-community/semver",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/semver",
       "description": "Pure-Lin SemVer 2.0.0 parser, comparator, and version constraint matcher.",
       "description_zh": "纯 Lin SemVer 2.0.0 解析、比较与版本约束匹配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:39:55Z",
+      "indexed_at": "2026-12-29T20:31:18Z",
       "pure": true
     },
     {
@@ -1996,12 +1996,12 @@
     },
     {
       "name": "lin-community/smtp",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/smtp",
       "description": "Pure-Lin SMTP client with Sans-IO protocol state machine, plaintext/SMTPS/STARTTLS transport over tls, PLAIN/LOGIN auth, and RFC 5322 MIME builder for text, HTML, and attachments.",
       "description_zh": "纯 Lin 实现的 SMTP 客户端：Sans-IO 协议状态机、基于 tls 的明文/SMTPS/STARTTLS 传输、PLAIN/LOGIN 认证，以及支持文本、HTML 与附件的 RFC 5322 MIME 构建器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:04:15Z",
+      "indexed_at": "2026-12-29T20:31:23Z",
       "pure": true
     },
     {
@@ -2247,12 +2247,12 @@
     },
     {
       "name": "lin-community/tzdb",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/tzdb",
       "description": "Pure-Lin, zero-dependency IANA timezone database with embedded 100+ zones, RFC 8536 TZif v2/v3 parser, POSIX TZ rules, DST resolution, and human duration formatting.",
       "description_zh": "纯 Lin 零依赖 IANA 时区库，内置 100+ 常用时区、RFC 8536 TZif v2/v3 解析、POSIX TZ 规则、夏令时消歧与人类可读时长格式化。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:56:04Z",
+      "indexed_at": "2026-12-29T20:31:39Z",
       "pure": true
     },
     {
@@ -2297,12 +2297,12 @@
     },
     {
       "name": "lin-community/uuid",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/uuid",
       "description": "Pure-Lin RFC 9562 UUID v4 (random) and UUID v7 (time-ordered) generator and parser.",
       "description_zh": "纯 Lin RFC 9562 UUID v4/v7 生成与解析器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:22:01Z",
+      "indexed_at": "2026-12-29T20:31:44Z",
       "pure": true
     },
     {
