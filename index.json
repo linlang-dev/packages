@@ -154,6 +154,19 @@
       "pure": true
     },
     {
+      "name": "lin-community/bastion",
+      "vers": "0.3.1",
+      "git": "https://github.com/lin-community/bastion",
+      "description": "Pure-Lin dual-mode zero-trust bastion host (v0.3) powered by smart-http control-plane ingress (RFC 9112 smuggling defense, unlimited keep-alive, zeroized pooled RequestCtx, SwitchableProtocol WS-to-SSH upgrade), TLS 1.3 (+mTLS) & GM/T 0024 SM2 dual-cert TLCP, RFC 4253 SSH-2 server, WebAuthn Passkey + TOTP QR 2FA, zero-CDN svg/icons/chart console, tamper-evident report-backed Audit Compliance Exporter, and UU-Remote cross-platform control.",
+      "description_zh": "纯 Lin 双模零信任堡垒机（v0.3），集成 smart-http 高性能控制面接入（RFC 9112 请求走私防御、无上限 Keep-Alive、清零池化 RequestCtx、SwitchableProtocol WebSocket→SSH 热升级）、原生 TLS 1.3（含双向 mTLS）与国密 GM/T 0024 SM2 双证书 TLCP、RFC 4253 SSH-2 跳板服务端、WebAuthn Passkey 与 TOTP 二维码 2FA、零 CDN svg/icons/chart 控制台、基于 report 的防篡改审计合规报表导出及 UU 远程级跨端远控。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T12:08:49Z",
+      "bins": [
+        "bastion"
+      ],
+      "pure": true
+    },
+    {
       "name": "lin-community/bindgen",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/bindgen",
