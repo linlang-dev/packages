@@ -544,6 +544,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/fs-bare",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/fs-bare",
+      "description": "Zero-GC pure-Lin bare-metal COW block filesystem with dual-slot atomic superblocks, CRC32C integrity, bad-block skip list, and optional storage PageIo adapter.",
+      "description_zh": "零 GC 纯 Lin 裸机写时复制（COW）块文件系统：双槽位原子超级块、CRC32C 端到端校验、坏块跳过表与可选 storage PageIo 宿主适配。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:12:19Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/fsnotify",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/fsnotify",
