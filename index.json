@@ -890,6 +890,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/magic-mime",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/magic-mime",
+      "description": "Pure-Lin zero-dependency @NoGC file magic-byte type sniffer and anti-spoofing/anti-polyglot upload validator.",
+      "description_zh": "纯 Lin 零外部依赖 @NoGC 文件头魔数类型嗅探与防伪造/防多态上传校验库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T10:59:55Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/markdown",
       "vers": "0.1.7",
       "git": "https://github.com/lin-community/markdown",
