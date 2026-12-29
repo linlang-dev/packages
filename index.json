@@ -1410,6 +1410,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/queue",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/queue",
+      "description": "Pure-Lin distributed background job queue with JobBroker DIP trait (Memory/Redis/SQL adapters), strict & weighted priority queues, delayed RunAt jobs, cron recurring scheduler, UniqueKey TTL deduplication, exponential backoff retry, DLQ, bounded worker pool, and Prometheus stats.",
+      "description_zh": "纯 Lin 分布式后台任务队列：提供 JobBroker DIP 抽象（Memory/Redis/SQL 适配器）、严格与加权优先级调度、延迟任务、Cron 周期调度、UniqueKey TTL 去重锁、指数退避重试、死信队列（查看/重放/清空）、有界协程工作池与 Prometheus 指标导出。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:25:03Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/quic",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/quic",
