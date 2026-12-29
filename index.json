@@ -125,12 +125,12 @@
     },
     {
       "name": "lin-community/auth-extra",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/auth-extra",
       "description": "Pure-Lin RFC 4226/6238 HOTP/TOTP (Base32, otpauth:// URI, recovery codes) and legacy OpenBSD BCrypt ($2a$/$2b$/$2y$) migration helper.",
       "description_zh": "纯 Lin 实现的 RFC 4226/6238 HOTP/TOTP（含 Base32、otpauth:// URI、恢复码）与遗留 OpenBSD BCrypt（$2a$/$2b$/$2y$）迁移助手。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:28Z",
+      "indexed_at": "2026-12-29T13:45:29Z",
       "pure": true
     },
     {
@@ -257,22 +257,22 @@
     },
     {
       "name": "lin-community/captcha",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/captcha",
       "description": "Pure-Lin captcha library generating distorted alphanumeric text, arithmetic math, and slider puzzle cutout PNGs via draw2d/image, with stateless HMAC-SHA256 ChallengeTokens (ConstantTimeEq, TTL, slider tolerance) and bounded anti-replay ReplayCache.",
       "description_zh": "纯 Lin 验证码库，基于 draw2d 与 image 生成扭曲字符、算术数学题及滑块拼图缺口 PNG，提供基于 HMAC-SHA256（ConstantTimeEq、TTL 过期与滑块容差窗口）的无状态签名令牌与有界防重放 ReplayCache。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:23:44Z",
+      "indexed_at": "2026-12-29T13:45:42Z",
       "pure": true
     },
     {
       "name": "lin-community/cbor",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/cbor",
       "description": "Pure-Lin zero-dependency RFC 8949 CBOR codec with deterministic encoding, strict UTF-8 validation, and anti-bomb bounds.",
       "description_zh": "纯 Lin 零外部依赖 RFC 8949 CBOR 编解码库，支持确定性规范编码、严格 UTF-8 校验与防炸弹硬边界。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:57:37Z",
+      "indexed_at": "2026-12-29T13:45:45Z",
       "pure": true
     },
     {
@@ -380,22 +380,22 @@
     },
     {
       "name": "lin-community/crypto",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/crypto",
       "description": "Pure-Lin modern cryptography primitives: AES-128/192/256-GCM, ChaCha20-Poly1305, XChaCha20-Poly1305, X25519, Ed25519, SHA-256/384/512, HMAC, HKDF, and PBKDF2.",
       "description_zh": "纯 Lin 现代密码学原语库，涵盖 AES-128/192/256-GCM、ChaCha20-Poly1305、XChaCha20-Poly1305、X25519、Ed25519、SHA-256/384/512、HMAC、HKDF 与 PBKDF2。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T11:17:34Z",
+      "indexed_at": "2026-12-29T13:45:55Z",
       "pure": true
     },
     {
       "name": "lin-community/csv",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/csv",
       "description": "Pure-Lin RFC 4180 CSV/TSV library with configurable CsvDialect, typed header-aware Row helpers, and low-alloc streaming Reader/Writer.",
       "description_zh": "纯 Lin 实现的 RFC 4180 CSV/TSV 库，支持可配置 CsvDialect 方言、表头强类型 Row 与低分配流式 Reader/Writer。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:06Z",
+      "indexed_at": "2026-12-29T13:45:57Z",
       "pure": true
     },
     {
@@ -410,12 +410,12 @@
     },
     {
       "name": "lin-community/db",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/db",
       "description": "Pure-Lin unified database abstraction layer (database/sql / JDBC-lite) with DbConn, DbValue, Row, Tx, Savepoint, WithTx, MockDriver, and sql-builder integration.",
       "description_zh": "纯 Lin 统一数据库抽象层（对标 database/sql 与 JDBC-lite），提供 DbConn、DbValue、Row、Tx、Savepoint、WithTx、MockDriver 与 sql-builder 集成。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:07:53Z",
+      "indexed_at": "2026-12-29T13:46:01Z",
       "pure": true
     },
     {
@@ -855,12 +855,12 @@
     },
     {
       "name": "lin-community/hmac",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/hmac",
       "description": "Pure-Lin SHA-224/256/384/512, MD5, BLAKE2s, HMAC (RFC 2104/2202/4231), constant-time verification, and HKDF.",
       "description_zh": "纯 Lin 实现的 SHA-224/256/384/512、MD5、BLAKE2s、HMAC 消息认证码与 HKDF 密钥派生库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-28T04:23:31Z",
+      "indexed_at": "2026-12-29T13:46:38Z",
       "pure": true
     },
     {
@@ -1265,12 +1265,12 @@
     },
     {
       "name": "lin-community/migrate",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/migrate",
       "description": "Zero-dependency pure-Lin database rolling migration engine with native @Embed core.embed.Fs support, SHA-256 immutable checksums, advisory locking, dirty-state protection, and zero-downtime DDL rolling-safety linting.",
       "description_zh": "零外部依赖纯 Lin 数据库滚动迁移引擎，原生支持 @Embed core.embed.Fs、SHA-256 不可变校验和、多副本分布式迁移锁、脏状态自锁保护与零停机滚动发布 DDL 静态安检。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:00:37Z",
+      "indexed_at": "2026-12-29T13:47:11Z",
       "pure": true
     },
     {
@@ -1334,12 +1334,12 @@
     },
     {
       "name": "lin-community/msgpack",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/msgpack",
       "description": "Pure-Lin MessagePack and RFC 8949 CBOR binary serialization codecs with std.json interoperability.",
       "description_zh": "纯 Lin 实现的 MessagePack 与 RFC 8949 CBOR 二进制序列化编解码及 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:00Z",
+      "indexed_at": "2026-12-29T13:47:18Z",
       "pure": true
     },
     {
@@ -1414,12 +1414,12 @@
     },
     {
       "name": "lin-community/oauth2",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/oauth2",
       "description": "Pure-Lin Sans-IO OAuth 2.0 (RFC 6749 / RFC 7636 PKCE / RFC 8628) and OIDC Core 1.0 client with JWKS caching, ID token validation, and thin TLS 1.3 HTTPS transport.",
       "description_zh": "纯 Lin 实现的 Sans-IO OAuth 2.0（RFC 6749 / RFC 7636 PKCE / RFC 8628）与 OIDC Core 1.0 客户端，内置 JWKS 缓存、ID Token 全量校验与轻量 TLS 1.3 HTTPS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:28:02Z",
+      "indexed_at": "2026-12-29T13:47:26Z",
       "pure": true
     },
     {
@@ -1681,12 +1681,12 @@
     },
     {
       "name": "lin-community/protobuf",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/protobuf",
       "description": "Pure-Lin Protocol Buffers (proto2/proto3) binary wire codec, .proto schema parser, and std.gen source code generator.",
       "description_zh": "纯 Lin 实现的 Protocol Buffers（proto2/proto3）二进制线协议编解码器、.proto 模式解析器与 std.gen 代码生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:23Z",
+      "indexed_at": "2026-12-29T13:47:48Z",
       "pure": true
     },
     {
@@ -1820,12 +1820,12 @@
     },
     {
       "name": "lin-community/rsa",
-      "vers": "0.2.6",
+      "vers": "0.2.7",
       "git": "https://github.com/lin-community/rsa",
       "description": "Pure-Lin RSA-2048/3072/4096 (PKCS#1 v1.5, PSS, OAEP) and deterministic RFC 6979 ECDSA (P-256, P-384, secp256k1).",
       "description_zh": "纯 Lin RSA-2048/3072/4096（PKCS#1 v1.5、PSS、OAEP）与确定性 RFC 6979 ECDSA（P-256、P-384、secp256k1）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:58:54Z",
+      "indexed_at": "2026-12-29T13:48:01Z",
       "pure": true
     },
     {
@@ -2380,12 +2380,12 @@
     },
     {
       "name": "lin-community/webauthn",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/webauthn",
       "description": "Pure-Lin W3C WebAuthn Level 2/3 (Passkeys / FIDO2) server-side verification library supporting ES256, EdDSA, and RS256.",
       "description_zh": "纯 Lin 实现的 W3C WebAuthn Level 2/3（Passkeys / FIDO2）服务端验证库，支持 ES256、EdDSA 与 RS256。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:17:09Z",
+      "indexed_at": "2026-12-29T13:48:36Z",
       "pure": true
     },
     {
@@ -2467,12 +2467,12 @@
     },
     {
       "name": "lin-community/xml",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/xml",
       "description": "Pure-Lin, zero-dependency XML 1.0 pull parser, flat-arena DOM, and strict-escaping writer with DTD/ENTITY expansion disabled by default.",
       "description_zh": "纯 Lin 零依赖 XML 1.0 拉取式解析器、扁平 Arena DOM 与严格转义写入器，默认彻底禁用 DTD/ENTITY 展开。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:56:31Z",
+      "indexed_at": "2026-12-29T13:48:42Z",
       "pure": true
     },
     {
