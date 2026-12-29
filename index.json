@@ -1988,6 +1988,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/ua",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/ua",
+      "description": "Zero-ReDoS linear-time O(n) User-Agent parser identifying browsers, engines, OSes, device types, CLI HTTP clients, and bots with a hard MAX_UA_BYTES cap.",
+      "description_zh": "零 ReDoS、线性时间 O(n) 的纯 Lin User-Agent 解析库，识别浏览器、内核、操作系统、设备类型、命令行 HTTP 客户端与爬虫，并强制执行 MAX_UA_BYTES 输入上限。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:45:19Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/ulid",
       "vers": "0.2.1",
       "git": "https://github.com/lin-community/ulid",
