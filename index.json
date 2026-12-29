@@ -465,6 +465,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/erasure",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/erasure",
+      "description": "Pure-Lin zero-GC SIMD GF(2^8) Reed-Solomon erasure coding and packet-level FEC library.",
+      "description_zh": "纯 Lin 零 GC SIMD GF(2^8) Reed-Solomon 纠删码与低延迟包级前向纠错（FEC）单库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T10:58:13Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/etcd",
       "vers": "0.1.1",
       "git": "https://github.com/lin-community/etcd",
