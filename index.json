@@ -25,12 +25,12 @@
     },
     {
       "name": "lin-community/acorn",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/acorn",
       "description": "100% Pure-Lin modern 7z-class archiver, library, and CLI: ACRN v1 chunked/solid multi-codec (Zstd/LZ4/Brotli/Gzip/Store) container, hardware AES-256-GCM + Argon2id + BLAKE3 authenticated encryption, Reed-Solomon self-healing recovery records, multi-core fiber parallelism, and Zip/Tar compatibility.",
       "description_zh": "100% 纯 Lin 实现的现代 7z 级归档库与 CLI：ACRN v1 分块/固实多算法容器（Zstd/LZ4/Brotli/Gzip/Store）、硬件 AES-256-GCM + Argon2id + BLAKE3 认证加密、Reed-Solomon 自愈恢复记录、多核纤程并行与 Zip/Tar 兼容。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T16:12:18Z",
+      "indexed_at": "2026-12-29T20:55:46Z",
       "bins": [
         "acorn"
       ],
@@ -674,12 +674,12 @@
     },
     {
       "name": "lin-community/font",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/font",
       "description": "Pure-Lin TrueType (glyf/loca) font parser, glyph outline extractor, and anti-aliased software rasterizer.",
       "description_zh": "纯 Lin 实现的 TrueType (glyf/loca) 字体解析、字形轮廓提取与抗锯齿软件光栅化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:38Z",
+      "indexed_at": "2026-12-29T20:56:30Z",
       "pure": true
     },
     {
@@ -801,12 +801,12 @@
     },
     {
       "name": "lin-community/graphql",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/graphql",
       "description": "Zero-dependency pure-Lin Sans-IO GraphQL (October 2021) lexer, flat-arena parser, fragment-expanding DoS validator, and immutable schema executor.",
       "description_zh": "零依赖纯 Lin Sans-IO GraphQL（October 2021）词法器、扁平 Arena 解析器、片段展开防 DoS 校验器与不可变 Schema 执行器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:54:34Z",
+      "indexed_at": "2026-12-29T20:56:40Z",
       "pure": true
     },
     {
@@ -1507,12 +1507,12 @@
     },
     {
       "name": "lin-community/orderbook",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/orderbook",
       "description": "Pure-Lin deterministic integer-tick L2/L3 financial matching engine core with price-time priority, GTC/IOC/FOK/PostOnly, STP, O(1) cancel/modify, market impact VWAP analytics, and binary snapshot/event replay.",
       "description_zh": "纯 Lin 确定性整数 tick L2/L3 金融撮合引擎核心：价格-时间优先、GTC/IOC/FOK/PostOnly、防自成交（STP）、O(1) 撤单/改单、深度与 VWAP 冲击估算，以及二进制快照与事件日志确定性回放。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:47:56Z",
+      "indexed_at": "2026-12-29T20:57:28Z",
       "pure": true
     },
     {
@@ -1566,12 +1566,12 @@
     },
     {
       "name": "lin-community/pdf-gen",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/pdf-gen",
       "description": "Pure-Lin write-only PDF 1.4 document generator with FlateDecode, Standard-14 and TrueType Type0/CIDFontType2 CJK font embedding, auto-paginated tables, vector primitives, and RGB/RGBA image XObjects.",
       "description_zh": "纯 Lin 实现的只写 PDF 1.4 文档生成器，支持 FlateDecode 压缩、Standard-14 与 TrueType Type0/CIDFontType2 中文字体嵌入、自动分页表格、基础矢量图形与 RGB/RGBA 图像 XObject。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:16:18Z",
+      "indexed_at": "2026-12-29T20:57:34Z",
       "pure": true
     },
     {
@@ -1586,12 +1586,12 @@
     },
     {
       "name": "lin-community/physics3d",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/physics3d",
       "description": "Pure-Lin deterministic 3D rigid-body physics engine: dynamic SAH BVH broadphase, GJK+EPA convex narrowphase, 4-point manifold clipping, no-GC SoA sequential impulse solver, island sleeping, and spatial queries.",
       "description_zh": "纯 Lin 确定性 3D 刚体物理引擎：动态 SAH BVH 宽相、GJK+EPA 凸体窄相、4 点接触流形裁剪、无 GC SoA 顺序冲量求解器、睡眠岛与空间查询。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:16Z",
+      "indexed_at": "2026-12-29T20:57:36Z",
       "pure": true
     },
     {
@@ -1845,12 +1845,12 @@
     },
     {
       "name": "lin-community/rsa",
-      "vers": "0.2.7",
+      "vers": "0.2.8",
       "git": "https://github.com/lin-community/rsa",
       "description": "Pure-Lin RSA-2048/3072/4096 (PKCS#1 v1.5, PSS, OAEP) and deterministic RFC 6979 ECDSA (P-256, P-384, secp256k1).",
       "description_zh": "纯 Lin RSA-2048/3072/4096（PKCS#1 v1.5、PSS、OAEP）与确定性 RFC 6979 ECDSA（P-256、P-384、secp256k1）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:48:01Z",
+      "indexed_at": "2026-12-29T20:57:55Z",
       "pure": true
     },
     {
@@ -1905,12 +1905,12 @@
     },
     {
       "name": "lin-community/sanitize",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/sanitize",
       "description": "Pure-Lin whitelist HTML sanitizer with Strict, UGC, and RichText policies, custom PolicyBuilder, entity/control-char URL scheme defense, CSS subset filter, and nesting/size bomb caps.",
       "description_zh": "纯 Lin 实现的白名单 HTML 净化器，内置 Strict、UGC 与 RichText 策略、自定义 PolicyBuilder、实体与控制字符 URL 协议防护、安全 CSS 子集过滤以及嵌套深度与输入体积上限保护。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:39:51Z",
+      "indexed_at": "2026-12-29T20:58:01Z",
       "pure": true
     },
     {
@@ -2145,12 +2145,12 @@
     },
     {
       "name": "lin-community/text",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/text",
       "description": "Pure-Lin 2D text layout and skyline glyph atlas foundation (wrapping, alignment, rich spans, quad/UV render lists) built on the font package.",
       "description_zh": "纯 Lin 实现的 2D 文本布局与 Skyline 字形图集底座（自动换行、对齐、富文本 span、quad/UV 渲染列表），基于 font 包构建。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:54Z",
+      "indexed_at": "2026-12-29T20:58:18Z",
       "pure": true
     },
     {
@@ -2227,12 +2227,12 @@
     },
     {
       "name": "lin-community/tsdb-ring",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/tsdb-ring",
       "description": "Pure-Lin, zero-dependency, @NoGC fixed-capacity ring compression buffer for edge time-series using Gorilla XOR F64 and Delta-of-Delta timestamps.",
       "description_zh": "纯 Lin 零依赖 @NoGC 边缘时序定长环形压缩缓冲库（Gorilla XOR F64 + Delta-of-Delta 时间戳变长编码）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:55:59Z",
+      "indexed_at": "2026-12-29T20:58:25Z",
       "pure": true
     },
     {
@@ -2327,12 +2327,12 @@
     },
     {
       "name": "lin-community/vecmath",
-      "vers": "0.3.1",
+      "vers": "0.3.2",
       "git": "https://github.com/lin-community/vecmath",
       "description": "Pure-Lin 2D/3D/4D vectors, 3x3 and 4x4 transformation matrices, quaternions, and AABB geometry math.",
       "description_zh": "纯 Lin 实现的 2D/3D/4D 向量、3x3/4x4 变换矩阵、四元数与包围盒几何数学库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:56:17Z",
+      "indexed_at": "2026-12-29T20:58:33Z",
       "pure": true
     },
     {
