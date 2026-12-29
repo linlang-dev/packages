@@ -415,12 +415,12 @@
     },
     {
       "name": "lin-community/csv",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/csv",
       "description": "Pure-Lin RFC 4180 CSV/TSV library with configurable CsvDialect, typed header-aware Row helpers, and low-alloc streaming Reader/Writer.",
       "description_zh": "纯 Lin 实现的 RFC 4180 CSV/TSV 库，支持可配置 CsvDialect 方言、表头强类型 Row 与低分配流式 Reader/Writer。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:45:57Z",
+      "indexed_at": "2026-12-29T16:49:47Z",
       "pure": true
     },
     {
@@ -1146,12 +1146,12 @@
     },
     {
       "name": "lin-community/linalg",
-      "vers": "0.4.0",
+      "vers": "0.4.1",
       "git": "https://github.com/lin-community/linalg",
       "description": "Pure-Lin dense Vector, Matrix, and N-dimensional Tensor linear algebra library (LU, QR, Cholesky, linear solvers, and eigensolvers).",
       "description_zh": "纯 Lin 实现的稠密向量、矩阵与多维张量线性代数库，支持 LU/QR/Cholesky 分解、线性方程组求解、最小二乘与特征值计算。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T16:40:49Z",
+      "indexed_at": "2026-12-29T16:50:36Z",
       "pure": true
     },
     {
