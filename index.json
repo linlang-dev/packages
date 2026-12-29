@@ -35,12 +35,12 @@
     },
     {
       "name": "lin-community/amqp",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/amqp",
       "description": "Pure-Lin AMQP 0-9-1 (RabbitMQ) wire protocol codec and TCP client with field tables, basic properties, multi-frame bodies, publisher confirms, and consumers.",
       "description_zh": "纯 Lin 实现的 AMQP 0-9-1（RabbitMQ）线协议编解码器与 TCP 客户端，支持字段表、BasicProperties、多帧消息体、发布者确认与消费者。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:14:38Z",
+      "indexed_at": "2026-12-29T12:49:25Z",
       "pure": true
     },
     {
@@ -805,12 +805,12 @@
     },
     {
       "name": "lin-community/grpc",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/grpc",
       "description": "Pure-Lin RFC 9113 HTTP/2, RFC 7541 HPACK (with Huffman coding), and gRPC client/server over h2c or TLS 1.3 (ALPN h2).",
       "description_zh": "纯 Lin 实现的 RFC 9113 HTTP/2、RFC 7541 HPACK（含哈夫曼编解码）与 gRPC 客户端/服务端库（支持 h2c 与 ALPN h2 TLS 1.3）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:15:26Z",
+      "indexed_at": "2026-12-29T12:50:15Z",
       "pure": true
     },
     {
@@ -1013,12 +1013,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.3.1",
+      "vers": "0.3.2",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with TLS 1.3, SASL PLAIN/SCRAM, RecordBatch v2 gzip compression, multi-broker leader routing, and Consumer Group rebalance state machine.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 TLS 1.3、SASL PLAIN/SCRAM 认证、RecordBatch v2 gzip 压缩、多 Broker Leader 路由与消费者组再均衡状态机。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:15:46Z",
+      "indexed_at": "2026-12-29T12:50:30Z",
       "pure": true
     },
     {
@@ -1324,12 +1324,12 @@
     },
     {
       "name": "lin-community/mqtt",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/mqtt",
       "description": "Pure-Lin MQTT 3.1.1 and MQTT 5.0 packet codec and TCP/TLS 1.3 client library built on std.net.",
       "description_zh": "基于 std.net 的纯 Lin MQTT 3.1.1 与 MQTT 5.0 协议编解码及 TCP/TLS 1.3 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:16:03Z",
+      "indexed_at": "2026-12-29T12:50:50Z",
       "pure": true
     },
     {
@@ -1344,12 +1344,12 @@
     },
     {
       "name": "lin-community/mysql",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/mysql",
       "description": "Pure-Lin MySQL wire protocol client with TLS 1.3 (CLIENT_SSL), mysql_native_password, caching_sha2_password (fast-auth + RSA-OAEP full-auth), prepared statements, transactions, connection pooling, and lin-community/db driver adapter.",
       "description_zh": "纯 Lin 实现的 MySQL 客户端协议库，支持 TLS 1.3（CLIENT_SSL）、mysql_native_password、caching_sha2_password（快速认证与纯 Lin RSA-OAEP 完整认证）、二进制预处理语句、事务、连接池与 lin-community/db 驱动适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:16:05Z",
+      "indexed_at": "2026-12-29T12:50:52Z",
       "pure": true
     },
     {
@@ -1364,12 +1364,12 @@
     },
     {
       "name": "lin-community/nats",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/nats",
       "description": "Pure-Lin NATS text protocol client library built on std.net with decoupled streaming codec and header support.",
       "description_zh": "基于 std.net 的纯 Lin NATS 文本协议客户端库，提供解耦的流式编解码器与消息头支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:16:08Z",
+      "indexed_at": "2026-12-29T12:50:54Z",
       "pure": true
     },
     {
@@ -1611,12 +1611,12 @@
     },
     {
       "name": "lin-community/postgres",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/postgres",
       "description": "Pure-Lin PostgreSQL v3.0 wire protocol client with SCRAM-SHA-256/MD5/cleartext auth, extended parameterized queries, prepared statements, transactions, connection pooling, and lin-community/db driver adapter.",
       "description_zh": "纯 Lin 实现的 PostgreSQL v3.0 线协议客户端，支持 SCRAM-SHA-256/MD5/明文认证、参数化扩展查询、预编译语句、事务、连接池与 lin-community/db 驱动适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:16:22Z",
+      "indexed_at": "2026-12-29T12:51:11Z",
       "pure": true
     },
     {
@@ -1740,12 +1740,12 @@
     },
     {
       "name": "lin-community/redis",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/redis",
       "description": "Pure-Lin RESP2/RESP3 Redis client library built on std.net with streaming codec, command wrappers, and bounded connection pooling.",
       "description_zh": "基于 std.net 的纯 Lin RESP2/RESP3 Redis 客户端库，支持流式编解码、常用命令封装与有界连接池。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:16:29Z",
+      "indexed_at": "2026-12-29T12:51:21Z",
       "pure": true
     },
     {
