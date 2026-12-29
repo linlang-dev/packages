@@ -739,6 +739,10 @@
     "description_zh": "生成和解析 UUID，支持随机的 v4 和按时间排序的 v7，遵循 RFC 9562。",
     "license": "Apache-2.0"
   },
+  "lin-community/validator": {
+    "repository_id": 1516482957,
+    "owner_id": 370594606
+  },
   "lin-community/vec-index": {
     "repository_id": 1508232295,
     "owner_id": 370594606
