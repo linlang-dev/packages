@@ -2100,6 +2100,18 @@
       "pure": true
     },
     {
+      "name": "lin-community/tram",
+      "vers": "0.3.0",
+      "git": "https://github.com/lin-community/tram",
+      "description": "AI-native, stateless-first full-stack web framework for Lin with vertical slices, @Embed rolling migrations, tri-mode UI, and opt-in MLPS3/GM-TLCP/PQC compliance.",
+      "description_zh": "面向 Lin 的 AI-Native 无状态全栈 Web 框架，内置纵向切片、@Embed 滚动迁移、三态前端与可选三级等保/国密 TLCP/抗量子合规栈。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T12:07:01Z",
+      "bins": [
+        "tram"
+      ]
+    },
+    {
       "name": "lin-community/tsdb-ring",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/tsdb-ring",
