@@ -68,12 +68,12 @@
     },
     {
       "name": "lin-community/anim",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/anim",
       "description": "Zero-dependency, pure-Lin, deterministic @NoGC Robert Penner easing functions, tweens, keyframe tracks, and event timelines.",
       "description_zh": "零依赖、纯 Lin、确定性的 @NoGC Robert Penner 缓动函数、补间动画、关键帧轨道与事件时间线库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:19:00Z",
+      "indexed_at": "2026-12-29T22:23:37Z",
       "pure": true
     },
     {
@@ -342,12 +342,12 @@
     },
     {
       "name": "lin-community/cmdkit",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/cmdkit",
       "description": "Pure-Lin safe local command execution, port probing, listening-table parsing, and cross-platform service control toolkit.",
       "description_zh": "纯 Lin 安全本机命令执行、端口探测、监听表解析与跨平台服务控制工具箱。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:54:00Z",
+      "indexed_at": "2026-12-29T22:23:55Z",
       "pure": true
     },
     {
@@ -504,12 +504,12 @@
     },
     {
       "name": "lin-community/docx",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/docx",
       "description": "Pure-Lin OOXML .docx (WordprocessingML) builder and reader reusing zip, xml, image, chart, and bytes, with styled runs, headings, lists, tables, DrawingML images/charts, headers/footers, hyperlinks, metadata, and zip-slip/XXE guards.",
       "description_zh": "纯 Lin 实现的 OOXML .docx (WordprocessingML) 读写库，复用 zip、xml、image、chart 与 bytes，支持富文本样式、H1-H6 标题、列表、表格（含合并单元格）、DrawingML 图片/图表、页眉页脚、超链接、元数据及 zip-slip/XXE 防护。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:51:55Z",
+      "indexed_at": "2026-12-29T22:24:05Z",
       "pure": true
     },
     {
@@ -939,12 +939,12 @@
     },
     {
       "name": "lin-community/imap",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/imap",
       "description": "Pure-Lin IMAP4rev1/rev2 client (RFC 3501/9051) with Sans-IO Flat Arena response/literal parser and verified TLS 1.3 IMAPS/STARTTLS transport over tls.",
       "description_zh": "纯 Lin 实现的 IMAP4rev1/rev2 客户端（RFC 3501/9051）：Sans-IO 扁平 Arena 响应与字面量解析器，以及基于 tls 的已校验 TLS 1.3 IMAPS/STARTTLS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:20:07Z",
+      "indexed_at": "2026-12-29T22:24:32Z",
       "pure": true
     },
     {
@@ -1309,12 +1309,12 @@
     },
     {
       "name": "lin-community/mmdb",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/mmdb",
       "description": "Pure-Lin MaxMind DB (.mmdb) GeoIP reader supporting 24/28/32-bit records, IPv4-in-IPv6 lookup, and bounded pointer decoding.",
       "description_zh": "纯 Lin MaxMind DB (.mmdb) GeoIP 解析器，支持 24/28/32 位记录、IPv6 树内 IPv4 查询及带防环/深度限制的指针解码。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:08:43Z",
+      "indexed_at": "2026-12-29T22:24:55Z",
       "pure": true
     },
     {
@@ -1626,12 +1626,12 @@
     },
     {
       "name": "lin-community/pointcloud",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/pointcloud",
       "description": "Pure-Lin 3D point cloud processing library with KD-Tree/Octree spatial indexing, voxel downsampling, SOR, Jacobi normal estimation, RANSAC plane fitting, and PLY/PCD/LAS codecs.",
       "description_zh": "纯 Lin 3D 点云处理库，内置 KD-Tree/Octree 空间索引、体素降采样、统计离群点去除、Jacobi 法线估计、RANSAC 平面拟合及 PLY/PCD/LAS 编解码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:15:34Z",
+      "indexed_at": "2026-12-29T22:25:16Z",
       "pure": true
     },
     {
@@ -1646,12 +1646,12 @@
     },
     {
       "name": "lin-community/pptx",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/pptx",
       "description": "Pure-Lin OOXML .pptx (PresentationML) builder and reader reusing zip, xml, image, chart, and bytes, with 16:9/4:3 slides, masters/layouts, styled text boxes, shapes, tables, embedded images/charts, speaker notes, metadata, and zip-slip/XXE guards.",
       "description_zh": "纯 Lin 实现的 OOXML .pptx (PresentationML) 读写库，复用 zip、xml、image、chart 与 bytes，支持 16:9/4:3 幻灯片、母版与版式、富文本文本框、形状、表格、嵌入图片/图表、演讲者备注、元数据及 zip-slip/XXE 防护。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:53:26Z",
+      "indexed_at": "2026-12-29T22:25:18Z",
       "pure": true
     },
     {
@@ -1726,12 +1726,12 @@
     },
     {
       "name": "lin-community/queue",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/queue",
       "description": "Pure-Lin distributed background job queue with JobBroker DIP trait (Memory/Redis/SQL adapters), strict & weighted priority queues, delayed RunAt jobs, cron recurring scheduler, UniqueKey TTL deduplication, exponential backoff retry, DLQ, bounded worker pool, and Prometheus stats.",
       "description_zh": "纯 Lin 分布式后台任务队列：提供 JobBroker DIP 抽象（Memory/Redis/SQL 适配器）、严格与加权优先级调度、延迟任务、Cron 周期调度、UniqueKey TTL 去重锁、指数退避重试、死信队列（查看/重放/清空）、有界协程工作池与 Prometheus 指标导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:03:48Z",
+      "indexed_at": "2026-12-29T22:25:24Z",
       "pure": true
     },
     {
@@ -2175,12 +2175,12 @@
     },
     {
       "name": "lin-community/tilemap",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/tilemap",
       "description": "Pure-Lin, zero-dependency, renderer-agnostic orthogonal Tiled JSON tilemap parser, collision/object query engine, and viewport culler.",
       "description_zh": "纯 Lin 零依赖、与渲染器无关的正交 Tiled JSON 瓦片地图解析、碰撞/对象查询与视口裁剪库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:16:58Z",
+      "indexed_at": "2026-12-29T22:25:51Z",
       "pure": true
     },
     {
@@ -2257,12 +2257,12 @@
     },
     {
       "name": "lin-community/ua",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/ua",
       "description": "Zero-ReDoS linear-time O(n) User-Agent parser identifying browsers, engines, OSes, device types, CLI HTTP clients, and bots with a hard MAX_UA_BYTES cap.",
       "description_zh": "零 ReDoS、线性时间 O(n) 的纯 Lin User-Agent 解析库，识别浏览器、内核、操作系统、设备类型、命令行 HTTP 客户端与爬虫，并强制执行 MAX_UA_BYTES 输入上限。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:54:13Z",
+      "indexed_at": "2026-12-29T22:25:57Z",
       "pure": true
     },
     {
