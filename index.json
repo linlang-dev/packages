@@ -1195,6 +1195,19 @@
       "pure": true
     },
     {
+      "name": "lin-community/media-hub",
+      "vers": "0.3.1",
+      "git": "https://github.com/lin-community/media-hub",
+      "description": "Pure-Lin live streaming & IoT hub (v0.3) powered by gb28181 (SIP/SM3/MANSCDP/MPEG-PS), webrtc (WHIP/WHEP ICE/DTLS/SRTP/SFU), playable HLS MPEG-TS (.ts), UDP RTP/RTCP, embedded smart-mqtt broker, HTTPS/RTMPS TLS 1.3 (+mTLS), RTMP/RTSP/HTTP-FLV/LL-HLS, FEC co-hosting, Modbus/TSDB, and zero-CDN svg/icons/chart/loom-ui Studio Console.",
+      "description_zh": "纯 Lin 音视频与工业物联网融合中枢（v0.3），深度集成 gb28181（SIP/国密 SM3/MANSCDP/MPEG-PS）、webrtc（WHIP/WHEP ICE/DTLS/SRTP/SFU）、可播 HLS MPEG-TS (.ts)、UDP RTP/RTCP、内嵌 smart-mqtt Broker、HTTPS/RTMPS TLS 1.3（含 mTLS）、RTMP/RTSP/HTTP-FLV/LL-HLS、FEC 连麦、Modbus/TSDB 与零 CDN svg/icons/chart/loom-ui 管理控制台。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T12:07:49Z",
+      "bins": [
+        "media-hub"
+      ],
+      "pure": true
+    },
+    {
       "name": "lin-community/memcached",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/memcached",
