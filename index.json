@@ -1668,6 +1668,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/sanitize",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/sanitize",
+      "description": "Pure-Lin whitelist HTML sanitizer with Strict, UGC, and RichText policies, custom PolicyBuilder, entity/control-char URL scheme defense, CSS subset filter, and nesting/size bomb caps.",
+      "description_zh": "纯 Lin 实现的白名单 HTML 净化器，内置 Strict、UGC 与 RichText 策略、自定义 PolicyBuilder、实体与控制字符 URL 协议防护、安全 CSS 子集过滤以及嵌套深度与输入体积上限保护。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:44:05Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/sdl3",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/sdl3",
