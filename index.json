@@ -1915,6 +1915,16 @@
       "indexed_at": "2026-12-29T11:10:10Z"
     },
     {
+      "name": "lin-community/webrtc",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/webrtc",
+      "description": "Pure-Lin WebRTC WHIP/WHEP & SFU core: STUN/ICE-Lite, SDP, DTLS 1.2/1.3, SRTP/SRTCP (AES-GCM & AES-CM-HMAC-SHA1-80), RTCP NACK/PLI/FIR, and RS-FEC.",
+      "description_zh": "纯 Lin WebRTC WHIP/WHEP 与 SFU 核心协议库：STUN/ICE-Lite、SDP 协商、DTLS 1.2/1.3、SRTP/SRTCP（AES-GCM 与 AES-CM-HMAC-SHA1-80）、RTCP NACK/PLI/FIR 及 RS-FEC 抗丢包恢复。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:20:17Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/webui",
       "vers": "0.2.0",
       "git": "https://github.com/lin-community/webui",
