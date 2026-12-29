@@ -602,12 +602,12 @@
     },
     {
       "name": "lin-community/erasure",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/erasure",
       "description": "Pure-Lin zero-GC SIMD GF(2^8) Reed-Solomon erasure coding and packet-level FEC library.",
       "description_zh": "纯 Lin 零 GC SIMD GF(2^8) Reed-Solomon 纠删码与低延迟包级前向纠错（FEC）单库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:19:56Z",
+      "indexed_at": "2026-12-29T14:56:48Z",
       "pure": true
     },
     {
@@ -1175,21 +1175,21 @@
     },
     {
       "name": "lin-community/loom",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/loom",
       "description": "Zero-VDOM fine-grained reactive web UI framework for Lin, inspired by Vue 3 Vapor Mode.",
       "description_zh": "面向 Lin 的零 VDOM 细粒度响应式 Web UI 框架，灵感源自 Vue 3 Vapor Mode。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:44Z"
+      "indexed_at": "2026-12-29T14:57:51Z"
     },
     {
       "name": "lin-community/loom-ui",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/loom-ui",
       "description": "Pure-Lin zero-dependency responsive Web UI component library with Lin Cyan dual themes, zero-trust SSR escaping, and ops widgets.",
       "description_zh": "纯 Lin 零依赖响应式 Web UI 组件库，内置 Lin Cyan 亮/暗双主题 Token、零信任 SSR 转义与运维大盘组件。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:59:22Z",
+      "indexed_at": "2026-12-29T14:57:54Z",
       "pure": true
     },
     {
@@ -1543,12 +1543,12 @@
     },
     {
       "name": "lin-community/pdf",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/pdf",
       "description": "Pure-Lin PDF 1.4-2.0 parser, stream filter decoder (Flate/Predictor, ASCIIHex, ASCII85, LZW, RunLength, DCT), ToUnicode CMap CJK/Latin text and coordinate extractor, outlines, metadata, and basic AcroForm reader.",
       "description_zh": "纯 Lin 实现的 PDF 1.4–2.0 解析器，支持传统 XRef/交叉引用流/对象流与增量更新、6 类流滤镜（含 PNG/TIFF Predictor 与 JPEG）、ToUnicode CMap 中英文文本与坐标提取、书签、元数据与基础 AcroForm 读取。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:28:10Z",
+      "indexed_at": "2026-12-29T14:58:35Z",
       "pure": true
     },
     {
@@ -1673,12 +1673,12 @@
     },
     {
       "name": "lin-community/prompt",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/prompt",
       "description": "Pure-Lin interactive CLI prompts and TUI components (Input, Password, Confirm, Select, MultiSelect, FuzzySelect) with VT100/ANSI key decoding and headless testing.",
       "description_zh": "纯 Lin 交互式命令行提示与 TUI 组件库（Input、Password、Confirm、Select、MultiSelect、FuzzySelect），内置 VT100/ANSI 按键解码与无头测试支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:55:12Z",
+      "indexed_at": "2026-12-29T14:58:51Z",
       "pure": true
     },
     {
@@ -1782,12 +1782,12 @@
     },
     {
       "name": "lin-community/repl",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/repl",
       "description": "Pure-Lin dual-mode embeddable REPL: persistent expr evaluation with multi-line balancing, meta commands, history search, and isolated :lin snippet execution.",
       "description_zh": "纯 Lin 双模式可嵌入 REPL：支持持久化 expr 求值、多行括号/引号配平、元命令、历史检索与隔离临时模块 :lin 增量代码片执行。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:42:38Z",
+      "indexed_at": "2026-12-29T14:59:05Z",
       "pure": true
     },
     {
@@ -2102,12 +2102,12 @@
     },
     {
       "name": "lin-community/table",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/table",
       "description": "Zero-dependency terminal table formatter with ANSI-aware CJK visual width alignment and multiple border styles.",
       "description_zh": "零依赖终端表格与列对齐排版库，支持 ANSI 颜色序列、中日韩宽字符对齐与多种边框样式。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:55:47Z",
+      "indexed_at": "2026-12-29T14:59:41Z",
       "pure": true
     },
     {
@@ -2142,12 +2142,12 @@
     },
     {
       "name": "lin-community/text-rope",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/text-rope",
       "description": "Pure-Lin zero-dependency balanced AVL piece-tree rope for large-document editing, UTF-8 safe boundaries, line indexing, cross-piece KMP search, and bounded undo/redo.",
       "description_zh": "纯 Lin 零依赖平衡 AVL Piece-Tree 大文本编辑核，支持 UTF-8 字符边界安全、O(log P) 行号映射、跨片段 KMP 检索与有界 Undo/Redo。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:05:27Z",
+      "indexed_at": "2026-12-29T14:59:47Z",
       "pure": true
     },
     {
@@ -2224,12 +2224,12 @@
     },
     {
       "name": "lin-community/tui",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/tui",
       "description": "Zero-dependency pure-Lin fullscreen terminal UI framework with double-buffered ANSI diff rendering, Sans-IO VT100/CSI/SGR-mouse input decoding, Elm-style state flow, and built-in widgets.",
       "description_zh": "零依赖纯 Lin 全屏终端 UI 框架，提供双缓冲 ANSI 差分渲染、Sans-IO VT100/CSI/SGR 鼠标解码、Elm 单向数据流与开箱即用组件库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:56:01Z",
+      "indexed_at": "2026-12-29T14:59:58Z",
       "pure": true
     },
     {
@@ -2469,12 +2469,12 @@
     },
     {
       "name": "lin-community/xlsx",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/xlsx",
       "description": "Pure-Lin OOXML .xlsx reader and writer with sparse cell storage, sharedStrings deduplication, and bounded ZIP/XML parsing.",
       "description_zh": "纯 Lin 实现的 OOXML .xlsx 读写库，支持稀疏单元格存储、sharedStrings 去重与有界 ZIP/XML 安全解析。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:17:15Z",
+      "indexed_at": "2026-12-29T15:00:27Z",
       "pure": true
     },
     {
