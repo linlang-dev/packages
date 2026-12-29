@@ -1600,6 +1600,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/pointcloud",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/pointcloud",
+      "description": "Pure-Lin 3D point cloud processing library with KD-Tree/Octree spatial indexing, voxel downsampling, SOR, Jacobi normal estimation, RANSAC plane fitting, and PLY/PCD/LAS codecs.",
+      "description_zh": "纯 Lin 3D 点云处理库，内置 KD-Tree/Octree 空间索引、体素降采样、统计离群点去除、Jacobi 法线估计、RANSAC 平面拟合及 PLY/PCD/LAS 编解码器。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T12:48:41Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/postgres",
       "vers": "0.3.0",
       "git": "https://github.com/lin-community/postgres",
