@@ -990,6 +990,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/lin-os",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/lin-os",
+      "description": "Pure-Lin zero-GC microkernel OS and unikernel skeleton with layered acyclic DAG architecture, UEFI/x86_64/AArch64/RISC-V boot & trap descriptors, 4-level/Sv39 MMU page tables, VFS mounting fs-bare, net-bare networking, rtos scheduling, syscalls, and interactive shell.",
+      "description_zh": "纯 Lin 零 GC 微内核操作系统与 Unikernel 骨架，采用严格分层无环 DAG 架构，包含 UEFI/x86_64/AArch64/RISC-V 引导与陷阱抽象、4 级/Sv39 虚拟页表映射、挂载 fs-bare 的 VFS、net-bare 协议栈、rtos 调度器、系统调用分发与交互式 Shell。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:48:33Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/linalg",
       "vers": "0.3.1",
       "git": "https://github.com/lin-community/linalg",
