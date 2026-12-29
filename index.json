@@ -323,6 +323,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/crdt",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/crdt",
+      "description": "Pure-Lin Conflict-Free Replicated Data Types (RGA/YATA TextDoc backed by text-rope, LwwRegister, LwwMap, OrSet, VectorClock, compact binary delta/snapshot codec, tombstone GC compaction, and CrdtTransport DIP with deterministic MemoryMeshTransport).",
+      "description_zh": "纯 Lin 无冲突复制数据类型（CRDT）库：基于 text-rope 的 RGA/YATA 协同文本文档 TextDoc、LwwRegister、LwwMap、OrSet、VectorClock、紧凑二进制 Delta/快照编解码、墓碑 GC 压缩与 CrdtTransport/MemoryMeshTransport 确定性仿真网络。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:39:46Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/create-lin",
       "vers": "0.3.5",
       "git": "https://github.com/lin-community/create-lin",
