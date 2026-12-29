@@ -25,12 +25,12 @@
     },
     {
       "name": "lin-community/agent",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/agent",
       "description": "Pure-Lin AI Agent, RAG, tool-calling, policy guard, and workflow graph orchestration engine.",
       "description_zh": "纯 Lin AI Agent 编排引擎：支持多轮 ReAct 工具调用、JSON Schema 校验、MCP 桥接、expr 安全护栏、tiktoken 预算、vec-index/kv RAG 记忆与无环工作流图。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:28:20Z",
+      "indexed_at": "2026-12-29T11:33:45Z",
       "pure": true
     },
     {
@@ -1682,12 +1682,12 @@
     },
     {
       "name": "lin-community/socket-io",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/socket-io",
       "description": "Pure-Lin Socket.IO protocol v5 server event layer: namespaces, rooms, events, acknowledgements, binary events, high-level SocketIoServer, and a deterministic Sans-IO core.",
       "description_zh": "纯 Lin 实现的 Socket.IO v5 服务端事件层：命名空间、房间、事件、确认回调、二进制事件、高层 SocketIoServer 与确定性 Sans-IO 核心。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T19:48:44Z",
+      "indexed_at": "2026-12-29T11:35:25Z",
       "pure": true
     },
     {
