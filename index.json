@@ -1129,6 +1129,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/net-bare",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/net-bare",
+      "description": "Zero-GC pure-Lin bare-metal TCP/IP stack over net-pkt with NetDevice DIP trait, ARP cache, IPv4/IPv6/ICMP/ICMPv6, UDP sockets, RFC 9293 TCP state machine, and DHCPv4 codec.",
+      "description_zh": "基于 net-pkt 的零 GC 纯 Lin 裸机零堆 TCP/IP 网络协议栈：NetDevice DIP 契约、ARP 缓存、IPv4/IPv6/ICMP/ICMPv6、UDP 套接字、RFC 9293 TCP 状态机与 DHCPv4 编解码。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:18:27Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/net-pkt",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/net-pkt",
