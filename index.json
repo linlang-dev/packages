@@ -2135,12 +2135,12 @@
     },
     {
       "name": "lin-community/tensor",
-      "vers": "0.1.0",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/tensor",
-      "description": "Pure-Lin strided N-dimensional tensor library with cache-blocked GEMM, NN kernels, and Safetensors/NPY codecs.",
-      "description_zh": "纯 Lin 步长 N 维张量库，提供缓存分块 GEMM、神经网络算子与 Safetensors/NPY 编解码器。",
+      "description": "Pure-Lin SIMD-accelerated strided N-dimensional tensor library with cache-blocked GEMM, NN kernels, and Safetensors/NPY codecs.",
+      "description_zh": "纯 Lin SIMD 加速步长 N 维张量库，提供缓存分块 GEMM、神经网络算子与 Safetensors/NPY 编解码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:47:14Z",
+      "indexed_at": "2026-12-29T16:37:42Z",
       "pure": true
     },
     {
