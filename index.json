@@ -25,12 +25,12 @@
     },
     {
       "name": "lin-community/agent",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/agent",
       "description": "Pure-Lin AI Agent, RAG, tool-calling, policy guard, and workflow graph orchestration engine.",
       "description_zh": "纯 Lin AI Agent 编排引擎：支持多轮 ReAct 工具调用、JSON Schema 校验、MCP 桥接、expr 安全护栏、tiktoken 预算、vec-index/kv RAG 记忆与无环工作流图。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:33:45Z",
+      "indexed_at": "2026-12-29T15:18:57Z",
       "pure": true
     },
     {
@@ -55,12 +55,12 @@
     },
     {
       "name": "lin-community/anim",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/anim",
       "description": "Zero-dependency, pure-Lin, deterministic @NoGC Robert Penner easing functions, tweens, keyframe tracks, and event timelines.",
       "description_zh": "零依赖、纯 Lin、确定性的 @NoGC Robert Penner 缓动函数、补间动画、关键帧轨道与事件时间线库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:15Z",
+      "indexed_at": "2026-12-29T15:19:00Z",
       "pure": true
     },
     {
@@ -117,12 +117,12 @@
     },
     {
       "name": "lin-community/audio",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/audio",
       "description": "Pure-Lin audio buffer, RIFF WAVE, RFC 9639 FLAC lossless codec, RFC 3533 Ogg container, and DSP pipeline.",
       "description_zh": "纯 Lin 实现的音频缓冲区、RIFF WAVE、RFC 9639 FLAC 无损编解码器、RFC 3533 Ogg 容器与 DSP 信号处理管线。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:25Z",
+      "indexed_at": "2026-12-29T15:19:04Z",
       "pure": true
     },
     {
@@ -157,12 +157,12 @@
     },
     {
       "name": "lin-community/aws",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/aws",
       "description": "Pure-Lin AWS core SDK with SigV4 signing and SQS, DynamoDB, and SES clients.",
       "description_zh": "纯 Lin AWS 核心 SDK，内置 SigV4 签名与 SQS / DynamoDB / SES 客户端。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:01:12Z",
+      "indexed_at": "2026-12-29T15:19:08Z",
       "pure": true
     },
     {
@@ -229,12 +229,12 @@
     },
     {
       "name": "lin-community/brotli",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/brotli",
       "description": "Pure-Lin zero-dependency RFC 7932 Brotli decompressor and LZ77/Huffman compressor.",
       "description_zh": "纯 Lin 零依赖 RFC 7932 Brotli 解压器与 LZ77/Huffman 压缩器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:28:37Z",
+      "indexed_at": "2026-12-29T15:19:13Z",
       "pure": true
     },
     {
@@ -249,12 +249,12 @@
     },
     {
       "name": "lin-community/cache",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/cache",
       "description": "Pure-Lin, zero-dependency concurrent cache with LRU and W-TinyLFU admission, deterministic TTL, hard capacity limits, and Singleflight request coalescing.",
       "description_zh": "纯 Lin 零依赖并发缓存：支持 LRU 与 W-TinyLFU 准入、确定性 TTL、容量硬上限与 Singleflight 请求合并。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:28:39Z",
+      "indexed_at": "2026-12-29T15:19:15Z",
       "pure": true
     },
     {
@@ -289,12 +289,12 @@
     },
     {
       "name": "lin-community/cdp",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/cdp",
       "description": "Pure-Lin Chrome DevTools Protocol (CDP) client with loopback HTTP target discovery and WebSocket JSON-RPC.",
       "description_zh": "纯 Lin Chrome DevTools Protocol（CDP）客户端，支持环回 HTTP Target 发现与 WebSocket JSON-RPC 通信。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:01:26Z",
+      "indexed_at": "2026-12-29T15:19:19Z",
       "pure": true
     },
     {
@@ -319,12 +319,12 @@
     },
     {
       "name": "lin-community/clickhouse",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/clickhouse",
       "description": "Pure-Lin ClickHouse HTTP & Native TCP protocol client with columnar Data blocks, streaming JSONEachRow/TSV StreamRows cursor, gzip batch inserts, and multi-endpoint ClusterClient failover.",
       "description_zh": "纯 Lin 实现的 ClickHouse HTTP 与 Native TCP 协议客户端，支持列式 Data 块编解码、流式 JSONEachRow/TSV 游标、gzip 批量写入与多节点 ClusterClient 故障转移。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:01:30Z",
+      "indexed_at": "2026-12-29T15:19:22Z",
       "pure": true
     },
     {
@@ -442,12 +442,12 @@
     },
     {
       "name": "lin-community/derive",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/derive",
       "description": "Pure-Lin std.gen source generator for @Debug, @Clone, @Builder, and @Eq struct and enum derivations.",
       "description_zh": "基于 std.gen 的纯 Lin 派生代码生成器，支持 @Debug、@Clone、@Builder 与 @Eq 自动生成。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:07:56Z",
+      "indexed_at": "2026-12-29T15:19:30Z",
       "pure": true
     },
     {
@@ -612,22 +612,22 @@
     },
     {
       "name": "lin-community/etcd",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/etcd",
       "description": "Pure-Lin etcd v3 client over gRPC/HTTP2: KV (Range/Put/Delete/Txn), Lease (Grant/KeepAliveOnce/Revoke), incremental WatchStream, and atomic Lease+Txn CAS distributed Mutex.",
       "description_zh": "纯 Lin etcd v3 gRPC/HTTP2 客户端：KV（Range/Put/Delete/Txn）、Lease 租约、长连增量 WatchStream 及基于 Lease+Txn CAS 的分布式原子锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:27:06Z",
+      "indexed_at": "2026-12-29T15:19:40Z",
       "pure": true
     },
     {
       "name": "lin-community/expr",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/expr",
       "description": "Pure-Lin safe expression and rule engine with a lexer, Pratt parser, flat-arena AST, stack bytecode compiler, and bounded VM.",
       "description_zh": "纯 Lin 安全表达式与规则引擎：词法器、Pratt 优先级解析器、扁平 Arena AST、栈式字节码编译器与有界 VM。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:33Z",
+      "indexed_at": "2026-12-29T15:19:43Z",
       "pure": true
     },
     {
@@ -769,12 +769,12 @@
     },
     {
       "name": "lin-community/gm",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/gm",
       "description": "Pure-Lin Chinese national cryptography (SM2, SM3, SM4) suite with HMAC/PBKDF2/HKDF-SM3, SM4 ECB/CBC/CTR/GCM, and SM2 signing and encryption.",
       "description_zh": "纯 Lin 实现的国密算法库（SM2、SM3、SM4），涵盖 HMAC/PBKDF2/HKDF-SM3、SM4 ECB/CBC/CTR/GCM 及 SM2 签名与加解密。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:29:17Z",
+      "indexed_at": "2026-12-29T15:19:53Z",
       "pure": true
     },
     {
@@ -837,22 +837,22 @@
     },
     {
       "name": "lin-community/gui-kit",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/gui-kit",
       "description": "Pure-Lin zero-dependency native desktop composite UI widget library with UiSurface DIP trait and deterministic SoftwareSurface.",
       "description_zh": "纯 Lin 零依赖原生桌面复合 UI 组件库，内置 UiSurface 依赖倒置 Trait 与确定性无头 SoftwareSurface 光栅后端。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:58:48Z",
+      "indexed_at": "2026-12-29T15:19:58Z",
       "pure": true
     },
     {
       "name": "lin-community/gzip",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/gzip",
       "description": "Pure-Lin RFC 1951 DEFLATE, RFC 1950 zlib, and RFC 1952 gzip compression and decompression library.",
       "description_zh": "纯 Lin 实现的 RFC 1951 DEFLATE、RFC 1950 zlib 与 RFC 1952 gzip 压缩与解压缩库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:29:23Z",
+      "indexed_at": "2026-12-29T15:20:00Z",
       "pure": true
     },
     {
@@ -916,42 +916,42 @@
     },
     {
       "name": "lin-community/image",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/image",
       "description": "Pure-Lin PNG, JPEG (ITU-T T.81 / JFIF), and WebP Lossless (VP8L / RFC 9649) image codec and RGBA8 pixel buffer manipulation library.",
       "description_zh": "纯 Lin 实现的 PNG、JPEG (ITU-T T.81 / JFIF) 与无损 WebP (VP8L / RFC 9649) 图像编解码与 RGBA8 像素缓冲处理库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:15:33Z",
+      "indexed_at": "2026-12-29T15:20:05Z",
       "pure": true
     },
     {
       "name": "lin-community/imap",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/imap",
       "description": "Pure-Lin IMAP4rev1/rev2 client (RFC 3501/9051) with Sans-IO Flat Arena response/literal parser and verified TLS 1.3 IMAPS/STARTTLS transport over tls.",
       "description_zh": "纯 Lin 实现的 IMAP4rev1/rev2 客户端（RFC 3501/9051）：Sans-IO 扁平 Arena 响应与字面量解析器，以及基于 tls 的已校验 TLS 1.3 IMAPS/STARTTLS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:15:36Z",
+      "indexed_at": "2026-12-29T15:20:07Z",
       "pure": true
     },
     {
       "name": "lin-community/ime",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/ime",
       "description": "Zero-dependency pure-Lin IME composition state machine with strict UTF-8 char-boundary validation, candidate pagination, dead-key sequences, focus-loss policies, ImeHostBridge DIP, and UTF-8 safe document splicing.",
       "description_zh": "零依赖纯 Lin 输入法（IME）组合态状态机：严格 UTF-8 字符边界校验、候选词分页导航、死键（Dead-Key）组合、失焦提交/取消策略、ImeHostBridge 依赖倒置接口与 CJK/Emoji 安全文档拼接。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:31:38Z",
+      "indexed_at": "2026-12-29T15:20:09Z",
       "pure": true
     },
     {
       "name": "lin-community/input",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/input",
       "description": "Pure-Lin zero-dependency deterministic input action-mapping state machine with edge lifecycles, deadzone normalization, mouse, multi-touch, and gamepad state.",
       "description_zh": "纯 Lin 零依赖确定性输入动作映射状态机，提供按键边沿生命周期、摇杆死区归一化、鼠标滚轮、多点触摸与手柄状态跟踪。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:54:09Z",
+      "indexed_at": "2026-12-29T15:20:10Z",
       "pure": true
     },
     {
@@ -1005,22 +1005,22 @@
     },
     {
       "name": "lin-community/jwt",
-      "vers": "0.4.2",
+      "vers": "0.4.3",
       "git": "https://github.com/lin-community/jwt",
       "description": "Pure-Lin RFC 7519/7515/7517 JWT/JWS signing and verification (HS256/384/512, EdDSA, ES256, RS256/384/512, PS256/384/512), JWKS parsing, claims validation, and Bearer helpers.",
       "description_zh": "纯 Lin 实现的 RFC 7519/7515/7517 JWT/JWS 签发与验签（HS256/384/512、EdDSA、ES256、RS256/384/512、PS256/384/512）、JWKS 解析、声明校验与 OAuth2 Bearer 提取库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:29:37Z",
+      "indexed_at": "2026-12-29T15:20:15Z",
       "pure": true
     },
     {
       "name": "lin-community/k8s",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/k8s",
       "description": "Pure-Lin Kubernetes API client with kubeconfig YAML & client-cert validation, in-cluster auth, streaming WatchStream, thread-safe Informer cache, and typed core resources.",
       "description_zh": "纯 Lin 实现的 Kubernetes API 客户端，支持 kubeconfig YAML 与客户端证书校验、In-Cluster 凭据、流式 WatchStream、线程安全 Informer 缓存与核心资源强类型模型。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:02:41Z",
+      "indexed_at": "2026-12-29T15:20:17Z",
       "pure": true
     },
     {
@@ -1107,12 +1107,12 @@
     },
     {
       "name": "lin-community/lin-redis",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/lin-redis",
       "description": "Pure-Lin embeddable in-memory cache engine and standalone RESP2/RESP3 Redis-compatible server (v0.3) powered by smart-socket (Protocol, SharedBytes, pooled write batching, slow-client backpressure), TLS 1.3/mTLS listener & inter-node replication links, SkipList ZSet, Streams, BLPOP/BRPOP, Master-Replica PSYNC & REPLICAOF NO ONE failover, TTL/LRU eviction, WATCH/MULTI/EXEC, PUB/SUB, AOF, LZ4+CRC32C RDB, constant-time AUTH, Prometheus metrics, and OpenTelemetry tracing.",
       "description_zh": "纯 Lin 可嵌入内存缓存引擎与独立 RESP2/RESP3 高性能服务端（v0.3）：基于 smart-socket 统一长连接引擎（Protocol、SharedBytes、池化写批处理与慢客户端背压保护）、原生 TLS 1.3/mTLS 监听与节点间加密复制链路、跳表 ZSet、Streams、BLPOP/BRPOP 阻塞队列、主从 PSYNC 复制与 REPLICAOF NO ONE 故障切换、TTL/LRU 淘汰、WATCH/MULTI/EXEC、实时 PUB/SUB、AOF、LZ4+CRC32C RDB 快照、常数时间 AUTH、Prometheus 指标与 OpenTelemetry 链路追踪。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:24:53Z",
+      "indexed_at": "2026-12-29T15:20:24Z",
       "bins": [
         "lin-redis"
       ],
@@ -1326,12 +1326,12 @@
     },
     {
       "name": "lin-community/mp3",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/mp3",
       "description": "Pure-Lin MPEG-1 Layer III (MP3) frame decoder, ID3v1/ID3v2.3/2.4 tag parser, and Xing/VBRI inspector.",
       "description_zh": "纯 Lin 实现的 MPEG-1 Layer III（MP3）帧解码器、ID3v1/ID3v2.3/2.4 标签解析器与 Xing/VBRI 信息检查器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:57Z",
+      "indexed_at": "2026-12-29T15:20:38Z",
       "pure": true
     },
     {
@@ -1366,12 +1366,12 @@
     },
     {
       "name": "lin-community/nacos",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/nacos",
       "description": "Pure-Lin Nacos 2.x (HTTP OpenAPI + gRPC 9848 bidirectional push codecs & HeartbeatManager) and Consul HTTP API client.",
       "description_zh": "纯 Lin 的 Nacos 2.x（HTTP OpenAPI 与 gRPC 9848 双向推送协议及后台 HeartbeatManager）与 Consul HTTP API 客户端。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:03:18Z",
+      "indexed_at": "2026-12-29T15:20:41Z",
       "pure": true
     },
     {
@@ -1524,12 +1524,12 @@
     },
     {
       "name": "lin-community/pathfinding",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/pathfinding",
       "description": "Pure-Lin zero-dependency 2D grid pathfinding: Dijkstra, A*, Jump Point Search (JPS), Flow Field, and line-of-sight path smoothing with reusable workspaces.",
       "description_zh": "纯 Lin 零依赖二维网格寻路库：提供 Dijkstra、A*、跳点搜索（JPS）、流场（Flow Field）、视线路径平滑与可复用零分配工作区。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:54:57Z",
+      "indexed_at": "2026-12-29T15:20:51Z",
       "pure": true
     },
     {
@@ -1593,12 +1593,12 @@
     },
     {
       "name": "lin-community/player",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/player",
       "description": "Pure-Lin zero-dependency cross-platform media player engine with VideoCodec/AudioCodec DIP traits, audio master-clock A/V sync, YUV420->RGBA8888 conversion, 3-band EQ, and LRC lyric sync.",
       "description_zh": "纯 Lin 零依赖跨端音视频播放器核，定义 VideoCodec/AudioCodec 依赖倒置 Trait，内置音频主时钟音画同步、YUV420 转 RGBA8888、三段 EQ、VU 电平表与 LRC 歌词同步。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:01:55Z",
+      "indexed_at": "2026-12-29T15:20:57Z",
       "pure": true
     },
     {
@@ -1973,12 +1973,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/smart-socket",
       "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
       "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:40:01Z",
+      "indexed_at": "2026-12-29T15:21:19Z",
       "pure": true
     },
     {
