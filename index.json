@@ -1331,6 +1331,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/oci",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/oci",
+      "description": "Pure-Lin lightweight OCI / microVM container runtime and image unpacker built as a layered acyclic DAG over vmm, tar, gzip, zstd-pure, s3, fs-bare, net-bare, and bytes.",
+      "description_zh": "纯 Lin 轻量级 OCI / microVM 容器运行时与镜像解包器，基于 vmm、tar、gzip、zstd-pure、s3、fs-bare、net-bare 与 bytes 构建严格无环分层 DAG 架构。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:57:18Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/ohos-bridge",
       "vers": "0.1.7",
       "git": "https://github.com/lin-community/ohos-bridge",
