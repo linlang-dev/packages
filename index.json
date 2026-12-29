@@ -800,6 +800,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/iso7816",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/iso7816",
+      "description": "Pure-Lin compliant ISO 7816-3/4 smart card protocol core: APDU codec, ATR parser, BER-TLV codec, CardTransport DIP trait, CardSession chaining/PIN verification, and PIV (NIST SP 800-73) public object reader.",
+      "description_zh": "纯 Lin 合规 ISO 7816-3/4 智能卡协议核心库：支持 APDU 编解码、ATR 解析、BER-TLV 编解码、CardTransport DIP 抽象、CardSession 分片续传/授权 PIN 校验与 PIV (NIST SP 800-73) 公开对象读取。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:14:20Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/jpeg",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/jpeg",
