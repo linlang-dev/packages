@@ -401,6 +401,10 @@
     "repository_id": 1508334363,
     "owner_id": 370594606
   },
+  "lin-community/kvm": {
+    "repository_id": 1516484919,
+    "owner_id": 370594606
+  },
   "lin-community/ldap": {
     "repository_id": 1516497482,
     "owner_id": 370594606
