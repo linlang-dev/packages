@@ -1197,6 +1197,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/player",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/player",
+      "description": "Pure-Lin zero-dependency cross-platform media player engine with VideoCodec/AudioCodec DIP traits, audio master-clock A/V sync, YUV420->RGBA8888 conversion, 3-band EQ, and LRC lyric sync.",
+      "description_zh": "纯 Lin 零依赖跨端音视频播放器核，定义 VideoCodec/AudioCodec 依赖倒置 Trait，内置音频主时钟音画同步、YUV420 转 RGBA8888、三段 EQ、VU 电平表与 LRC 歌词同步。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:01:55Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/png",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/png",
