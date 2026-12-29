@@ -1848,6 +1848,16 @@
       "indexed_at": "2026-12-29T11:44:44Z"
     },
     {
+      "name": "lin-community/service",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/service",
+      "description": "Pure-Lin unified microservices runtime backbone providing ServiceChassis lifecycle & layered config, Nacos/etcd service discovery & client-side load balancing, resilient outbound governance (circuit breaker/rate limit/idempotent retry), Golden Signals Prometheus + OpenTelemetry W3C tracing, and zero-trust TLS 1.3 mTLS policies.",
+      "description_zh": "纯 Lin 统一微服务运行时大动脉底座：提供 ServiceChassis 生命周期与 4 层配置校验、Nacos/etcd 服务注册发现与客户端负载均衡、出站治理管线（熔断/限流/幂等重试）、Golden Signals Prometheus + OpenTelemetry W3C 链路追踪与零信任 TLS 1.3 mTLS 策略。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T12:06:24Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/smart-http",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/smart-http",
