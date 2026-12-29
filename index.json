@@ -65,12 +65,12 @@
     },
     {
       "name": "lin-community/ansi",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/ansi",
       "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping.",
       "description_zh": "零依赖 ANSI 终端颜色、24 位真彩色与转义序列剥离。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:18Z",
+      "indexed_at": "2026-12-29T15:02:02Z",
       "pure": true
     },
     {
@@ -190,12 +190,12 @@
     },
     {
       "name": "lin-community/bindgen",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/bindgen",
       "description": "Pure-Lin C header to std.ffi binding generator supporting static and dynamic FFI modes via built-in C parser or Clang AST JSON.",
       "description_zh": "纯 Lin 实现的 C 头文件到 std.ffi 绑定生成器，支持内置 C 解析器与 Clang AST JSON 双前端及静态/动态双输出模式。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:34Z",
+      "indexed_at": "2026-12-29T15:02:13Z",
       "pure": true
     },
     {
@@ -1822,12 +1822,12 @@
     },
     {
       "name": "lin-community/router",
-      "vers": "0.1.12",
+      "vers": "0.1.13",
       "git": "https://github.com/lin-community/router",
       "description": "Lightweight, zero-dependency HTTP router and middleware chain for Lin std.http.",
       "description_zh": "面向 Lin std.http 的零依赖 HTTP 路由器与中间件库，支持路径参数、通配符与路由分组。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:56:10Z",
+      "indexed_at": "2026-12-29T15:04:20Z",
       "pure": true
     },
     {
@@ -1950,12 +1950,12 @@
     },
     {
       "name": "lin-community/smart-http",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/smart-http",
       "description": "Pure-Lin high-performance HTTP/1.1 server built directly on smart-socket, tls 1.3/mTLS, and optional GM/T 0024 TLCP dual-certificate transport, featuring strict RFC 9112 request-smuggling defense, bounded streaming bodies, zero-leak pooled RequestCtx isolation, zero-alloc radix routing, SwitchableProtocol upgrades, and coalesced pipelined batching.",
       "description_zh": "纯 Lin 高性能 HTTP/1.1 服务端，直接构建于 smart-socket、tls 1.3/mTLS 与可选国密 TLCP 双证书传输层之上，内置严格 RFC 9112 请求走私防御、有界流式请求体、零泄漏池化 RequestCtx 隔离、零分配基数树路由、SwitchableProtocol 协议热升级与管线化合并批量刷写。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:56:25Z",
+      "indexed_at": "2026-12-29T15:04:31Z",
       "pure": true
     },
     {
