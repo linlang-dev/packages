@@ -214,6 +214,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/cbor",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/cbor",
+      "description": "Pure-Lin zero-dependency RFC 8949 CBOR codec with deterministic encoding, strict UTF-8 validation, and anti-bomb bounds.",
+      "description_zh": "纯 Lin 零外部依赖 RFC 8949 CBOR 编解码库，支持确定性规范编码、严格 UTF-8 校验与防炸弹硬边界。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T10:57:37Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cdp",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/cdp",
