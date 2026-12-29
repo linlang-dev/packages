@@ -808,6 +808,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/hvf",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/hvf",
+      "description": "macOS Hypervisor.framework backend implementing vmm.backend.HypervisorBackend via dynload 0.1.5 dynamic symbol resolution with zero hard-linked frameworks.",
+      "description_zh": "基于 dynload 0.1.5 动态符号解析实现 vmm.backend.HypervisorBackend 契约的 macOS Hypervisor.framework 虚拟化后端，无需静态硬链接系统框架。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:51:08Z"
+    },
+    {
       "name": "lin-community/i18n",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/i18n",
