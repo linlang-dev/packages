@@ -78,12 +78,12 @@
     },
     {
       "name": "lin-community/ansi",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/ansi",
       "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping.",
       "description_zh": "零依赖 ANSI 终端颜色、24 位真彩色与转义序列剥离。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:02:02Z",
+      "indexed_at": "2026-12-29T22:03:12Z",
       "pure": true
     },
     {
@@ -352,12 +352,12 @@
     },
     {
       "name": "lin-community/coap",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/coap",
       "description": "Pure-Lin RFC 7252 CoAP IoT protocol binary codec, RFC 7959 Block1/Block2 options, and std.net UDP client/server.",
       "description_zh": "纯 Lin 实现的 RFC 7252 CoAP 物联网协议二进制编解码器、RFC 7959 分块传输选项与 std.net UDP 客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:56:10Z",
+      "indexed_at": "2026-12-29T22:03:34Z",
       "pure": true
     },
     {
@@ -562,12 +562,12 @@
     },
     {
       "name": "lin-community/ecs",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/ecs",
       "description": "Pure-Lin zero-dependency Entity Component System with generational sparse-set component storage, deferred CommandBuffer, and deterministic queries.",
       "description_zh": "纯 Lin 零依赖实体组件系统，提供带代际校验的稀疏集组件存储、延迟 CommandBuffer 与确定性查询。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:52:05Z",
+      "indexed_at": "2026-12-29T22:03:50Z",
       "pure": true
     },
     {
@@ -1077,12 +1077,12 @@
     },
     {
       "name": "lin-community/ldap",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/ldap",
       "description": "Pure-Lin LDAPv3 client and Sans-IO RFC 4511/4515 codec reusing asn1 and tls, with StartTLS, SASL PLAIN/EXTERNAL, strict filter/DN escaping, BER anti-bomb caps, and password zeroization.",
       "description_zh": "纯 Lin LDAPv3 客户端与 Sans-IO RFC 4511/4515 编解码库，复用 asn1 与 tls，支持 StartTLS、SASL PLAIN/EXTERNAL、严格过滤器/DN 转义、BER 防炸弹限额与口令内存清零。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:08:21Z",
+      "indexed_at": "2026-12-29T22:04:29Z",
       "pure": true
     },
     {
@@ -1537,12 +1537,12 @@
     },
     {
       "name": "lin-community/pathfinding",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/pathfinding",
       "description": "Pure-Lin zero-dependency 2D grid pathfinding: Dijkstra, A*, Jump Point Search (JPS), Flow Field, and line-of-sight path smoothing with reusable workspaces.",
       "description_zh": "纯 Lin 零依赖二维网格寻路库：提供 Dijkstra、A*、跳点搜索（JPS）、流场（Flow Field）、视线路径平滑与可复用零分配工作区。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:20:51Z",
+      "indexed_at": "2026-12-29T22:05:03Z",
       "pure": true
     },
     {
@@ -1596,12 +1596,12 @@
     },
     {
       "name": "lin-community/pinyin",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/pinyin",
       "description": "Zero-dependency pure-Lin Hanzi-to-Pinyin engine with 3,774 GB2312/CJK readings, 220+ polyphone phrase Trie disambiguation, 5 output styles, and PinyinMatcher prefix/acronym search.",
       "description_zh": "零依赖纯 Lin 汉字转拼音库：内置 3,774 个 GB2312/常用汉字 .rodata 读音表、220+ 多音字词组 Trie 最长匹配消歧、5 种输出风格及 PinyinMatcher 拼音前缀/首字母搜索。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:53:20Z",
+      "indexed_at": "2026-12-29T22:05:08Z",
       "pure": true
     },
     {
@@ -1875,12 +1875,12 @@
     },
     {
       "name": "lin-community/rudp",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/rudp",
       "description": "Pure-Lin reliable UDP session layer: stateless-cookie handshake, packet acks, reliable/unreliable channels, RTT/RTO, keepalive, rate limiting, quantization helpers, and a deterministic link simulator.",
       "description_zh": "纯 Lin 可靠 UDP 会话层：无状态 cookie 握手、包确认、可靠/不可靠通道、RTT/RTO、保活、限速、量化工具与确定性网络模拟器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:58:59Z",
+      "indexed_at": "2026-12-29T22:05:30Z",
       "pure": true
     },
     {
