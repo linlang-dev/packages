@@ -255,12 +255,12 @@
     },
     {
       "name": "lin-community/chart",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/chart",
       "description": "Pure-Lin SVG and anti-aliased PNG charting library supporting Line, Bar, Area, Scatter, Pie, Nice-Number auto scales, and three editorial themes.",
       "description_zh": "纯 Lin 数据图表渲染库，支持矢量 SVG 与抗锯齿 PNG 双后端、折线/柱状/面积/散点/饼图、Nice-Number 自动刻度及三套现代主题。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T13:06:17Z",
+      "indexed_at": "2026-12-29T11:26:43Z",
       "pure": true
     },
     {
@@ -486,12 +486,12 @@
     },
     {
       "name": "lin-community/engine-io",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/engine-io",
       "description": "Pure-Lin Engine.IO protocol v4 server transport: HTTP long-polling, WebSocket, heartbeat, binary messages, pre-encoded broadcast, native TLS 1.3, and polling-to-WebSocket upgrade.",
       "description_zh": "纯 Lin 实现的 Engine.IO v4 服务端传输层：HTTP 长轮询、WebSocket、心跳、二进制消息、预编码广播、原生 TLS 1.3 与 polling 到 WebSocket 升级。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T11:58:05Z",
+      "indexed_at": "2026-12-29T11:27:03Z",
       "pure": true
     },
     {
@@ -506,12 +506,12 @@
     },
     {
       "name": "lin-community/etcd",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/etcd",
       "description": "Pure-Lin etcd v3 client over gRPC/HTTP2: KV (Range/Put/Delete/Txn), Lease (Grant/KeepAliveOnce/Revoke), incremental WatchStream, and atomic Lease+Txn CAS distributed Mutex.",
       "description_zh": "纯 Lin etcd v3 gRPC/HTTP2 客户端：KV（Range/Put/Delete/Txn）、Lease 租约、长连增量 WatchStream 及基于 Lease+Txn CAS 的分布式原子锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T00:29:02Z",
+      "indexed_at": "2026-12-29T11:27:06Z",
       "pure": true
     },
     {
@@ -1014,12 +1014,12 @@
     },
     {
       "name": "lin-community/mcp",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/mcp",
       "description": "Pure-Lin Model Context Protocol (MCP) SDK: Sans-IO JSON-RPC 2.0 core, McpServer/McpClient, stdio framing, Streamable HTTP/SSE, strict schema checks.",
       "description_zh": "纯 Lin MCP SDK：Sans-IO JSON-RPC 2.0、Server/Client、stdio/HTTP-SSE 与严格 schema 校验。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T10:55:12Z",
+      "indexed_at": "2026-12-29T11:27:46Z",
       "pure": true
     },
     {
@@ -1034,12 +1034,12 @@
     },
     {
       "name": "lin-community/media",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/media",
-      "description": "Pure-Lin Sans-IO media container demuxer/muxer (MP4, WebM, FLV, MPEG-TS, GIF, APNG), SIMD color conversion (YUV420p/NV12/RGBA), and pixel filter pipeline.",
-      "description_zh": "纯 Lin 无 IO 媒体容器解复用/复用库（MP4、WebM、FLV、MPEG-TS、GIF、APNG），内置 SIMD 色彩空间互转（YUV420p/NV12/RGBA）与像素滤镜链。",
+      "description": "Pure-Lin Sans-IO media container demuxer/muxer (MP4/fMP4/CENC metadata, WebM, FLV, MPEG-TS, GIF, APNG), SIMD color conversion (YUV420p/NV12/RGBA), and pixel filter pipeline.",
+      "description_zh": "纯 Lin 无 IO 媒体容器解复用/复用库（MP4/fMP4/CENC 元数据、WebM、FLV、MPEG-TS、GIF、APNG），内置 SIMD 色彩空间互转（YUV420p/NV12/RGBA）与像素滤镜链。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-25T18:36:54Z",
+      "indexed_at": "2026-12-29T11:27:49Z",
       "pure": true
     },
     {
@@ -1193,12 +1193,12 @@
     },
     {
       "name": "lin-community/oauth2",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/oauth2",
       "description": "Pure-Lin Sans-IO OAuth 2.0 (RFC 6749 / RFC 7636 PKCE / RFC 8628) and OIDC Core 1.0 client with JWKS caching, ID token validation, and thin TLS 1.3 HTTPS transport.",
       "description_zh": "纯 Lin 实现的 Sans-IO OAuth 2.0（RFC 6749 / RFC 7636 PKCE / RFC 8628）与 OIDC Core 1.0 客户端，内置 JWKS 缓存、ID Token 全量校验与轻量 TLS 1.3 HTTPS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T13:07:13Z",
+      "indexed_at": "2026-12-29T11:28:02Z",
       "pure": true
     },
     {
@@ -1271,12 +1271,12 @@
     },
     {
       "name": "lin-community/pdf",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/pdf",
       "description": "Pure-Lin PDF 1.4-2.0 parser, stream filter decoder (Flate/Predictor, ASCIIHex, ASCII85, LZW, RunLength, DCT), ToUnicode CMap CJK/Latin text and coordinate extractor, outlines, metadata, and basic AcroForm reader.",
       "description_zh": "纯 Lin 实现的 PDF 1.4–2.0 解析器，支持传统 XRef/交叉引用流/对象流与增量更新、6 类流滤镜（含 PNG/TIFF Predictor 与 JPEG）、ToUnicode CMap 中英文文本与坐标提取、书签、元数据与基础 AcroForm 读取。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-25T16:51:37Z",
+      "indexed_at": "2026-12-29T11:28:10Z",
       "pure": true
     },
     {
@@ -1460,12 +1460,12 @@
     },
     {
       "name": "lin-community/render3d",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/render3d",
       "description": "Pure-Lin 3D scene graph, glTF skinning, BVH picking, 2x2-quad SIMD software rasterizer, and LWG3 WebGPU wire encoder.",
       "description_zh": "纯 Lin 3D 场景图、glTF 蒙皮、BVH 射线拾取、2x2 Quad SIMD 软件光栅化器与 LWG3 WebGPU 二进制命令流编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-25T19:08:37Z",
+      "indexed_at": "2026-12-29T11:28:26Z",
       "pure": true
     },
     {
@@ -1490,12 +1490,12 @@
     },
     {
       "name": "lin-community/router",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/router",
       "description": "Lightweight, zero-dependency HTTP router and middleware chain for Lin std.http.",
       "description_zh": "面向 Lin std.http 的零依赖 HTTP 路由器与中间件库，支持路径参数、通配符与路由分组。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T05:53:56Z",
+      "indexed_at": "2026-12-29T11:28:30Z",
       "pure": true
     },
     {
@@ -1589,12 +1589,12 @@
     },
     {
       "name": "lin-community/smart-mqtt",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/smart-mqtt",
       "description": "Pure-Lin single-binary lightweight MQTT 3.1.1 / 5.0 broker (Mosquitto-lite + embeddable library) built on smart-socket and mqtt.",
       "description_zh": "基于 smart-socket 与 mqtt 构建的纯 Lin 单二进制轻量 MQTT 3.1.1 / 5.0 Broker（Mosquitto 平替 + 可内嵌库）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T10:51:02Z",
+      "indexed_at": "2026-12-29T11:28:39Z",
       "bins": [
         "smart-mqtt"
       ],
