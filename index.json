@@ -459,12 +459,12 @@
     },
     {
       "name": "lin-community/diff",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/diff",
       "description": "Pure-Lin Myers O(ND) linear-space diff with unified patch parse/apply and line/word/char comparison.",
       "description_zh": "纯 Lin 线性空间 Myers O(ND) 差异库，支持 Unified Diff 解析与应用、路径安全校验及行/词/字符级对比。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:14Z",
+      "indexed_at": "2026-12-29T13:37:52Z",
       "pure": true
     },
     {
@@ -489,12 +489,12 @@
     },
     {
       "name": "lin-community/dotenv",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/dotenv",
       "description": "Lightweight, zero-dependency .env file parser and environment loader.",
       "description_zh": "轻量零依赖 .env 文件解析与环境变量加载器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:17Z",
+      "indexed_at": "2026-12-29T13:37:56Z",
       "pure": true
     },
     {
@@ -560,12 +560,12 @@
     },
     {
       "name": "lin-community/encoding",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/encoding",
       "description": "Pure-Lin, zero-dependency character set transcoding (ASCII, Latin-1, Windows-1252, UTF-16LE/BE, GBK, GB18030) and Unicode NFC/NFD normalization.",
       "description_zh": "纯 Lin 零依赖字符集转码（ASCII、Latin-1、Windows-1252、UTF-16LE/BE、GBK、GB18030）与 Unicode NFC/NFD 规范化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:28Z",
+      "indexed_at": "2026-12-29T13:38:03Z",
       "pure": true
     },
     {
@@ -737,12 +737,12 @@
     },
     {
       "name": "lin-community/glob",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/glob",
       "description": "Pure-Lin glob pattern matcher supporting *, **, ?, character classes, brace alternation, and filesystem matching.",
       "description_zh": "纯 Lin 实现的 Glob 通配符匹配库，支持 *、**、?、字符类、花括号分支与目录遍历匹配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:47Z",
+      "indexed_at": "2026-12-29T13:38:20Z",
       "pure": true
     },
     {
@@ -1880,12 +1880,12 @@
     },
     {
       "name": "lin-community/sanitize",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/sanitize",
       "description": "Pure-Lin whitelist HTML sanitizer with Strict, UGC, and RichText policies, custom PolicyBuilder, entity/control-char URL scheme defense, CSS subset filter, and nesting/size bomb caps.",
       "description_zh": "纯 Lin 实现的白名单 HTML 净化器，内置 Strict、UGC 与 RichText 策略、自定义 PolicyBuilder、实体与控制字符 URL 协议防护、安全 CSS 子集过滤以及嵌套深度与输入体积上限保护。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:44:05Z",
+      "indexed_at": "2026-12-29T13:39:51Z",
       "pure": true
     },
     {
@@ -1909,12 +1909,12 @@
     },
     {
       "name": "lin-community/semver",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/semver",
       "description": "Pure-Lin SemVer 2.0.0 parser, comparator, and version constraint matcher.",
       "description_zh": "纯 Lin SemVer 2.0.0 解析、比较与版本约束匹配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:55:30Z",
+      "indexed_at": "2026-12-29T13:39:55Z",
       "pure": true
     },
     {
@@ -1961,12 +1961,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/smart-socket",
       "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
       "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:55:33Z",
+      "indexed_at": "2026-12-29T13:40:01Z",
       "pure": true
     },
     {
@@ -2447,12 +2447,12 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.5.2",
+      "vers": "0.5.3",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:56:28Z",
+      "indexed_at": "2026-12-29T13:40:42Z",
       "pure": true
     },
     {
