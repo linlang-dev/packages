@@ -1547,6 +1547,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/storage",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/storage",
+      "description": "Pure-Lin zero-dependency storage engine foundation: PageIo/BlockStore DIP traits, 4KB/8KB Clock page cache, CRC32C WAL & crash recovery, flat zero-GC ByteArena, and immutable sorted Segment/Compaction.",
+      "description_zh": "纯 Lin 零依赖存储引擎底座库：PageIo/BlockStore 跨端 DIP 契约、4KB/8KB Clock 缓冲池、CRC32C WAL 与崩溃恢复、零 GC 扁平字节 Arena 以及不可变有序 Segment 与多路归并压缩。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:04:50Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/supervisor",
       "vers": "0.2.1",
       "git": "https://github.com/lin-community/supervisor",
