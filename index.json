@@ -1963,12 +1963,12 @@
     },
     {
       "name": "lin-community/smart-http",
-      "vers": "0.1.4",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/smart-http",
       "description": "Pure-Lin high-performance HTTP/1.1 server built directly on smart-socket, tls 1.3/mTLS, and optional GM/T 0024 TLCP dual-certificate transport, featuring strict RFC 9112 request-smuggling defense, bounded streaming bodies, zero-leak pooled RequestCtx isolation, zero-alloc radix routing, SwitchableProtocol upgrades, and coalesced pipelined batching.",
       "description_zh": "纯 Lin 高性能 HTTP/1.1 服务端，直接构建于 smart-socket、tls 1.3/mTLS 与可选国密 TLCP 双证书传输层之上，内置严格 RFC 9112 请求走私防御、有界流式请求体、零泄漏池化 RequestCtx 隔离、零分配基数树路由、SwitchableProtocol 协议热升级与管线化合并批量刷写。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T17:44:30Z",
+      "indexed_at": "2026-12-29T18:10:17Z",
       "pure": true
     },
     {
@@ -2125,12 +2125,12 @@
     },
     {
       "name": "lin-community/tar",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/tar",
       "description": "Pure-Lin POSIX ustar and GNU/PAX-compatible tar archive reader, writer, and safe filesystem extractor.",
       "description_zh": "纯 Lin 实现的 POSIX ustar 兼容 tar 归档读写、长路径扩展与安全目录解压库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:31:01Z",
+      "indexed_at": "2026-12-29T18:10:28Z",
       "pure": true
     },
     {
