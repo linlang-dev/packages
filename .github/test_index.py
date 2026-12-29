@@ -167,6 +167,68 @@ class IndexTest(unittest.TestCase):
         with self.assertRaises(index.Invalid):
             index.validate_record("bob/app", bad_row)
 
+    def test_dependency_features_and_optional_keys(self):
+        self.register()
+        _, versions = index.load_index(self.root)
+        header = '[package]\nname = "app"\nversion = "1.0.0"\nlin = ">=0.22.0-rc.1"\n'
+        valid = (
+            header
+            + '[features]\ndefault = ["full"]\nfull = ["opt_dep", "feat_dep/web"]\n'
+            + '[dependencies]\n'
+            + 'opt_dep = { pkg = "alice/demo", version = "^0.1.0", optional = true }\n'
+            + 'feat_dep = { pkg = "alice/demo", version = ">=0.1.0", features = ["web", "config"], default-features = false }\n'
+            + 'bare_dep = { pkg = "alice/demo", version = "^0.1.0", optional = false, features = [], default-features = true }\n'
+        )
+        self.assertEqual(index.manifest_metadata(valid, "bob/app", "1.0.0", versions), {
+            "deps": [
+                {"name": "opt_dep", "pkg": "alice/demo", "req": "^0.1.0", "optional": True},
+                {"name": "feat_dep", "pkg": "alice/demo", "req": ">=0.1.0", "features": ["web", "config"]},
+                {"name": "bare_dep", "pkg": "alice/demo", "req": "^0.1.0", "features": []},
+            ]
+        })
+
+        app_api = Fixture()
+        app_api.repository_id = 201
+        app_api.release(
+            "1.0.0",
+            '[features]\ndefault = ["opt_dep"]\n[dependencies]\n'
+            'opt_dep = { pkg = "alice/demo", version = "^0.1.0", optional = true, features = ["http"] }\n',
+            name="app",
+        )
+        self.assertEqual(index.sync(self.root, app_api, "bob/app"), [], self.log.getvalue())
+        row = json.loads((self.root / "bob/app").read_text("utf-8").splitlines()[0])
+        self.assertEqual(row["deps"], [
+            {"name": "opt_dep", "pkg": "alice/demo", "req": "^0.1.0", "optional": True, "features": ["http"]}
+        ])
+        index.verify(self.root)
+
+        base = header + '[dependencies]\n'
+        for invalid in [
+            'lib = { pkg = "alice/demo", version = "^0.1.0", optional = "yes" }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", optional = 1 }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", features = "web" }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", features = [123] }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", features = [""] }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", features = [" web "] }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", default-features = 1 }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", default-features = "false" }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", path = "../foo", optional = true }',
+            'lib = { pkg = "alice/demo", version = "^0.1.0", git = "https://github.com/alice/demo", features = ["web"] }',
+            'lib = { pkg = "alice/demo", package = "alice/demo", version = "^0.1.0", optional = true }',
+        ]:
+            with self.subTest(invalid=invalid), self.assertRaises(index.Invalid):
+                index.manifest_metadata(base + invalid, "bob/app", "1.0.0", versions)
+
+        for bad_dep in [
+            {"name": "lib", "pkg": "alice/demo", "req": "^0.1.0", "optional": "yes"},
+            {"name": "lib", "pkg": "alice/demo", "req": "^0.1.0", "optional": 1},
+            {"name": "lib", "pkg": "alice/demo", "req": "^0.1.0", "features": "web"},
+            {"name": "lib", "pkg": "alice/demo", "req": "^0.1.0", "features": [123]},
+            {"name": "lib", "pkg": "alice/demo", "req": "^0.1.0", "features": [""]},
+        ]:
+            with self.subTest(bad_dep=bad_dep), self.assertRaises(index.Invalid):
+                index.validate_record("bob/app", dict(row, deps=[bad_dep]))
+
     def test_multiple_commands_and_default_name(self):
         self.api.files[self.sha] += '\n[[bin]]\nentry = "cmd/demo"\n[[bin]]\nname = "demo-fmt"\n'
         self.register()
