@@ -572,12 +572,12 @@
     },
     {
       "name": "lin-community/edge",
-      "vers": "0.3.3",
+      "vers": "0.3.4",
       "git": "https://github.com/lin-community/edge",
       "description": "Pure-Lin all-in-one edge proxy (v0.3) powered by smart-http L7 ingress/radix router, quic HTTP/3 + Alt-Svc, TLS 1.3 (+mTLS) & GM/T 0024 SM2 dual-cert TLCP, WebSocket/gRPC/streaming proxy, Nacos/etcd discovery, OTel tracing, 2-tier CDN with Singleflight, lin-fn, zero-CDN svg/icons/chart/loom-ui dashboard, and Prometheus metrics.",
       "description_zh": "纯 Lin 一体化边缘代理（v0.3），集成 smart-http 高性能 L7 接入/基数树路由核心、quic HTTP/3 与 Alt-Svc、TLS 1.3（含双向 mTLS）与国密 GM/T 0024 SM2 双证书 TLCP、WebSocket/gRPC/流式转发、Nacos/etcd 动态上游、OpenTelemetry 链路追踪、二级 CDN 与 Singleflight、lin-fn、零 CDN svg/icons/chart/loom-ui 运维大盘与 Prometheus 指标。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:28:04Z",
+      "indexed_at": "2026-12-29T16:54:46Z",
       "bins": [
         "edge"
       ],
@@ -830,12 +830,12 @@
     },
     {
       "name": "lin-community/grpc",
-      "vers": "0.2.6",
+      "vers": "0.2.7",
       "git": "https://github.com/lin-community/grpc",
       "description": "Pure-Lin RFC 9113 HTTP/2, RFC 7541 HPACK (with Huffman coding), and gRPC client/server over h2c or TLS 1.3 (ALPN h2).",
       "description_zh": "纯 Lin 实现的 RFC 9113 HTTP/2、RFC 7541 HPACK（含哈夫曼编解码）与 gRPC 客户端/服务端库（支持 h2c 与 ALPN h2 TLS 1.3）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T16:44:18Z",
+      "indexed_at": "2026-12-29T16:55:08Z",
       "pure": true
     },
     {
@@ -2317,12 +2317,12 @@
     },
     {
       "name": "lin-community/vec-index",
-      "vers": "0.2.5",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/vec-index",
       "description": "Pure Lin embedded vector search index with SIMD kernels, Flat, HNSW, F16/SQ8 quantization, metadata filtering, and CRC32 snapshots",
       "description_zh": "纯 Lin 嵌入式向量检索引擎，支持 SIMD 距离核、Flat 精确检索、HNSW 图索引、F16/SQ8 量化、元数据过滤与 CRC32 快照持久化",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:17:18Z",
+      "indexed_at": "2026-12-29T16:56:56Z",
       "pure": true
     },
     {
