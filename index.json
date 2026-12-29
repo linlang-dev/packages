@@ -730,6 +730,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/i18n",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/i18n",
+      "description": "Pure-Lin internationalization library with BCP-47 locale parsing & fallback chains, CLDR cardinal/ordinal plural rules, safe named interpolation, and TOML/JSON/KV/@Embed bundle loaders.",
+      "description_zh": "纯 Lin 国际化（i18n）库：支持 BCP-47 语言标签解析与回退链、CLDR 基数/序数复数规则、安全命名插值与 TOML/JSON/KV/@Embed 资源包加载。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:12:57Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/image",
       "vers": "0.2.3",
       "git": "https://github.com/lin-community/image",
