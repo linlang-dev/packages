@@ -536,6 +536,19 @@
       "pure": true
     },
     {
+      "name": "lin-community/edge",
+      "vers": "0.3.1",
+      "git": "https://github.com/lin-community/edge",
+      "description": "Pure-Lin all-in-one edge proxy (v0.3) powered by smart-http L7 ingress/radix router, quic HTTP/3 + Alt-Svc, TLS 1.3 (+mTLS) & GM/T 0024 SM2 dual-cert TLCP, WebSocket/gRPC/streaming proxy, Nacos/etcd discovery, OTel tracing, 2-tier CDN with Singleflight, lin-fn, zero-CDN svg/icons/chart/loom-ui dashboard, and Prometheus metrics.",
+      "description_zh": "纯 Lin 一体化边缘代理（v0.3），集成 smart-http 高性能 L7 接入/基数树路由核心、quic HTTP/3 与 Alt-Svc、TLS 1.3（含双向 mTLS）与国密 GM/T 0024 SM2 双证书 TLCP、WebSocket/gRPC/流式转发、Nacos/etcd 动态上游、OpenTelemetry 链路追踪、二级 CDN 与 Singleflight、lin-fn、零 CDN svg/icons/chart/loom-ui 运维大盘与 Prometheus 指标。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T12:09:30Z",
+      "bins": [
+        "edge"
+      ],
+      "pure": true
+    },
+    {
       "name": "lin-community/encoding",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/encoding",
