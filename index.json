@@ -84,6 +84,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/arrow",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/arrow",
+      "description": "Pure-Lin Apache Arrow columnar memory format, zero-copy buffers & validity bitmaps, typed & nested arrays, RecordBatch, Arrow IPC stream/file codec, and vectorized compute kernels.",
+      "description_zh": "纯 Lin Apache Arrow 列式内存格式、零拷贝缓冲区与空值位图、强类型及嵌套数组、RecordBatch、Arrow IPC 流/文件编解码与向量化计算内核。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T12:44:25Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/asn1",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/asn1",
