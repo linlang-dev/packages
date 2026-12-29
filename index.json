@@ -650,6 +650,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/gui-kit",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/gui-kit",
+      "description": "Pure-Lin zero-dependency native desktop composite UI widget library with UiSurface DIP trait and deterministic SoftwareSurface.",
+      "description_zh": "纯 Lin 零依赖原生桌面复合 UI 组件库，内置 UiSurface 依赖倒置 Trait 与确定性无头 SoftwareSurface 光栅后端。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T10:58:48Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/gzip",
       "vers": "0.3.0",
       "git": "https://github.com/lin-community/gzip",
