@@ -1280,6 +1280,16 @@
       "indexed_at": "2026-12-29T11:09:07Z"
     },
     {
+      "name": "lin-community/opcua",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/opcua",
+      "description": "Pure-Lin OPC UA Binary Protocol (IEC 62541) Sans-IO codec, SecureChannel/Session/Subscription state machines, and smart-socket TCP transport adapter.",
+      "description_zh": "纯 Lin OPC UA 二进制协议（IEC 62541）Sans-IO 编解码器、SecureChannel/Session/Subscription 状态机与 smart-socket TCP 传输适配器。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-29T11:41:59Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/openal",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/openal",
