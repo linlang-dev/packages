@@ -534,12 +534,12 @@
     },
     {
       "name": "lin-community/dts",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/dts",
       "description": "Pure-Lin std.gen TypeScript .d.ts declaration generator for Lin WebAssembly and ES Module JS exports.",
       "description_zh": "基于 std.gen 的纯 Lin TypeScript .d.ts 类型声明生成器，面向 WebAssembly 与 ES Module JS 导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:08:02Z",
+      "indexed_at": "2026-12-30T02:09:19Z",
       "pure": true
     },
     {
@@ -704,12 +704,12 @@
     },
     {
       "name": "lin-community/gb28181",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/gb28181",
       "description": "Pure-Lin GB/T 28181-2016/2022 & GB 35114 video surveillance signaling and media protocol library: Sans-IO SIP core, MD5/SHA-256/SM3 Digest auth with replay guard, MANSCDP XML & 8-byte PTZ codec, GB28181 SDP, RFC 4571 & MPEG-PS over RTP muxer/demuxer, and smart-socket TCP/TLS/TLCP transport.",
       "description_zh": "纯 Lin 实现的 GB/T 28181-2016/2022 与 GB 35114 视频监控信令与媒体协议库：Sans-IO SIP 信令核、支持 MD5/SHA-256/国密 SM3 与防重放的 Digest 认证、MANSCDP XML 与 8 字节 PTZ 编解码、GB28181 SDP、RFC 4571 与 MPEG-PS over RTP 复用/解复用及 smart-socket TCP/TLS/TLCP 传输适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:52:17Z",
+      "indexed_at": "2026-12-30T02:09:38Z",
       "pure": true
     },
     {
@@ -811,12 +811,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.8.2",
+      "vers": "0.8.3",
       "git": "https://github.com/lin-community/grove",
       "description": "Pure-Lin batteries-included standard extension kit (32 modules, 38 optional direct deps, zero FFI) with native Lin [features] for zero-dependency core builds, slim default, or opt-in net/tls-native/gm/quic/auth/ops/compress-extra/render.",
       "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（32 模块、38 可选直接依赖、零 FFI），支持原生 Lin [features] 零外部依赖核构建、轻量默认集，以及按需启用 net/tls-native/gm/quic/auth/ops/compress-extra/render。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T18:28:59Z",
+      "indexed_at": "2026-12-30T02:09:51Z",
       "pure": true
     },
     {
@@ -1100,12 +1100,12 @@
     },
     {
       "name": "lin-community/lin-link",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/lin-link",
       "description": "Pure-Lin weak-network transport core: 16B aligned zero-copy framing, X25519 + AES-256-GCM E2EE with 64-bit ReplayWindow, adaptive RS/XOR FEC (via erasure), RFC 5389 STUN/ICE-lite with stateless anti-amplification cookies, and HoL-free multi-stream mux with AIMD congestion control.",
       "description_zh": "纯 Lin 弱网打洞与加密传输核心库：16B 对齐零拷贝帧头、X25519 + AES-256-GCM 端到端加密与 64 位防重放窗口、基于 erasure 的自适应 RS/XOR FEC 抗丢包引擎、RFC 5389 STUN/ICE-lite 与无状态防放大 Cookie 以及无队头阻塞多路流复用与 AIMD 拥塞控制。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:14:22Z",
+      "indexed_at": "2026-12-30T02:10:21Z",
       "pure": true
     },
     {
@@ -1419,12 +1419,12 @@
     },
     {
       "name": "lin-community/nmea",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/nmea",
       "description": "Zero-GC pure-Lin bare-metal NMEA 0183 streaming parser/formatter and NMEA 2000 (ISO 11783 / J1939) PGN & Fast-Packet codec over can.",
       "description_zh": "零 GC 纯 Lin 裸机 NMEA 0183 流式解析/格式化器与基于 can 的 NMEA 2000（ISO 11783 / J1939）PGN 与 Fast-Packet 多帧编解码库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:41:10Z",
+      "indexed_at": "2026-12-30T02:10:49Z",
       "pure": true
     },
     {
@@ -1606,12 +1606,12 @@
     },
     {
       "name": "lin-community/player",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/player",
       "description": "Pure-Lin zero-dependency cross-platform media player engine with VideoCodec/AudioCodec DIP traits, audio master-clock A/V sync, YUV420->RGBA8888 conversion, 3-band EQ, and LRC lyric sync.",
       "description_zh": "纯 Lin 零依赖跨端音视频播放器核，定义 VideoCodec/AudioCodec 依赖倒置 Trait，内置音频主时钟音画同步、YUV420 转 RGBA8888、三段 EQ、VU 电平表与 LRC 歌词同步。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:20:57Z",
+      "indexed_at": "2026-12-30T02:11:05Z",
       "pure": true
     },
     {
@@ -1805,12 +1805,12 @@
     },
     {
       "name": "lin-community/replay",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/replay",
       "description": "Pure-Lin deterministic LREP binary frame-input recorder and replayer with CRC32 integrity, optional integer/fixed-point state hashes, and strict pre-allocation limits.",
       "description_zh": "纯 Lin 确定性 LREP 帧输入二进制录制与回放库，支持 CRC32 校验、可选整数/定点数状态哈希以及严格的预分配上限防护。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:09:29Z",
+      "indexed_at": "2026-12-30T02:11:23Z",
       "pure": true
     },
     {
@@ -1953,12 +1953,12 @@
     },
     {
       "name": "lin-community/service",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/service",
       "description": "Pure-Lin unified microservices runtime backbone providing ServiceChassis lifecycle & layered config, Nacos/etcd service discovery & client-side load balancing, resilient outbound governance (circuit breaker/rate limit/idempotent retry), Golden Signals Prometheus + OpenTelemetry W3C tracing, and zero-trust TLS 1.3 mTLS policies.",
       "description_zh": "纯 Lin 统一微服务运行时大动脉底座：提供 ServiceChassis 生命周期与 4 层配置校验、Nacos/etcd 服务注册发现与客户端负载均衡、出站治理管线（熔断/限流/幂等重试）、Golden Signals Prometheus + OpenTelemetry W3C 链路追踪与零信任 TLS 1.3 mTLS 策略。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:56:23Z",
+      "indexed_at": "2026-12-30T02:11:37Z",
       "pure": true
     },
     {
