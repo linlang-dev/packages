@@ -1418,6 +1418,19 @@
       "pure": true
     },
     {
+      "name": "lin-community/oakbox",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/oakbox",
+      "description": "100% Pure-Lin deterministic verification sandbox library (simbox parity): kernel routing/lease/grant/manifest, BLAKE3+SHA-256 world snapshots, multi-world atomic cuts, SQLite WAL crash plans, HTTP/TCP fault proxy, cassette replay, and QMP RR ledger.",
+      "description_zh": "100% 纯 Lin 实现的确定性验证沙盒库（完整对标 simbox）：内核路由/租约/授权/清单、BLAKE3+SHA-256 世界快照、多世界原子切分、SQLite WAL 崩溃计划、HTTP/TCP 故障代理、磁带录制回放与 QMP RR 账本。",
+      "license": "Apache-2.0",
+      "indexed_at": "2026-12-30T11:24:45Z",
+      "bins": [
+        "oakbox"
+      ],
+      "pure": true
+    },
+    {
       "name": "lin-community/oauth2",
       "vers": "0.2.4",
       "git": "https://github.com/lin-community/oauth2",
