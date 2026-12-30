@@ -840,12 +840,12 @@
     },
     {
       "name": "lin-community/gui",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/gui",
       "description": "Pure-Lin GPUI-paradigm direct UI core engine and immediate-mode cross-platform GUI library with macOS Native Crisp theme, 6-primitive Scene + SDF/GPU dual backend, TrueType/CJK text atlas, and virtualized UniformList.",
       "description_zh": "纯 Lin GPUI 范式直连 UI 核心引擎与即时模式跨平台 GUI 库，内置 macOS Native Crisp 主题、6 图元 Scene 与 SDF/GPU 双后端、TrueType/CJK 字形图集与虚拟化 UniformList。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:37:40Z",
+      "indexed_at": "2026-12-30T07:50:20Z",
       "pure": true
     },
     {
