@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "packages": [
     {
       "name": "izouxv/lin-grpc",
@@ -180,12 +180,12 @@
     },
     {
       "name": "lin-community/barcode",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/barcode",
       "description": "Pure-Lin ZXing-grade QR Code (V1-40) and 1D barcode (EAN/UPC/Code128/GS1-128/Code39/Code93/ITF/Codabar) encoder, distorted-image decoder, SIMD hybrid binarizer, payload parsers, and safe SVG/ASCII/RGBA renderers.",
       "description_zh": "纯 Lin ZXing 级全能二维码（V1-40）与 1D 条码（EAN/UPC/Code128/GS1-128/Code39/Code93/ITF/Codabar）编解码引擎，含 SIMD 自适应二值化、透视畸变定位纠错、业务载荷协议与安全渲染器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:51:29Z",
+      "indexed_at": "2026-12-30T01:47:35Z",
       "pure": true
     },
     {
@@ -232,12 +232,12 @@
     },
     {
       "name": "lin-community/bridge-core",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/bridge-core",
       "description": "Pure-Lin shared IR, source extraction, FFI validation, CLI binding, and std.gen runner core for mobile and native bridge generators.",
       "description_zh": "面向移动与原生桥接生成器的纯 Lin 共享 IR、源码提取、FFI 校验、CLI 绑定与 std.gen 运行核心。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:39Z",
+      "indexed_at": "2026-12-30T01:47:42Z",
       "pure": true
     },
     {
@@ -272,22 +272,22 @@
     },
     {
       "name": "lin-community/can",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/can",
       "description": "Pure Lin @NoGC CAN 2.0A/2.0B/CAN-FD frame codec and DBC signal parser/encoder.",
       "description_zh": "纯 Lin @NoGC CAN 2.0A/2.0B/CAN-FD 帧编解码与 DBC 信号解析/编码库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:49Z",
+      "indexed_at": "2026-12-30T01:47:47Z",
       "pure": true
     },
     {
       "name": "lin-community/captcha",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/captcha",
       "description": "Pure-Lin captcha library generating distorted alphanumeric text, arithmetic math, and slider puzzle cutout PNGs via draw2d/image, with stateless HMAC-SHA256 ChallengeTokens (ConstantTimeEq, TTL, slider tolerance) and bounded anti-replay ReplayCache.",
       "description_zh": "纯 Lin 验证码库，基于 draw2d 与 image 生成扭曲字符、算术数学题及滑块拼图缺口 PNG，提供基于 HMAC-SHA256（ConstantTimeEq、TTL 过期与滑块容差窗口）的无状态签名令牌与有界防重放 ReplayCache。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:45:42Z",
+      "indexed_at": "2026-12-30T01:47:49Z",
       "pure": true
     },
     {
@@ -595,12 +595,12 @@
     },
     {
       "name": "lin-community/energy",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/energy",
       "description": "Pure-Lin power and energy telemetry protocol suite: IEC 60870-5-104, DL/T 645-2007, OCPP 1.6J/2.0.1 JSON-RPC, IEC 61850 MMS-lite BER/TLV, and smart-socket TCP adapters.",
       "description_zh": "纯 Lin 电力与能源遥测协议套件：支持 IEC 60870-5-104、DL/T 645-2007 智能电表、OCPP 1.6J/2.0.1 充电桩 JSON-RPC、IEC 61850 MMS-lite BER/TLV 帧及 smart-socket TCP 适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:13:25Z",
+      "indexed_at": "2026-12-30T01:48:18Z",
       "pure": true
     },
     {
@@ -714,12 +714,12 @@
     },
     {
       "name": "lin-community/gen-kit",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/gen-kit",
       "description": "Pure-Lin deterministic source-code writer, escaping, casing, and identifier/keyword helpers for std.gen generators.",
       "description_zh": "面向 std.gen 生成器的纯 Lin 确定性源码写入、转义、大小写与标识符/关键字工具库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:43Z",
+      "indexed_at": "2026-12-30T01:48:29Z",
       "pure": true
     },
     {
@@ -743,12 +743,12 @@
     },
     {
       "name": "lin-community/git",
-      "vers": "0.1.1",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/git",
       "description": "Pure-Lin Git repository engine: SHA-1 object store, zlib codec, Packfile v2 & .idx v2 (OFS_DELTA/REF_DELTA), DIRC index v2/v3, refs/rev-parse, tree diff, and Smart HTTP pkt-line protocol.",
       "description_zh": "纯 Lin 实现的 Git 核心引擎：SHA-1 对象存储、zlib 编解码、Packfile v2 与 .idx v2（含 OFS_DELTA/REF_DELTA 还原）、DIRC index v2/v3、引用与 rev-parse、树差异对比及 Smart HTTP pkt-line 协议。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:07:53Z",
+      "indexed_at": "2026-12-30T01:48:34Z",
       "pure": true
     },
     {
@@ -1217,12 +1217,12 @@
     },
     {
       "name": "lin-community/magic-mime",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/magic-mime",
       "description": "Pure-Lin zero-dependency @NoGC file magic-byte type sniffer and anti-spoofing/anti-polyglot upload validator.",
       "description_zh": "纯 Lin 零外部依赖 @NoGC 文件头魔数类型嗅探与防伪造/防多态上传校验库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:29:53Z",
+      "indexed_at": "2026-12-30T01:49:16Z",
       "pure": true
     },
     {
@@ -1973,12 +1973,12 @@
     },
     {
       "name": "lin-community/smart-mqtt",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/smart-mqtt",
       "description": "Pure-Lin single-binary lightweight MQTT 3.1.1 / 5.0 broker (Mosquitto-lite + embeddable library) built on smart-socket and mqtt.",
       "description_zh": "基于 smart-socket 与 mqtt 构建的纯 Lin 单二进制轻量 MQTT 3.1.1 / 5.0 Broker（Mosquitto 平替 + 可内嵌库）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:53:50Z",
+      "indexed_at": "2026-12-30T01:50:22Z",
       "bins": [
         "smart-mqtt"
       ],
@@ -2434,12 +2434,12 @@
     },
     {
       "name": "lin-community/webrtc",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/webrtc",
       "description": "Pure-Lin WebRTC WHIP/WHEP & SFU core: STUN/ICE-Lite, SDP, DTLS 1.2/1.3, SRTP/SRTCP (AES-GCM & AES-CM-HMAC-SHA1-80), RTCP NACK/PLI/FIR, and RS-FEC.",
       "description_zh": "纯 Lin WebRTC WHIP/WHEP 与 SFU 核心协议库：STUN/ICE-Lite、SDP 协商、DTLS 1.2/1.3、SRTP/SRTCP（AES-GCM 与 AES-CM-HMAC-SHA1-80）、RTCP NACK/PLI/FIR 及 RS-FEC 抗丢包恢复。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:20:17Z",
+      "indexed_at": "2026-12-30T01:51:04Z",
       "pure": true
     },
     {
