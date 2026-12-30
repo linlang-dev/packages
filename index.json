@@ -900,12 +900,12 @@
     },
     {
       "name": "lin-community/hvf",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/hvf",
       "description": "macOS Hypervisor.framework backend implementing vmm.backend.HypervisorBackend via dynload dynamic symbol resolution with zero hard-linked frameworks.",
       "description_zh": "基于 dynload 动态符号解析实现 vmm.backend.HypervisorBackend 契约的 macOS Hypervisor.framework 虚拟化后端，无需静态硬链接系统框架。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:40:08Z"
+      "indexed_at": "2026-12-30T03:41:58Z"
     },
     {
       "name": "lin-community/i18n",
@@ -1068,12 +1068,12 @@
     },
     {
       "name": "lin-community/kvm",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/kvm",
       "description": "Linux /dev/kvm ioctl hypervisor backend implementing vmm.backend.HypervisorBackend via dynload with exact x86_64/aarch64 UAPI ioctl numbers and kvm_run ABI layouts.",
       "description_zh": "基于 dynload 实现 vmm.backend.HypervisorBackend 契约的 Linux /dev/kvm ioctl 虚拟化后端，提供精确的 x86_64/aarch64 UAPI ioctl 编号与 kvm_run 内存布局。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:40:22Z"
+      "indexed_at": "2026-12-30T03:42:15Z"
     },
     {
       "name": "lin-community/ldap",
