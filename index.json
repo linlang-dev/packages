@@ -2018,12 +2018,12 @@
     },
     {
       "name": "lin-community/ssh",
-      "vers": "0.1.2",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/ssh",
       "description": "Pure-Lin RFC 4251-4254 SSH-2 client with curve25519-sha256, AEAD transport, Fail-Closed known_hosts, multiplexed session channels, and SFTP v3",
       "description_zh": "纯 Lin RFC 4251-4254 SSH-2 客户端库，支持 curve25519-sha256、AEAD 加密传输、默认 Fail-Closed known_hosts、多路复用会话通道与 SFTP v3",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:41:06Z",
+      "indexed_at": "2026-12-30T11:54:06Z",
       "pure": true
     },
     {
@@ -2058,12 +2058,12 @@
     },
     {
       "name": "lin-community/sysinfo",
-      "vers": "0.1.4",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/sysinfo",
       "description": "Zero-dependency pure-Lin cross-platform system info library with Linux /proc, macOS sysctl/vm_stat/ps, and Windows CIM collectors.",
       "description_zh": "零依赖纯 Lin 跨平台系统监控库，支持 Linux /proc、macOS sysctl/vm_stat/ps 与 Windows CIM 真实采集。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:55:15Z",
+      "indexed_at": "2026-12-30T11:54:12Z",
       "pure": true
     },
     {
@@ -2297,12 +2297,12 @@
     },
     {
       "name": "lin-community/vmm",
-      "vers": "0.1.1",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/vmm",
-      "description": "Platform-agnostic pure-Lin microVM orchestrator freezing the HypervisorBackend DIP trait with GuestMemory, ELF64/raw boot loader, VirtIO MMIO v2 devices (Console/Blk/Net/Rng), and offline MockHypervisorBackend.",
-      "description_zh": "平台无关纯 Lin 微型虚拟机（microVM）编排器，冻结 HypervisorBackend DIP 契约，内置 GuestMemory 内存管理、ELF64/裸内核加载器、VirtIO MMIO v2 设备（Console/Blk/Net/Rng）与离线 MockHypervisorBackend。",
+      "description": "Platform-agnostic pure-Lin microVM orchestrator freezing the HypervisorBackend DIP trait with GuestMemory, ELF64/Mach-O/raw boot loader, VirtIO MMIO v2 devices, QMP/icount RR codec, QCOW2 header/chain validator, and VM host profiles.",
+      "description_zh": "平台无关纯 Lin 微型虚拟机（microVM）编排器，冻结 HypervisorBackend DIP 契约，内置 GuestMemory、ELF64/Mach-O/裸内核加载器、VirtIO MMIO v2 设备、QMP 与 icount RR 编解码、QCOW2 镜像头与依赖链校验及主机配置画像。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T03:22:43Z",
+      "indexed_at": "2026-12-30T11:54:38Z",
       "pure": true
     },
     {
