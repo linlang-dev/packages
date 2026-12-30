@@ -404,16 +404,6 @@
       "pure": true
     },
     {
-      "name": "lin-community/crypto",
-      "vers": "0.3.1",
-      "git": "https://github.com/lin-community/crypto",
-      "description": "Pure-Lin modern cryptography primitives: AES-128/192/256-GCM, ChaCha20-Poly1305, XChaCha20-Poly1305, X25519, Ed25519, SHA-256/384/512, HMAC, HKDF, and PBKDF2.",
-      "description_zh": "纯 Lin 现代密码学原语库，涵盖 AES-128/192/256-GCM、ChaCha20-Poly1305、XChaCha20-Poly1305、X25519、Ed25519、SHA-256/384/512、HMAC、HKDF 与 PBKDF2。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:45:55Z",
-      "pure": true
-    },
-    {
       "name": "lin-community/csv",
       "vers": "0.2.3",
       "git": "https://github.com/lin-community/csv",
@@ -876,16 +866,6 @@
       "description_zh": "零依赖纯 Lin 单遍词法语法高亮库，支持 10 种语言、XSS 安全 HTML（亮/暗双主题 CSS）与 24-bit ANSI 终端输出。",
       "license": "Apache-2.0",
       "indexed_at": "2026-12-29T18:29:07Z",
-      "pure": true
-    },
-    {
-      "name": "lin-community/hmac",
-      "vers": "0.2.2",
-      "git": "https://github.com/lin-community/hmac",
-      "description": "Pure-Lin SHA-224/256/384/512, MD5, BLAKE2s, HMAC (RFC 2104/2202/4231), constant-time verification, and HKDF.",
-      "description_zh": "纯 Lin 实现的 SHA-224/256/384/512、MD5、BLAKE2s、HMAC 消息认证码与 HKDF 密钥派生库。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T13:46:38Z",
       "pure": true
     },
     {
@@ -1615,16 +1595,6 @@
       "pure": true
     },
     {
-      "name": "lin-community/png",
-      "vers": "0.1.3",
-      "git": "https://github.com/lin-community/png",
-      "description": "Pure-Lin PNG image encoder and decoder supporting 8-bit color types and all 5 filters.",
-      "description_zh": "纯 Lin 实现的 PNG 图像编解码库，支持常见 8 位色彩类型与全部 5 种扫描行滤波器。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:53:23Z",
-      "pure": true
-    },
-    {
       "name": "lin-community/pointcloud",
       "vers": "0.1.2",
       "git": "https://github.com/lin-community/pointcloud",
@@ -1695,16 +1665,6 @@
       "pure": true
     },
     {
-      "name": "lin-community/prop-test",
-      "vers": "0.1.1",
-      "git": "https://github.com/lin-community/prop-test",
-      "description": "Zero-dependency pure-Lin property-based testing with deterministic SplitMix64 RNG, composable generators, automatic shrinking, and bounded state-machine model checking.",
-      "description_zh": "零依赖纯 Lin 属性测试库，提供确定性 SplitMix64 随机数、可组合生成器、自动最小反例缩减（Shrinking）与有界状态机模型检查。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-23T23:53:34Z",
-      "pure": true
-    },
-    {
       "name": "lin-community/protobuf",
       "vers": "0.1.12",
       "git": "https://github.com/lin-community/protobuf",
@@ -1712,16 +1672,6 @@
       "description_zh": "纯 Lin 实现的 Protocol Buffers（proto2/proto3）二进制线协议编解码器、.proto 模式解析器与 std.gen 代码生成器。",
       "license": "Apache-2.0",
       "indexed_at": "2026-12-30T06:03:47Z",
-      "pure": true
-    },
-    {
-      "name": "lin-community/qr",
-      "vers": "0.1.2",
-      "git": "https://github.com/lin-community/qr",
-      "description": "Pure-Lin, zero-dependency ISO/IEC 18004 QR Code Version 1-40 and Code128 barcode encoder with SVG/ASCII/RGBA output.",
-      "description_zh": "纯 Lin 零依赖 ISO/IEC 18004 QR Code 1-40 版与 Code128 条码编码器，支持 SVG/ASCII/RGBA 输出。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:53:31Z",
       "pure": true
     },
     {
@@ -2025,16 +1975,6 @@
       "pure": true
     },
     {
-      "name": "lin-community/sprout",
-      "vers": "0.1.1",
-      "git": "https://github.com/lin-community/sprout",
-      "description": "Pure-Lin zero-reflection, white-box scan-resistant enterprise application framework built on grove.web.",
-      "description_zh": "架在 grove.web 之上的纯 Lin 零反射、白盒抗扫描企业级应用骨架框架。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:53:54Z",
-      "pure": true
-    },
-    {
       "name": "lin-community/sql-builder",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/sql-builder",
@@ -2214,18 +2154,6 @@
       "pure": true
     },
     {
-      "name": "lin-community/tram",
-      "vers": "0.3.0",
-      "git": "https://github.com/lin-community/tram",
-      "description": "AI-native, stateless-first full-stack web framework for Lin with vertical slices, @Embed rolling migrations, tri-mode UI, and opt-in MLPS3/GM-TLCP/PQC compliance.",
-      "description_zh": "面向 Lin 的 AI-Native 无状态全栈 Web 框架，内置纵向切片、@Embed 滚动迁移、三态前端与可选三级等保/国密 TLCP/抗量子合规栈。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T12:07:01Z",
-      "bins": [
-        "tram"
-      ]
-    },
-    {
       "name": "lin-community/tsdb-ring",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/tsdb-ring",
@@ -2384,16 +2312,6 @@
       "indexed_at": "2026-12-30T06:04:42Z"
     },
     {
-      "name": "lin-community/web-api",
-      "vers": "0.2.0",
-      "git": "https://github.com/lin-community/web-api",
-      "description": "Pure-Lin browser Web APIs command protocol & JS/WASM host bridge for DOM, Canvas 2D, Fetch, WebAudio, Storage, and Timers.",
-      "description_zh": "纯 Lin 实现的浏览器 Web API 命令协议与 JS/WASM 宿主桥接库，覆盖 DOM、Canvas 2D、Fetch、WebAudio、Storage 与定时器。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T10:56:28Z",
-      "pure": true
-    },
-    {
       "name": "lin-community/web-kit",
       "vers": "0.2.6",
       "git": "https://github.com/lin-community/web-kit",
@@ -2440,16 +2358,6 @@
       "description_zh": "纯 Lin WebRTC WHIP/WHEP 与 SFU 核心协议库：STUN/ICE-Lite、SDP 协商、DTLS 1.2/1.3、SRTP/SRTCP（AES-GCM 与 AES-CM-HMAC-SHA1-80）、RTCP NACK/PLI/FIR 及 RS-FEC 抗丢包恢复。",
       "license": "Apache-2.0",
       "indexed_at": "2026-12-30T01:51:04Z",
-      "pure": true
-    },
-    {
-      "name": "lin-community/webui",
-      "vers": "0.2.0",
-      "git": "https://github.com/lin-community/webui",
-      "description": "Pure-Lin reactive Web UI component framework with Signals, keyed VDOM diff/patch, XSS-safe SSR HTML rendering, and JS/WASM hydration.",
-      "description_zh": "纯 Lin 响应式 Web UI 组件框架，提供 Signals 细粒度响应式、带 Key 的虚拟 DOM Diff/Patch、XSS 安全 SSR HTML 渲染及 JS/WASM 浏览器挂载水合桥接。",
-      "license": "Apache-2.0",
-      "indexed_at": "2026-12-24T10:56:33Z",
       "pure": true
     },
     {
