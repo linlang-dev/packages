@@ -2356,12 +2356,12 @@
     },
     {
       "name": "lin-community/vmm",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/vmm",
       "description": "Platform-agnostic pure-Lin microVM orchestrator freezing the HypervisorBackend DIP trait with GuestMemory, ELF64/raw boot loader, VirtIO MMIO v2 devices (Console/Blk/Net/Rng), and offline MockHypervisorBackend.",
       "description_zh": "平台无关纯 Lin 微型虚拟机（microVM）编排器，冻结 HypervisorBackend DIP 契约，内置 GuestMemory 内存管理、ELF64/裸内核加载器、VirtIO MMIO v2 设备（Console/Blk/Net/Rng）与离线 MockHypervisorBackend。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:22:56Z",
+      "indexed_at": "2026-12-30T03:22:43Z",
       "pure": true
     },
     {
