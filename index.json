@@ -223,12 +223,12 @@
     },
     {
       "name": "lin-community/ble",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/ble",
       "description": "Cross-OS BLE GATT central and scanner adapter with 16/32/128-bit UUIDs, AD-structure parser, ScanFilter, connection state machine, BleAdapter DIP trait, MockBleAdapter, and dynload native shim bridge.",
       "description_zh": "跨平台 BLE GATT 中心设备与扫描适配器：支持 16/32/128 位 UUID、蓝牙 Core Spec AD 结构解析器、扫描过滤、连接状态机、BleAdapter 依赖倒置抽象、MockBleAdapter 与基于 dynload 的原生桥接。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:39:20Z"
+      "indexed_at": "2026-12-30T02:30:00Z"
     },
     {
       "name": "lin-community/bridge-core",
@@ -322,12 +322,12 @@
     },
     {
       "name": "lin-community/cli-gen",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/cli-gen",
       "description": "Pure-Lin std.gen source generator for strongly typed CLI argument parsing, help text, and subcommand dispatch.",
       "description_zh": "基于 std.gen 的纯 Lin 命令行源码生成器，为注解结构体生成强类型参数解析、帮助文本与子命令分发。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:52:53Z",
+      "indexed_at": "2026-12-30T02:30:08Z",
       "pure": true
     },
     {
@@ -455,12 +455,12 @@
     },
     {
       "name": "lin-community/derive",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/derive",
       "description": "Pure-Lin std.gen source generator for @Debug, @Clone, @Builder, and @Eq struct and enum derivations.",
       "description_zh": "基于 std.gen 的纯 Lin 派生代码生成器，支持 @Debug、@Clone、@Builder 与 @Eq 自动生成。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:19:30Z",
+      "indexed_at": "2026-12-30T02:30:18Z",
       "pure": true
     },
     {
@@ -645,12 +645,12 @@
     },
     {
       "name": "lin-community/faker",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/faker",
       "description": "Deterministic, zero-dependency fake data generator (en / zh-CN) with injected RNG.",
       "description_zh": "确定性的零依赖假数据生成库（支持 en / zh-CN），使用注入式 RNG。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T10:53:35Z",
+      "indexed_at": "2026-12-30T02:30:32Z",
       "pure": true
     },
     {
@@ -959,12 +959,12 @@
     },
     {
       "name": "lin-community/input",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/input",
       "description": "Pure-Lin zero-dependency deterministic input action-mapping state machine with edge lifecycles, deadzone normalization, mouse, multi-touch, and gamepad state.",
       "description_zh": "纯 Lin 零依赖确定性输入动作映射状态机，提供按键边沿生命周期、摇杆死区归一化、鼠标滚轮、多点触摸与手柄状态跟踪。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:20:10Z",
+      "indexed_at": "2026-12-30T02:30:54Z",
       "pure": true
     },
     {
@@ -989,12 +989,12 @@
     },
     {
       "name": "lin-community/iso7816",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/iso7816",
       "description": "Pure-Lin compliant ISO 7816-3/4 smart card protocol core: APDU codec, ATR parser, BER-TLV codec, CardTransport DIP trait, CardSession chaining/PIN verification, and PIV (NIST SP 800-73) public object reader.",
       "description_zh": "纯 Lin 合规 ISO 7816-3/4 智能卡协议核心库：支持 APDU 编解码、ATR 解析、BER-TLV 编解码、CardTransport DIP 抽象、CardSession 分片续传/授权 PIN 校验与 PIV (NIST SP 800-73) 公开对象读取。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:14:09Z",
+      "indexed_at": "2026-12-30T02:30:57Z",
       "pure": true
     },
     {
@@ -1188,12 +1188,12 @@
     },
     {
       "name": "lin-community/loom",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/loom",
       "description": "Zero-VDOM fine-grained reactive web UI framework for Lin, inspired by Vue 3 Vapor Mode.",
       "description_zh": "面向 Lin 的零 VDOM 细粒度响应式 Web UI 框架，灵感源自 Vue 3 Vapor Mode。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:57:51Z"
+      "indexed_at": "2026-12-30T02:31:10Z"
     },
     {
       "name": "lin-community/loom-ui",
@@ -1409,12 +1409,12 @@
     },
     {
       "name": "lin-community/net-pkt",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/net-pkt",
       "description": "Zero-GC pure-Lin L2-L4 network packet parser, builder, flow inspector, and RFC checksum kernel.",
       "description_zh": "零 GC 纯 Lin L2-L4 网络数据包解析器、构造器、流五元组检查与 RFC 校验和核心库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:01:13Z",
+      "indexed_at": "2026-12-30T02:31:26Z",
       "pure": true
     },
     {
@@ -1547,12 +1547,12 @@
     },
     {
       "name": "lin-community/pcsc",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/pcsc",
-      "description": "Cross-OS PC/SC smart card reader transport implementing iso7816.CardTransport via dynload 0.1.5 over PCSC.framework, libpcsclite.so.1, and winscard.dll.",
-      "description_zh": "跨平台 PC/SC 智能卡读卡器传输层，基于 dynload 0.1.5 动态加载 PCSC.framework / libpcsclite.so.1 / winscard.dll 并完整实现 iso7816.CardTransport。",
+      "description": "Cross-OS PC/SC smart card reader transport implementing iso7816.CardTransport via dynload over PCSC.framework, libpcsclite.so.1, and winscard.dll.",
+      "description_zh": "跨平台 PC/SC 智能卡读卡器传输层，基于 dynload 动态加载 PCSC.framework / libpcsclite.so.1 / winscard.dll 并完整实现 iso7816.CardTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T14:53:16Z"
+      "indexed_at": "2026-12-30T02:31:36Z"
     },
     {
       "name": "lin-community/pdf",
@@ -1944,12 +1944,12 @@
     },
     {
       "name": "lin-community/serial",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/serial",
       "description": "Cross-OS serial/UART port adapter with SerialPort DIP trait, LoopbackSerialPort, NMEA 0183 and Modbus RTU framing helpers, and dynload POSIX termios / Win32 bridge.",
       "description_zh": "跨平台串口/UART 适配器：提供 SerialPort 依赖倒置抽象、LoopbackSerialPort 回环实现、NMEA 0183 与 Modbus RTU 帧处理辅助函数，以及基于 dynload 的 POSIX termios / Win32 动态桥。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:41:26Z"
+      "indexed_at": "2026-12-30T02:32:03Z"
     },
     {
       "name": "lin-community/service",
@@ -2267,12 +2267,12 @@
     },
     {
       "name": "lin-community/uds",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/uds",
       "description": "Zero-GC pure-Lin bare-metal ISO-TP (ISO 15765-2), UDS (ISO 14229-1) with read-only safety policy lock, and OBD-II (SAE J1979) codec over can.",
       "description_zh": "零 GC 纯 Lin 裸机 ISO-TP（ISO 15765-2）、内置只读安全策略锁的 UDS（ISO 14229-1）与基于 can 的 OBD-II（SAE J1979）诊断协议库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T11:45:57Z",
+      "indexed_at": "2026-12-30T02:32:25Z",
       "pure": true
     },
     {
