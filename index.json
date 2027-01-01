@@ -282,12 +282,12 @@
     },
     {
       "name": "lin-community/captcha",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/captcha",
       "description": "Pure-Lin captcha library generating distorted alphanumeric text, arithmetic math, and slider puzzle cutout PNGs via draw2d/image, with stateless HMAC-SHA256 ChallengeTokens (ConstantTimeEq, TTL, slider tolerance) and bounded anti-replay ReplayCache.",
       "description_zh": "纯 Lin 验证码库，基于 draw2d 与 image 生成扭曲字符、算术数学题及滑块拼图缺口 PNG，提供基于 HMAC-SHA256（ConstantTimeEq、TTL 过期与滑块容差窗口）的无状态签名令牌与有界防重放 ReplayCache。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T01:47:49Z",
+      "indexed_at": "2027-01-01T08:47:54Z",
       "pure": true
     },
     {
@@ -312,12 +312,12 @@
     },
     {
       "name": "lin-community/chart",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/chart",
       "description": "Pure-Lin SVG and anti-aliased PNG charting library supporting Line, Bar, Area, Scatter, Pie, Nice-Number auto scales, and three editorial themes.",
       "description_zh": "纯 Lin 数据图表渲染库，支持矢量 SVG 与抗锯齿 PNG 双后端、折线/柱状/面积/散点/饼图、Nice-Number 自动刻度及三套现代主题。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:39:06Z",
+      "indexed_at": "2027-01-01T08:47:58Z",
       "pure": true
     },
     {
@@ -595,12 +595,12 @@
     },
     {
       "name": "lin-community/engine-io",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/engine-io",
       "description": "Pure-Lin Engine.IO protocol v4 server transport: HTTP long-polling, WebSocket, heartbeat, binary messages, pre-encoded broadcast, native TLS 1.3, and polling-to-WebSocket upgrade.",
       "description_zh": "纯 Lin 实现的 Engine.IO v4 服务端传输层：HTTP 长轮询、WebSocket、心跳、二进制消息、预编码广播、原生 TLS 1.3 与 polling 到 WebSocket 升级。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:02:10Z",
+      "indexed_at": "2027-01-01T08:48:20Z",
       "pure": true
     },
     {
@@ -615,12 +615,12 @@
     },
     {
       "name": "lin-community/etcd",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/etcd",
       "description": "Pure-Lin etcd v3 client over gRPC/HTTP2: KV (Range/Put/Delete/Txn), Lease (Grant/KeepAliveOnce/Revoke), incremental WatchStream, and atomic Lease+Txn CAS distributed Mutex.",
       "description_zh": "纯 Lin etcd v3 gRPC/HTTP2 客户端：KV（Range/Put/Delete/Txn）、Lease 租约、长连增量 WatchStream 及基于 Lease+Txn CAS 的分布式原子锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T20:04:51Z",
+      "indexed_at": "2027-01-01T08:48:23Z",
       "pure": true
     },
     {
@@ -840,12 +840,12 @@
     },
     {
       "name": "lin-community/gui-kit",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/gui-kit",
       "description": "Pure-Lin GPUI-Component desktop widget library powered by gui@0.3.0 with macOS Native Crisp default theme, UiSurface DIP trait, and deterministic SoftwareSurface.",
       "description_zh": "基于 gui@0.3.0 的纯 Lin GPUI-Component 原生桌面组件库，默认内置 macOS Native Crisp 主题，并保留 UiSurface 依赖倒置 Trait 与无头 SoftwareSurface。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:58:00Z",
+      "indexed_at": "2027-01-01T08:48:42Z",
       "pure": true
     },
     {
@@ -1136,12 +1136,12 @@
     },
     {
       "name": "lin-community/lindb",
-      "vers": "0.3.5",
+      "vers": "0.3.6",
       "git": "https://github.com/lin-community/lindb",
       "description": "Pure-Lin embeddable single-file relational database and PostgreSQL Wire v3.0 server (v0.3) powered by smart-socket (Protocol, SharedBytes, pooled buffers), native TLS 1.3 (+mTLS) SSLRequest upgrade, 4KB Slotted-Page B+Tree, composite indexes, ALTER TABLE, foreign keys, subqueries, CRC32C WAL crash recovery, MVCC, SCRAM-SHA-256, and Prometheus/OTel observability.",
       "description_zh": "纯 Lin 可嵌入单文件关系型数据库与 PostgreSQL v3.0 服务端（v0.3）：基于 smart-socket 统一长连接引擎（Protocol、SharedBytes、池化缓冲区）、原生 TLS 1.3（含双向 mTLS）SSLRequest 升级、4KB 槽页 B+Tree、复合索引、ALTER TABLE、外键级联、子查询、CRC32C WAL 崩溃恢复、MVCC、SCRAM-SHA-256 与 Prometheus/OTel 可观测性。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T07:39:32Z",
+      "indexed_at": "2027-01-01T08:49:05Z",
       "bins": [
         "lindb"
       ],
@@ -1217,12 +1217,12 @@
     },
     {
       "name": "lin-community/mcp",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/mcp",
       "description": "Pure-Lin Model Context Protocol (MCP) SDK: Sans-IO JSON-RPC 2.0 core, McpServer/McpClient, stdio framing, Streamable HTTP/SSE, strict schema checks.",
       "description_zh": "纯 Lin MCP SDK：Sans-IO JSON-RPC 2.0、Server/Client、stdio/HTTP-SSE 与严格 schema 校验。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:03:10Z",
+      "indexed_at": "2027-01-01T08:49:12Z",
       "pure": true
     },
     {
@@ -1549,12 +1549,12 @@
     },
     {
       "name": "lin-community/pdf",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/pdf",
       "description": "Pure-Lin PDF 1.4-2.0 parser, stream filter decoder (Flate/Predictor, ASCIIHex, ASCII85, LZW, RunLength, DCT), ToUnicode CMap CJK/Latin text and coordinate extractor, outlines, metadata, and basic AcroForm reader.",
       "description_zh": "纯 Lin 实现的 PDF 1.4–2.0 解析器，支持传统 XRef/交叉引用流/对象流与增量更新、6 类流滤镜（含 PNG/TIFF Predictor 与 JPEG）、ToUnicode CMap 中英文文本与坐标提取、书签、元数据与基础 AcroForm 读取。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:40:29Z",
+      "indexed_at": "2027-01-01T08:49:39Z",
       "pure": true
     },
     {
@@ -1689,12 +1689,12 @@
     },
     {
       "name": "lin-community/queue",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/queue",
       "description": "Pure-Lin distributed background job queue with JobBroker DIP trait (Memory/Redis/SQL adapters), strict & weighted priority queues, delayed RunAt jobs, cron recurring scheduler, UniqueKey TTL deduplication, exponential backoff retry, DLQ, bounded worker pool, and Prometheus stats.",
       "description_zh": "纯 Lin 分布式后台任务队列：提供 JobBroker DIP 抽象（Memory/Redis/SQL 适配器）、严格与加权优先级调度、延迟任务、Cron 周期调度、UniqueKey TTL 去重锁、指数退避重试、死信队列（查看/重放/清空）、有界协程工作池与 Prometheus 指标导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T22:25:24Z",
+      "indexed_at": "2027-01-01T08:49:51Z",
       "pure": true
     },
     {
@@ -1936,12 +1936,12 @@
     },
     {
       "name": "lin-community/smart-mqtt",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/smart-mqtt",
       "description": "Pure-Lin single-binary lightweight MQTT 3.1.1 / 5.0 broker (Mosquitto-lite + embeddable library) built on smart-socket and mqtt.",
       "description_zh": "基于 smart-socket 与 mqtt 构建的纯 Lin 单二进制轻量 MQTT 3.1.1 / 5.0 Broker（Mosquitto 平替 + 可内嵌库）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T01:50:22Z",
+      "indexed_at": "2027-01-01T08:50:11Z",
       "bins": [
         "smart-mqtt"
       ],
@@ -2048,12 +2048,12 @@
     },
     {
       "name": "lin-community/svg",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/svg",
       "description": "Pure-Lin SVG 1.1/Tiny DOM parser & serializer (xml), strict XSS/SSRF sanitizer, full Path d command parser (M/L/H/V/C/S/Q/T/A/Z), 2D affine transforms, linear/radial gradients, and draw2d/image RGBA/PNG rasterizer.",
       "description_zh": "纯 Lin SVG 1.1/Tiny 解析与序列化库（复用 xml）：含严格 XSS/SSRF 净化器、完整 Path d 指令解析（M/L/H/V/C/S/Q/T/A/Z）、2D 仿射变换、线性/径向渐变以及 draw2d/image RGBA 与 PNG 光栅化。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:41:10Z",
+      "indexed_at": "2027-01-01T08:50:19Z",
       "pure": true
     },
     {
