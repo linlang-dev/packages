@@ -1669,12 +1669,12 @@
     },
     {
       "name": "lin-community/prompt",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/prompt",
       "description": "Pure-Lin interactive CLI prompts and TUI components (Input, Password, Confirm, Select, MultiSelect, FuzzySelect) with VT100/ANSI key decoding and headless testing.",
       "description_zh": "纯 Lin 交互式命令行提示与 TUI 组件库（Input、Password、Confirm、Select、MultiSelect、FuzzySelect），内置 VT100/ANSI 按键解码与无头测试支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:36:14Z",
+      "indexed_at": "2027-01-01T14:46:57Z",
       "pure": true
     },
     {
@@ -2078,12 +2078,12 @@
     },
     {
       "name": "lin-community/table",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/table",
       "description": "Zero-dependency terminal table formatter with ANSI-aware CJK visual width alignment and multiple border styles.",
       "description_zh": "零依赖终端表格与列对齐排版库，支持 ANSI 颜色序列、中日韩宽字符对齐与多种边框样式。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:26:17Z",
+      "indexed_at": "2027-01-01T14:47:36Z",
       "pure": true
     },
     {
