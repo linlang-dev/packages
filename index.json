@@ -58,12 +58,12 @@
     },
     {
       "name": "lin-community/android-bridge",
-      "vers": "0.1.11",
+      "vers": "0.1.12",
       "git": "https://github.com/lin-community/android-bridge",
       "description": "Pure-Lin std.gen Android JNI & Kotlin bridge generator with Gradle/NDK starter template for 16KB-aligned Android shared libraries.",
       "description_zh": "基于 std.gen 的纯 Lin Android JNI 与 Kotlin 桥接代码生成器，附带 16KB 对齐 .so 的 Gradle/NDK 工程模板。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:01:22Z",
+      "indexed_at": "2027-01-01T08:24:59Z",
       "pure": true
     },
     {
@@ -140,12 +140,12 @@
     },
     {
       "name": "lin-community/audio-mixer",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/audio-mixer",
       "description": "Pure-Lin mono/stereo software audio mixer with linear resampling, pan, fades, looping, 2D distance attenuation, soft clipping, and voice limits.",
       "description_zh": "纯 Lin 单声道/立体声软件混音器，支持线性重采样、声像、淡入淡出、循环、二维距离衰减、软限幅与声部硬上限。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T18:04:15Z",
+      "indexed_at": "2027-01-01T08:25:09Z",
       "pure": true
     },
     {
@@ -223,12 +223,12 @@
     },
     {
       "name": "lin-community/ble",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/ble",
       "description": "Cross-OS BLE GATT central and scanner adapter with 16/32/128-bit UUIDs, AD-structure parser, ScanFilter, connection state machine, BleAdapter DIP trait, MockBleAdapter, and dynload native shim bridge.",
       "description_zh": "跨平台 BLE GATT 中心设备与扫描适配器：支持 16/32/128 位 UUID、蓝牙 Core Spec AD 结构解析器、扫描过滤、连接状态机、BleAdapter 依赖倒置抽象、MockBleAdapter 与基于 dynload 的原生桥接。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:30:00Z"
+      "indexed_at": "2027-01-01T08:25:19Z"
     },
     {
       "name": "lin-community/bridge-core",
@@ -352,12 +352,12 @@
     },
     {
       "name": "lin-community/coap",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/coap",
       "description": "Pure-Lin RFC 7252 CoAP IoT protocol binary codec, RFC 7959 Block1/Block2 options, and std.net UDP client/server.",
       "description_zh": "纯 Lin 实现的 RFC 7252 CoAP 物联网协议二进制编解码器、RFC 7959 分块传输选项与 std.net UDP 客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T22:03:34Z",
+      "indexed_at": "2027-01-01T08:25:34Z",
       "pure": true
     },
     {
@@ -372,12 +372,12 @@
     },
     {
       "name": "lin-community/crdt",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/crdt",
       "description": "Pure-Lin Conflict-Free Replicated Data Types (RGA/YATA TextDoc backed by text-rope, LwwRegister, LwwMap, OrSet, VectorClock, compact binary delta/snapshot codec, tombstone GC compaction, and CrdtTransport DIP with deterministic MemoryMeshTransport).",
       "description_zh": "纯 Lin 无冲突复制数据类型（CRDT）库：基于 text-rope 的 RGA/YATA 协同文本文档 TextDoc、LwwRegister、LwwMap、OrSet、VectorClock、紧凑二进制 Delta/快照编解码、墓碑 GC 压缩与 CrdtTransport/MemoryMeshTransport 确定性仿真网络。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T21:42:23Z",
+      "indexed_at": "2027-01-01T08:25:39Z",
       "pure": true
     },
     {
@@ -445,12 +445,12 @@
     },
     {
       "name": "lin-community/derive",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/derive",
       "description": "Pure-Lin std.gen source generator for @Debug, @Clone, @Builder, and @Eq struct and enum derivations.",
       "description_zh": "基于 std.gen 的纯 Lin 派生代码生成器，支持 @Debug、@Clone、@Builder 与 @Eq 自动生成。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:30:18Z",
+      "indexed_at": "2027-01-01T08:25:48Z",
       "pure": true
     },
     {
@@ -465,12 +465,12 @@
     },
     {
       "name": "lin-community/dialogs",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/dialogs",
       "description": "Cross-platform native file dialogs, message boxes, desktop notifications, and system tray bindings for Lin via dynload.",
       "description_zh": "基于 dynload 动态加载的跨平台原生文件对话框、消息框、桌面通知与系统托盘绑定库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:01:57Z"
+      "indexed_at": "2027-01-01T08:25:52Z"
     },
     {
       "name": "lin-community/diff",
@@ -585,12 +585,12 @@
     },
     {
       "name": "lin-community/energy",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/energy",
       "description": "Pure-Lin power and energy telemetry protocol suite: IEC 60870-5-104, DL/T 645-2007, OCPP 1.6J/2.0.1 JSON-RPC, IEC 61850 MMS-lite BER/TLV, and smart-socket TCP adapters.",
       "description_zh": "纯 Lin 电力与能源遥测协议套件：支持 IEC 60870-5-104、DL/T 645-2007 智能电表、OCPP 1.6J/2.0.1 充电桩 JSON-RPC、IEC 61850 MMS-lite BER/TLV 帧及 smart-socket TCP 适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T01:48:18Z",
+      "indexed_at": "2027-01-01T08:26:06Z",
       "pure": true
     },
     {
@@ -645,12 +645,12 @@
     },
     {
       "name": "lin-community/ffmpeg",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/ffmpeg",
       "description": "Cross-platform dynamic FFmpeg 6/7/8 bindings via dynload with an ABI-stable flat C shim (cshim/) for demuxing, decoding, RGBA conversion, and libswscale scaling, plus an offline mock backend.",
       "description_zh": "基于 dynload 的跨平台 FFmpeg 6/7/8 动态绑定库，内置 ABI 稳定 C Shim（cshim/）支持真实解复用、解码、RGBA 转换与 libswscale 缩放，并提供离线 Mock 后端。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:02:16Z"
+      "indexed_at": "2027-01-01T08:26:14Z"
     },
     {
       "name": "lin-community/flags",
@@ -724,12 +724,12 @@
     },
     {
       "name": "lin-community/gfx-ffi",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/gfx-ffi",
       "description": "Cross-platform dynamic core.ffi + std.ffi bindings for Vulkan 1.3 and OpenGL 3.3 Core / 4.6 with pure-Lin vertex layout, 4x4 matrix helpers, and managed GPU objects.",
       "description_zh": "基于 core.ffi + std.ffi 动态加载的跨平台 Vulkan 1.3 与 OpenGL 3.3 Core / 4.6 绑定库，内置纯 Lin 顶点布局、4x4 矩阵工具与高层 GPU 对象封装。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:39:54Z"
+      "indexed_at": "2027-01-01T08:26:24Z"
     },
     {
       "name": "lin-community/git",
@@ -743,12 +743,12 @@
     },
     {
       "name": "lin-community/glfw",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/glfw",
       "description": "GLFW 3.4 dynamic FFI bindings and idiomatic Lin wrappers for cross-platform windowing, input, clipboard, monitors, and high-resolution timing.",
       "description_zh": "基于 dynload 动态加载的 Lin 语言 GLFW 3.4 C API 绑定与惯用封装，覆盖窗口管理、输入回调、剪贴板、多显示器查询与高精度计时。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:39:57Z"
+      "indexed_at": "2027-01-01T08:26:28Z"
     },
     {
       "name": "lin-community/glob",
@@ -782,12 +782,12 @@
     },
     {
       "name": "lin-community/godot",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/godot",
       "description": "Godot 4 GDExtension 4.2-4.4 C ABI SDK, math/Variant value types, extension registry, and std.gen binding & .gdextension manifest generator.",
       "description_zh": "Godot 4 GDExtension 4.2-4.4 C ABI 开发套件、数学与 Variant 值类型、扩展注册表以及基于 std.gen 的绑定与 .gdextension 清单生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:02:28Z"
+      "indexed_at": "2027-01-01T08:26:35Z"
     },
     {
       "name": "lin-community/graphql",
@@ -949,12 +949,12 @@
     },
     {
       "name": "lin-community/ios-bridge",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/ios-bridge",
       "description": "Pure-Lin std.gen iOS C header, Clang modulemap, and Swift bridge generator with SwiftPM/XCFramework starter template.",
       "description_zh": "基于 std.gen 的纯 Lin iOS C 头文件、Clang modulemap 与 Swift 桥接代码生成器，附带 SwiftPM 与 XCFramework 工程模板。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:02:44Z",
+      "indexed_at": "2027-01-01T08:26:54Z",
       "pure": true
     },
     {
@@ -979,12 +979,12 @@
     },
     {
       "name": "lin-community/jpeg",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/jpeg",
       "description": "JPEG (libjpeg-turbo / TurboJPEG) FFI bindings and idiomatic image encoding/decoding wrapper for Lin via dynamic loading.",
       "description_zh": "基于 core.ffi / std.ffi 动态加载的 Lin 语言 JPEG (libjpeg-turbo / TurboJPEG) 绑定与惯用图像编解码封装库（含默认解码资源预算）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:40:16Z"
+      "indexed_at": "2027-01-01T08:26:59Z"
     },
     {
       "name": "lin-community/json-schema",
@@ -1067,12 +1067,12 @@
     },
     {
       "name": "lin-community/lin-audit",
-      "vers": "0.5.1",
+      "vers": "0.5.2",
       "git": "https://github.com/lin-community/lin-audit",
       "description": "Pure-Lin workspace linter, dependency auditor, and C1-C20 hygiene checker with Terminal, JSON, and SARIF 2.1.0 reporters.",
       "description_zh": "纯 Lin 工作区静态检查、依赖审计与 C1-C20 规范扫描工具，支持终端彩色、JSON 与 SARIF 2.1.0 报告输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:02:54Z",
+      "indexed_at": "2027-01-01T08:27:10Z",
       "bins": [
         "lin-audit"
       ],
@@ -1168,12 +1168,12 @@
     },
     {
       "name": "lin-community/loom",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/loom",
       "description": "Zero-VDOM fine-grained reactive web UI framework for Lin, inspired by Vue 3 Vapor Mode.",
       "description_zh": "面向 Lin 的零 VDOM 细粒度响应式 Web UI 框架，灵感源自 Vue 3 Vapor Mode。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:31:10Z"
+      "indexed_at": "2027-01-01T08:27:21Z"
     },
     {
       "name": "lin-community/loom-ui",
@@ -1260,12 +1260,12 @@
     },
     {
       "name": "lin-community/memcached",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/memcached",
       "description": "Zero-dependency pure-Lin Memcached client with Sans-IO ASCII text and binary (0x80/0x81) protocol codecs, strict key validation, and pre-allocation limits.",
       "description_zh": "零依赖纯 Lin Memcached 客户端：内置 Sans-IO 文本协议与二进制协议（0x80/0x81）编解码器、严格键校验与分配前硬预算限制。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:40:07Z",
+      "indexed_at": "2027-01-01T08:27:32Z",
       "pure": true
     },
     {
@@ -1280,12 +1280,12 @@
     },
     {
       "name": "lin-community/miniaudio",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/miniaudio",
       "description": "miniaudio C API dynamic FFI bindings and idiomatic Lin wrappers for high-level audio engine/sound playback, spatialization, and low-level audio devices.",
       "description_zh": "基于 std.ffi 动态加载的 Lin 语言 miniaudio 绑定与惯用封装，覆盖高阶音频引擎/声音播放/空间化与低阶音频设备配置。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:40:39Z"
+      "indexed_at": "2027-01-01T08:27:36Z"
     },
     {
       "name": "lin-community/mmdb",
@@ -1339,12 +1339,12 @@
     },
     {
       "name": "lin-community/msgpack",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/msgpack",
       "description": "Pure-Lin MessagePack and RFC 8949 CBOR binary serialization codecs with std.json interoperability.",
       "description_zh": "纯 Lin 实现的 MessagePack 与 RFC 8949 CBOR 二进制序列化编解码及 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:03:19Z",
+      "indexed_at": "2027-01-01T08:27:44Z",
       "pure": true
     },
     {
@@ -1399,12 +1399,12 @@
     },
     {
       "name": "lin-community/nmea",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/nmea",
       "description": "Zero-GC pure-Lin bare-metal NMEA 0183 streaming parser/formatter and NMEA 2000 (ISO 11783 / J1939) PGN & Fast-Packet codec over can.",
       "description_zh": "零 GC 纯 Lin 裸机 NMEA 0183 流式解析/格式化器与基于 can 的 NMEA 2000（ISO 11783 / J1939）PGN 与 Fast-Packet 多帧编解码库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:10:49Z",
+      "indexed_at": "2027-01-01T08:27:52Z",
       "pure": true
     },
     {
@@ -1452,12 +1452,12 @@
     },
     {
       "name": "lin-community/ohos-bridge",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/ohos-bridge",
       "description": "Pure-Lin OpenHarmony (ArkTS / Node-API) native bridge code generator with std.gen integration.",
       "description_zh": "基于 std.gen 的纯 Lin OpenHarmony（ArkTS / Node-API）原生桥接代码生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:03:28Z",
+      "indexed_at": "2027-01-01T08:27:59Z",
       "pure": true
     },
     {
@@ -1471,22 +1471,22 @@
     },
     {
       "name": "lin-community/opcua",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/opcua",
       "description": "Pure-Lin OPC UA Binary Protocol (IEC 62541) Sans-IO codec, SecureChannel/Session/Subscription state machines, and smart-socket TCP transport adapter.",
       "description_zh": "纯 Lin OPC UA 二进制协议（IEC 62541）Sans-IO 编解码器、SecureChannel/Session/Subscription 状态机与 smart-socket TCP 传输适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T22:47:34Z",
+      "indexed_at": "2027-01-01T08:28:04Z",
       "pure": true
     },
     {
       "name": "lin-community/openal",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/openal",
       "description": "OpenAL 1.1 (OpenAL Soft) dynamic FFI bindings and idiomatic 3D spatial audio wrappers for Lin.",
       "description_zh": "基于 core.ffi / std.ffi 动态加载的 Lin 语言 OpenAL 1.1（OpenAL Soft）绑定与惯用 3D 空间音频封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:40:54Z"
+      "indexed_at": "2027-01-01T08:28:07Z"
     },
     {
       "name": "lin-community/openapi",
@@ -1569,22 +1569,22 @@
     },
     {
       "name": "lin-community/physics2d",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/physics2d",
       "description": "Pure-Lin deterministic 2D physics: fixed-step stepping, O(N) spatial hash broadphase, convex narrowphase, and a no-GC sequential impulse solver.",
       "description_zh": "纯 Lin 确定性 2D 物理库：固定步长推进、O(N) 空间哈希宽相、凸形状窄相与无 GC 顺序冲量求解器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:40:31Z",
+      "indexed_at": "2027-01-01T08:28:18Z",
       "pure": true
     },
     {
       "name": "lin-community/physics3d",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/physics3d",
       "description": "Pure-Lin deterministic 3D rigid-body physics engine: dynamic SAH BVH broadphase, GJK+EPA convex narrowphase, 4-point manifold clipping, no-GC SoA sequential impulse solver, island sleeping, and spatial queries.",
       "description_zh": "纯 Lin 确定性 3D 刚体物理引擎：动态 SAH BVH 宽相、GJK+EPA 凸体窄相、4 点接触流形裁剪、无 GC SoA 顺序冲量求解器、睡眠岛与空间查询。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T20:57:36Z",
+      "indexed_at": "2027-01-01T08:28:21Z",
       "pure": true
     },
     {
@@ -1719,12 +1719,12 @@
     },
     {
       "name": "lin-community/raylib",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/raylib",
       "description": "Raylib 5 dynamic FFI bindings (core.ffi/std.ffi) and idiomatic 2D/3D graphics, input, and audio wrapper for Lin.",
       "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 Raylib 5 绑定与惯用 2D/3D 图形、输入及音频封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:03:53Z"
+      "indexed_at": "2027-01-01T08:28:37Z"
     },
     {
       "name": "lin-community/redis",
@@ -1758,22 +1758,22 @@
     },
     {
       "name": "lin-community/repl",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/repl",
       "description": "Pure-Lin dual-mode embeddable REPL: persistent expr evaluation with multi-line balancing, meta commands, history search, and isolated :lin snippet execution.",
       "description_zh": "纯 Lin 双模式可嵌入 REPL：支持持久化 expr 求值、多行括号/引号配平、元命令、历史检索与隔离临时模块 :lin 增量代码片执行。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T23:14:37Z",
+      "indexed_at": "2027-01-01T08:28:43Z",
       "pure": true
     },
     {
       "name": "lin-community/replay",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/replay",
       "description": "Pure-Lin deterministic LREP binary frame-input recorder and replayer with CRC32 integrity, optional integer/fixed-point state hashes, and strict pre-allocation limits.",
       "description_zh": "纯 Lin 确定性 LREP 帧输入二进制录制与回放库，支持 CRC32 校验、可选整数/定点数状态哈希以及严格的预分配上限防护。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:11:23Z",
+      "indexed_at": "2027-01-01T08:28:46Z",
       "pure": true
     },
     {
@@ -1808,12 +1808,12 @@
     },
     {
       "name": "lin-community/rsa",
-      "vers": "0.2.8",
+      "vers": "0.2.9",
       "git": "https://github.com/lin-community/rsa",
       "description": "Pure-Lin RSA-2048/3072/4096 (PKCS#1 v1.5, PSS, OAEP) and deterministic RFC 6979 ECDSA (P-256, P-384, secp256k1).",
       "description_zh": "纯 Lin RSA-2048/3072/4096（PKCS#1 v1.5、PSS、OAEP）与确定性 RFC 6979 ECDSA（P-256、P-384、secp256k1）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T20:57:55Z",
+      "indexed_at": "2027-01-01T08:28:53Z",
       "pure": true
     },
     {
@@ -1838,12 +1838,12 @@
     },
     {
       "name": "lin-community/rudp",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/rudp",
       "description": "Pure-Lin reliable UDP session layer: stateless-cookie handshake, packet acks, reliable/unreliable channels, RTT/RTO, keepalive, rate limiting, quantization helpers, and a deterministic link simulator.",
       "description_zh": "纯 Lin 可靠 UDP 会话层：无状态 cookie 握手、包确认、可靠/不可靠通道、RTT/RTO、保活、限速、量化工具与确定性网络模拟器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T22:05:30Z",
+      "indexed_at": "2027-01-01T08:28:58Z",
       "pure": true
     },
     {
@@ -1858,32 +1858,32 @@
     },
     {
       "name": "lin-community/s7comm",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/s7comm",
       "description": "Pure-Lin Siemens S7comm / ISO-on-TCP (RFC 1006 TPKT, ISO 8073 COTP, S7 PDU) Sans-IO codec, read-only safety guard, and smart-socket transport adapter.",
       "description_zh": "纯 Lin 西门子 S7comm / ISO-on-TCP（RFC 1006 TPKT、ISO 8073 COTP、S7 PDU）Sans-IO 编解码器、只读安全保护锁与 smart-socket 传输适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T23:14:46Z",
+      "indexed_at": "2027-01-01T08:29:02Z",
       "pure": true
     },
     {
       "name": "lin-community/sanitize",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/sanitize",
       "description": "Pure-Lin whitelist HTML sanitizer with Strict, UGC, and RichText policies, custom PolicyBuilder, entity/control-char URL scheme defense, CSS subset filter, and nesting/size bomb caps.",
       "description_zh": "纯 Lin 实现的白名单 HTML 净化器，内置 Strict、UGC 与 RichText 策略、自定义 PolicyBuilder、实体与控制字符 URL 协议防护、安全 CSS 子集过滤以及嵌套深度与输入体积上限保护。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T20:58:01Z",
+      "indexed_at": "2027-01-01T08:29:05Z",
       "pure": true
     },
     {
       "name": "lin-community/sdl3",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/sdl3",
       "description": "SDL3 core C API dynamic FFI bindings and idiomatic Lin wrappers for windowing, events, 2D rendering, audio, and timers.",
       "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 SDL3 核心绑定与惯用封装，覆盖窗口、事件、2D 渲染、音频与定时器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T15:41:22Z"
+      "indexed_at": "2027-01-01T08:29:08Z"
     },
     {
       "name": "lin-community/search",
@@ -1907,12 +1907,12 @@
     },
     {
       "name": "lin-community/serial",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/serial",
       "description": "Cross-OS serial/UART port adapter with SerialPort DIP trait, LoopbackSerialPort, NMEA 0183 and Modbus RTU framing helpers, and dynload POSIX termios / Win32 bridge.",
       "description_zh": "跨平台串口/UART 适配器：提供 SerialPort 依赖倒置抽象、LoopbackSerialPort 回环实现、NMEA 0183 与 Modbus RTU 帧处理辅助函数，以及基于 dynload 的 POSIX termios / Win32 动态桥。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:32:03Z"
+      "indexed_at": "2027-01-01T08:29:14Z"
     },
     {
       "name": "lin-community/service",
@@ -2038,12 +2038,12 @@
     },
     {
       "name": "lin-community/supervisor",
-      "vers": "0.3.2",
+      "vers": "0.3.3",
       "git": "https://github.com/lin-community/supervisor",
       "description": "Pure-Lin OTP-style coroutine and task supervisor with OneForOne/OneForAll restart strategies, exponential backoff via resilience.RetryPolicy, restart-intensity tripping, optional health probes, and LIFO graceful shutdown.",
       "description_zh": "纯 Lin Erlang/OTP 风格协程与子任务监督树：支持 OneForOne / OneForAll 重启策略、复用 resilience.RetryPolicy 的指数退避、重启强度熔断、可选健康探针回调与 LIFO 逆序优雅停机。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T21:23:19Z",
+      "indexed_at": "2027-01-01T08:29:29Z",
       "pure": true
     },
     {
@@ -2208,12 +2208,12 @@
     },
     {
       "name": "lin-community/uds",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/uds",
       "description": "Zero-GC pure-Lin bare-metal ISO-TP (ISO 15765-2), UDS (ISO 14229-1) with read-only safety policy lock, and OBD-II (SAE J1979) codec over can.",
       "description_zh": "零 GC 纯 Lin 裸机 ISO-TP（ISO 15765-2）、内置只读安全策略锁的 UDS（ISO 14229-1）与基于 can 的 OBD-II（SAE J1979）诊断协议库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:32:25Z",
+      "indexed_at": "2027-01-01T08:29:48Z",
       "pure": true
     },
     {
@@ -2288,12 +2288,12 @@
     },
     {
       "name": "lin-community/video-hw",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/video-hw",
       "description": "Cross-OS hardware video codec bridge implementing player.VideoCodec via dynload with dynamic probing for VideoToolbox, VA-API (libva), NVENC/NVDEC, and MediaCodec.",
       "description_zh": "跨平台硬件视频编解码桥接库，基于 dynload 动态探测 VideoToolbox、VA-API（libva）、NVENC/NVDEC 与 MediaCodec，并完整实现 player.VideoCodec。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:55:37Z"
+      "indexed_at": "2027-01-01T08:29:58Z"
     },
     {
       "name": "lin-community/vmm",
@@ -2356,12 +2356,12 @@
     },
     {
       "name": "lin-community/webp",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/webp",
       "description": "WebP (libwebp) FFI bindings and idiomatic image encoding/decoding wrapper for Lin via dynamic loading.",
       "description_zh": "基于动态加载的 Lin 语言 WebP (libwebp) 绑定与惯用图像编解码封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:04:47Z"
+      "indexed_at": "2027-01-01T08:30:07Z"
     },
     {
       "name": "lin-community/webrtc",
@@ -2375,21 +2375,21 @@
     },
     {
       "name": "lin-community/wgpu",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/wgpu",
       "description": "WebGPU (wgpu-native) C API dynamic FFI bindings and idiomatic Lin wrappers for GPU compute and rendering.",
       "description_zh": "基于 core.ffi 与 dynload 动态加载的 Lin 语言 WebGPU (wgpu-native) C API 绑定与惯用封装，覆盖实例、适配器、设备、队列、缓冲区、着色器模块与命令编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T09:14:57Z"
+      "indexed_at": "2027-01-01T08:30:11Z"
     },
     {
       "name": "lin-community/window",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/window",
       "description": "Cross-platform native window, event queue, RGBA8888 presentation, and surface handle bindings via dynload (zero third-party C DLLs), with deterministic MockWindow backend.",
       "description_zh": "基于 dynload 动态加载的跨平台原生窗口、事件队列、RGBA8888 软件呈现与渲染表面句柄库（零第三方 C DLL），内置确定性 MockWindow 无头后端。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T09:14:59Z"
+      "indexed_at": "2027-01-01T08:30:14Z"
     },
     {
       "name": "lin-community/ws",
@@ -2443,12 +2443,12 @@
     },
     {
       "name": "lin-community/zstd",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/zstd",
       "description": "Zstandard (libzstd) FFI bindings and idiomatic compression/decompression wrapper for Lin via dynamic loading.",
       "description_zh": "基于动态加载的 Lin 语言 Zstandard (libzstd) 绑定与惯用压缩/解压封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:04:56Z"
+      "indexed_at": "2027-01-01T08:30:23Z"
     },
     {
       "name": "lin-community/zstd-pure",
