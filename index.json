@@ -371,6 +371,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/console",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/console",
+      "description": "Pure-Lin unified rich terminal I/O facade combining stdio, ansi, prompt, table, and progress with automatic NO_COLOR/TTY adaptation and headless Memory testing.",
+      "description_zh": "纯 Lin 富终端统一输入输出门面：整合 stdio、ansi、prompt、table 与 progress，支持 NO_COLOR/非 TTY 自动降级与无头确定性单测。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-01T14:50:13Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/crdt",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/crdt",
