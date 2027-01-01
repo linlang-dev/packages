@@ -332,12 +332,12 @@
     },
     {
       "name": "lin-community/clickhouse",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/clickhouse",
       "description": "Pure-Lin ClickHouse HTTP & Native TCP protocol client with columnar Data blocks, streaming JSONEachRow/TSV StreamRows cursor, gzip batch inserts, and multi-endpoint ClusterClient failover.",
       "description_zh": "纯 Lin 实现的 ClickHouse HTTP 与 Native TCP 协议客户端，支持列式 Data 块编解码、流式 JSONEachRow/TSV 游标、gzip 批量写入与多节点 ClusterClient 故障转移。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T20:04:25Z",
+      "indexed_at": "2027-01-01T09:11:57Z",
       "pure": true
     },
     {
@@ -1359,12 +1359,12 @@
     },
     {
       "name": "lin-community/nacos",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/nacos",
       "description": "Pure-Lin Nacos 2.x (HTTP OpenAPI + gRPC 9848 bidirectional push codecs & HeartbeatManager) and Consul HTTP API client.",
       "description_zh": "纯 Lin 的 Nacos 2.x（HTTP OpenAPI 与 gRPC 9848 双向推送协议及后台 HeartbeatManager）与 Consul HTTP API 客户端。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T20:05:43Z",
+      "indexed_at": "2027-01-01T09:13:09Z",
       "pure": true
     },
     {
