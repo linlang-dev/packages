@@ -48,12 +48,12 @@
     },
     {
       "name": "lin-community/amqp",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/amqp",
       "description": "Pure-Lin AMQP 0-9-1 (RabbitMQ) wire protocol codec and TCP client with field tables, basic properties, multi-frame bodies, publisher confirms, and consumers.",
       "description_zh": "纯 Lin 实现的 AMQP 0-9-1（RabbitMQ）线协议编解码器与 TCP 客户端，支持字段表、BasicProperties、多帧消息体、发布者确认与消费者。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:38:47Z",
+      "indexed_at": "2027-01-01T08:41:15Z",
       "pure": true
     },
     {
@@ -484,12 +484,12 @@
     },
     {
       "name": "lin-community/dns",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/dns",
       "description": "Pure-Lin RFC 1035 DNS codec (Sans-IO) and client with UDP (EDNS0 + TC=1 TCP fallback), DNS-over-TLS (RFC 7858), and DNS-over-HTTPS (RFC 8484).",
       "description_zh": "纯 Lin 实现的 RFC 1035 DNS 报文编解码库（Sans-IO）及客户端，支持 UDP（EDNS0 与 TC=1 自动回退 TCP）、DoT（RFC 7858）与 DoH（RFC 8484）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T18:00:38Z",
+      "indexed_at": "2027-01-01T08:41:50Z",
       "pure": true
     },
     {
@@ -534,12 +534,12 @@
     },
     {
       "name": "lin-community/duckdb",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/duckdb",
       "description": "DuckDB C API FFI bindings for Lin via dynload dynamic loading with prepared statements, appender batch inserts, transactions, and db.DbConn adapter.",
       "description_zh": "基于 dynload 动态加载的 Lin 语言 DuckDB C API 绑定库，支持预处理语句、Appender 批量写入、事务与 db.DbConn 统一适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T06:02:04Z"
+      "indexed_at": "2027-01-01T08:41:55Z"
     },
     {
       "name": "lin-community/dynload",
@@ -654,12 +654,12 @@
     },
     {
       "name": "lin-community/flags",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/flags",
       "description": "Pure-Lin deterministic feature flag engine with expr targeting rules, blake3 sticky percentage/A-B rollouts, prerequisite cycle detection, config snapshots, and full audit reasons.",
       "description_zh": "纯 Lin 确定性特性开关引擎：集成 expr 属性规则求值、blake3 一致性百分比/AB 分桶、前置依赖环检测、config 快照加载与完整求值审计原因。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T23:13:05Z",
+      "indexed_at": "2027-01-01T08:42:06Z",
       "pure": true
     },
     {
@@ -919,12 +919,12 @@
     },
     {
       "name": "lin-community/imap",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/imap",
       "description": "Pure-Lin IMAP4rev1/rev2 client (RFC 3501/9051) with Sans-IO Flat Arena response/literal parser and verified TLS 1.3 IMAPS/STARTTLS transport over tls.",
       "description_zh": "纯 Lin 实现的 IMAP4rev1/rev2 客户端（RFC 3501/9051）：Sans-IO 扁平 Arena 响应与字面量解析器，以及基于 tls 的已校验 TLS 1.3 IMAPS/STARTTLS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T22:24:32Z",
+      "indexed_at": "2027-01-01T08:42:29Z",
       "pure": true
     },
     {
@@ -1018,12 +1018,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.3.4",
+      "vers": "0.3.5",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with TLS 1.3, SASL PLAIN/SCRAM, RecordBatch v2 gzip compression, multi-broker leader routing, and Consumer Group rebalance state machine.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 TLS 1.3、SASL PLAIN/SCRAM 认证、RecordBatch v2 gzip 压缩、多 Broker Leader 路由与消费者组再均衡状态机。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T18:29:26Z",
+      "indexed_at": "2027-01-01T08:42:38Z",
       "pure": true
     },
     {
@@ -1057,12 +1057,12 @@
     },
     {
       "name": "lin-community/ldap",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/ldap",
       "description": "Pure-Lin LDAPv3 client and Sans-IO RFC 4511/4515 codec reusing asn1 and tls, with StartTLS, SASL PLAIN/EXTERNAL, strict filter/DN escaping, BER anti-bomb caps, and password zeroization.",
       "description_zh": "纯 Lin LDAPv3 客户端与 Sans-IO RFC 4511/4515 编解码库，复用 asn1 与 tls，支持 StartTLS、SASL PLAIN/EXTERNAL、严格过滤器/DN 转义、BER 防炸弹限额与口令内存清零。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T22:04:29Z",
+      "indexed_at": "2027-01-01T08:42:43Z",
       "pure": true
     },
     {
@@ -1090,12 +1090,12 @@
     },
     {
       "name": "lin-community/lin-os",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/lin-os",
       "description": "Pure-Lin zero-GC microkernel OS and unikernel skeleton with layered acyclic DAG architecture, UEFI/x86_64/AArch64/RISC-V boot & trap descriptors, 4-level/Sv39 MMU page tables, VFS mounting fs-bare, net-bare networking, rtos scheduling, syscalls, and interactive shell.",
       "description_zh": "纯 Lin 零 GC 微内核操作系统与 Unikernel 骨架，采用严格分层无环 DAG 架构，包含 UEFI/x86_64/AArch64/RISC-V 引导与陷阱抽象、4 级/Sv39 虚拟页表映射、挂载 fs-bare 的 VFS、net-bare 协议栈、rtos 调度器、系统调用分发与交互式 Shell。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T07:39:26Z",
+      "indexed_at": "2027-01-01T08:42:47Z",
       "pure": true
     },
     {
@@ -1309,12 +1309,12 @@
     },
     {
       "name": "lin-community/mongo",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/mongo",
       "description": "Pure-Lin MongoDB 8.0+ wire protocol driver with TLS 1.3, replica set topology discovery & primary failover, BSON codec, SCRAM-SHA-256 auth, connection pooling, CRUD, bulk writes, and snapshot transactions.",
       "description_zh": "纯 Lin 实现的 MongoDB 8.0+ 驱动，内置原生 TLS 1.3、副本集拓扑发现与主节点故障转移、BSON 编解码、SCRAM-SHA-256 认证、有界连接池、CRUD、跨集合批写与快照事务。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T19:40:12Z",
+      "indexed_at": "2027-01-01T08:43:04Z",
       "pure": true
     },
     {
@@ -1369,12 +1369,12 @@
     },
     {
       "name": "lin-community/nats",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/nats",
       "description": "Pure-Lin NATS text protocol client library built on std.net with decoupled streaming codec and header support.",
       "description_zh": "基于 std.net 的纯 Lin NATS 文本协议客户端库，提供解耦的流式编解码器与消息头支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T18:16:45Z",
+      "indexed_at": "2027-01-01T08:43:11Z",
       "pure": true
     },
     {
@@ -1540,12 +1540,12 @@
     },
     {
       "name": "lin-community/pcsc",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/pcsc",
       "description": "Cross-OS PC/SC smart card reader transport implementing iso7816.CardTransport via dynload over PCSC.framework, libpcsclite.so.1, and winscard.dll.",
       "description_zh": "跨平台 PC/SC 智能卡读卡器传输层，基于 dynload 动态加载 PCSC.framework / libpcsclite.so.1 / winscard.dll 并完整实现 iso7816.CardTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-30T02:31:36Z"
+      "indexed_at": "2027-01-01T08:43:25Z"
     },
     {
       "name": "lin-community/pdf",
@@ -2128,12 +2128,12 @@
     },
     {
       "name": "lin-community/tilemap",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/tilemap",
       "description": "Pure-Lin, zero-dependency, renderer-agnostic orthogonal Tiled JSON tilemap parser, collision/object query engine, and viewport culler.",
       "description_zh": "纯 Lin 零依赖、与渲染器无关的正交 Tiled JSON 瓦片地图解析、碰撞/对象查询与视口裁剪库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-29T22:25:51Z",
+      "indexed_at": "2027-01-01T08:44:13Z",
       "pure": true
     },
     {
