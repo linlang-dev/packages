@@ -840,22 +840,22 @@
     },
     {
       "name": "lin-community/gui",
-      "vers": "0.3.3",
+      "vers": "0.3.4",
       "git": "https://github.com/lin-community/gui",
       "description": "Pure-Lin GPUI-paradigm direct UI core engine and immediate-mode cross-platform GUI library with macOS Native Crisp theme, 6-primitive Scene + SDF/GPU dual backend, TrueType/CJK text atlas, and virtualized UniformList.",
       "description_zh": "纯 Lin GPUI 范式直连 UI 核心引擎与即时模式跨平台 GUI 库，内置 macOS Native Crisp 主题、6 图元 Scene 与 SDF/GPU 双后端、TrueType/CJK 字形图集与虚拟化 UniformList。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:36:08Z",
+      "indexed_at": "2027-01-02T10:50:15Z",
       "pure": true
     },
     {
       "name": "lin-community/gui-kit",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/gui-kit",
       "description": "Pure-Lin GPUI-Component desktop widget library powered by gui@0.3.0 with macOS Native Crisp default theme, UiSurface DIP trait, and deterministic SoftwareSurface.",
       "description_zh": "基于 gui@0.3.0 的纯 Lin GPUI-Component 原生桌面组件库，默认内置 macOS Native Crisp 主题，并保留 UiSurface 依赖倒置 Trait 与无头 SoftwareSurface。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:48:42Z",
+      "indexed_at": "2027-01-02T10:50:18Z",
       "pure": true
     },
     {
@@ -1178,21 +1178,21 @@
     },
     {
       "name": "lin-community/loom",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/loom",
       "description": "Zero-VDOM fine-grained reactive web UI framework for Lin, inspired by Vue 3 Vapor Mode.",
       "description_zh": "面向 Lin 的零 VDOM 细粒度响应式 Web UI 框架，灵感源自 Vue 3 Vapor Mode。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:27:21Z"
+      "indexed_at": "2027-01-02T10:50:43Z"
     },
     {
       "name": "lin-community/loom-ui",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/loom-ui",
       "description": "Pure-Lin zero-dependency responsive Web UI component library with Lin Cyan dual themes, zero-trust SSR escaping, and ops widgets.",
       "description_zh": "纯 Lin 零依赖响应式 Web UI 组件库，内置 Lin Cyan 亮/暗双主题 Token、零信任 SSR 转义与运维大盘组件。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:32:14Z",
+      "indexed_at": "2027-01-02T10:50:46Z",
       "pure": true
     },
     {
@@ -1589,12 +1589,12 @@
     },
     {
       "name": "lin-community/physics3d",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/physics3d",
       "description": "Pure-Lin deterministic 3D rigid-body physics engine: dynamic SAH BVH broadphase, GJK+EPA convex narrowphase, 4-point manifold clipping, no-GC SoA sequential impulse solver, island sleeping, and spatial queries.",
       "description_zh": "纯 Lin 确定性 3D 刚体物理引擎：动态 SAH BVH 宽相、GJK+EPA 凸体窄相、4 点接触流形裁剪、无 GC SoA 顺序冲量求解器、睡眠岛与空间查询。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:28:21Z",
+      "indexed_at": "2027-01-02T10:51:17Z",
       "pure": true
     },
     {
@@ -1729,12 +1729,12 @@
     },
     {
       "name": "lin-community/raylib",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/raylib",
       "description": "Raylib 5 dynamic FFI bindings (core.ffi/std.ffi) and idiomatic 2D/3D graphics, input, and audio wrapper for Lin.",
       "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 Raylib 5 绑定与惯用 2D/3D 图形、输入及音频封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:28:37Z"
+      "indexed_at": "2027-01-02T10:51:29Z"
     },
     {
       "name": "lin-community/redis",
@@ -1888,12 +1888,12 @@
     },
     {
       "name": "lin-community/sdl3",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/sdl3",
       "description": "SDL3 core C API dynamic FFI bindings and idiomatic Lin wrappers for windowing, events, 2D rendering, audio, and timers.",
       "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 SDL3 核心绑定与惯用封装，覆盖窗口、事件、2D 渲染、音频与定时器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:29:08Z"
+      "indexed_at": "2027-01-02T10:51:42Z"
     },
     {
       "name": "lin-community/search",
@@ -2198,12 +2198,12 @@
     },
     {
       "name": "lin-community/tui",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/tui",
       "description": "Zero-dependency pure-Lin fullscreen terminal UI framework with double-buffered ANSI diff rendering, Sans-IO VT100/CSI/SGR-mouse input decoding, Elm-style state flow, and built-in widgets.",
       "description_zh": "零依赖纯 Lin 全屏终端 UI 框架，提供双缓冲 ANSI 差分渲染、Sans-IO VT100/CSI/SGR 鼠标解码、Elm 单向数据流与开箱即用组件库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:37:03Z",
+      "indexed_at": "2027-01-02T10:52:07Z",
       "pure": true
     },
     {
@@ -2327,12 +2327,12 @@
     },
     {
       "name": "lin-community/vt100",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/vt100",
       "description": "Pure-Lin zero-dependency VT100/xterm-256color/24-bit TrueColor terminal emulator with streaming UTF-8, CJK wide cells, alternate screen, DECSTBM, and bounded scrollback.",
       "description_zh": "纯 Lin 零依赖 VT100/xterm-256color/24-bit 真彩终端仿真核，支持流式 UTF-8、CJK 宽字符、备用屏、滚动区域与有界回滚环。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:27:00Z",
+      "indexed_at": "2027-01-02T10:52:18Z",
       "pure": true
     },
     {
@@ -2395,12 +2395,12 @@
     },
     {
       "name": "lin-community/wgpu",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/wgpu",
       "description": "WebGPU (wgpu-native) C API dynamic FFI bindings and idiomatic Lin wrappers for GPU compute and rendering.",
       "description_zh": "基于 core.ffi 与 dynload 动态加载的 Lin 语言 WebGPU (wgpu-native) C API 绑定与惯用封装，覆盖实例、适配器、设备、队列、缓冲区、着色器模块与命令编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:30:11Z"
+      "indexed_at": "2027-01-02T10:52:25Z"
     },
     {
       "name": "lin-community/window",
