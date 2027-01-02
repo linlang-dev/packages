@@ -2782,6 +2782,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/xds-waf",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/xds-waf",
+      "description": "Pure-Lin Envoy xDS control-plane snapshot engine (Cluster, RouteConfig, Listener with SPIFFE mTLS binding) and OWASP CRS-subset WAF inspection engine with linear-time regex and multi-pass normalization.",
+      "description_zh": "纯 Lin 实现的 Envoy xDS 控制面快照引擎（Cluster、RouteConfig、绑定 SPIFFE mTLS 的 Listener）与 OWASP CRS 子集 WAF 检测引擎，内置线性时间正则与多轮规范化防护。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:41:09Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/xlsx",
       "vers": "0.1.7",
       "git": "https://github.com/lin-community/xlsx",
