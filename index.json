@@ -826,6 +826,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/everon-ve-agent",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/everon-ve-agent",
+      "description": "Pure-Lin Everon VE hypervisor node agent orchestrator: VM/container lifecycle FSM over vmm HypervisorBackend DIP, NoCloud cloud-init ISO9660 seeding, PBS-style FastCDC/AES-256-GCM chunk-store backup/restore, SPIFFE X.509-SVID authenticated RFB/RDPR console audit recording, and VXLAN/DHCPv4 SDN attach planning.",
+      "description_zh": "纯 Lin Everon VE 虚拟化节点编排代理：基于 vmm HypervisorBackend 契约的虚拟机/容器生命周期状态机、NoCloud ISO9660 种子生成、PBS 风格 FastCDC/AES-256-GCM 增量备份恢复、SPIFFE X.509-SVID 鉴权的 RFB/RDPR 控制台审计录制，以及 VXLAN/DHCPv4 SDN 网络接入规划。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T16:09:58Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/everon-ve-controller",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/everon-ve-controller",
