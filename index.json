@@ -424,6 +424,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/dag-flow",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/dag-flow",
+      "description": "Pure-Lin stateful DAG workflow and reliable scheduler engine with cycle validation, checkpoint/resume codecs, idempotent deduplication, retries/DLQ, cron matching, and HA fencing-lease hooks.",
+      "description_zh": "纯 Lin 有状态 DAG 工作流与可靠调度引擎，支持环路检测、检查点/断点续跑编解码、幂等去重、重试与死信队列、Cron 调度匹配及 HA 租约围栏钩子。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T13:38:13Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/dataframe",
       "vers": "0.3.2",
       "git": "https://github.com/lin-community/dataframe",
