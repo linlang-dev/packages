@@ -1017,6 +1017,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/json-tape",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/json-tape",
+      "description": "Zero-GC (@NoGC) zero-DOM SIMD tape JSON parser, NDJSON streaming scanner, RFC 6901 JSON Pointer evaluator, and RFC 6902 JSON Patch engine for Lin.",
+      "description_zh": "零 GC（@NoGC）无 DOM SIMD 磁带式 JSON 解析器、NDJSON 流式扫描器、RFC 6901 JSON Pointer 求值器与 RFC 6902 JSON Patch 引擎。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T13:13:19Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/jwt",
       "vers": "0.4.6",
       "git": "https://github.com/lin-community/jwt",
