@@ -594,12 +594,12 @@
     },
     {
       "name": "lin-community/dialogs",
-      "vers": "0.1.10",
+      "vers": "0.1.11",
       "git": "https://github.com/lin-community/dialogs",
       "description": "Cross-platform native file dialogs, message boxes, desktop notifications, and system tray bindings for Lin via dynload.",
       "description_zh": "基于 dynload 动态加载的跨平台原生文件对话框、消息框、桌面通知与系统托盘绑定库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:03Z"
+      "indexed_at": "2027-01-02T17:05:58Z"
     },
     {
       "name": "lin-community/diff",
@@ -1122,12 +1122,12 @@
     },
     {
       "name": "lin-community/hpke",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/hpke",
       "description": "Pure-Lin RFC 9180 Hybrid Public Key Encryption (HPKE) library.",
       "description_zh": "纯 Lin 实现的 RFC 9180 混合公钥加密（HPKE）库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:51Z",
+      "indexed_at": "2027-01-02T17:06:32Z",
       "pure": true
     },
     {
@@ -1161,12 +1161,12 @@
     },
     {
       "name": "lin-community/i18n",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/i18n",
       "description": "Pure-Lin internationalization library with BCP-47 locale parsing & fallback chains, CLDR cardinal/ordinal plural rules, safe named interpolation, and TOML/JSON/KV/@Embed bundle loaders.",
       "description_zh": "纯 Lin 国际化（i18n）库：支持 BCP-47 语言标签解析与回退链、CLDR 基数/序数复数规则、安全命名插值与 TOML/JSON/KV/@Embed 资源包加载。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:53Z",
+      "indexed_at": "2027-01-02T17:06:35Z",
       "pure": true
     },
     {
@@ -1221,22 +1221,22 @@
     },
     {
       "name": "lin-community/ime",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/ime",
       "description": "Zero-dependency pure-Lin IME composition state machine with strict UTF-8 char-boundary validation, candidate pagination, dead-key sequences, focus-loss policies, ImeHostBridge DIP, and UTF-8 safe document splicing.",
       "description_zh": "零依赖纯 Lin 输入法（IME）组合态状态机：严格 UTF-8 字符边界校验、候选词分页导航、死键（Dead-Key）组合、失焦提交/取消策略、ImeHostBridge 依赖倒置接口与 CJK/Emoji 安全文档拼接。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:57Z",
+      "indexed_at": "2027-01-02T17:06:40Z",
       "pure": true
     },
     {
       "name": "lin-community/input",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/input",
       "description": "Pure-Lin zero-dependency deterministic input action-mapping state machine with edge lifecycles, deadzone normalization, mouse, multi-touch, and gamepad state.",
       "description_zh": "纯 Lin 零依赖确定性输入动作映射状态机，提供按键边沿生命周期、摇杆死区归一化、鼠标滚轮、多点触摸与手柄状态跟踪。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:58Z",
+      "indexed_at": "2027-01-02T17:06:42Z",
       "pure": true
     },
     {
@@ -1829,12 +1829,12 @@
     },
     {
       "name": "lin-community/noise",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/noise",
       "description": "Pure-Lin deterministic procedural noise: @NoGC 2D/3D Perlin, OpenSimplex2, Value, Worley cellular noise, FBM/Ridged/Billow/Domain Warp, and batch field fills.",
       "description_zh": "纯 Lin 确定性程序化噪声库：@NoGC 的 2D/3D Perlin、OpenSimplex2、Value、Worley 细胞噪声、FBM/Ridged/Billow/Domain Warp 与批量场填充。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:39:40Z",
+      "indexed_at": "2027-01-02T17:07:22Z",
       "pure": true
     },
     {
@@ -2028,22 +2028,22 @@
     },
     {
       "name": "lin-community/pinyin",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/pinyin",
       "description": "Zero-dependency pure-Lin Hanzi-to-Pinyin engine with 3,774 GB2312/CJK readings, 220+ polyphone phrase Trie disambiguation, 5 output styles, and PinyinMatcher prefix/acronym search.",
       "description_zh": "零依赖纯 Lin 汉字转拼音库：内置 3,774 个 GB2312/常用汉字 .rodata 读音表、220+ 多音字词组 Trie 最长匹配消歧、5 种输出风格及 PinyinMatcher 拼音前缀/首字母搜索。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:40:00Z",
+      "indexed_at": "2027-01-02T17:07:39Z",
       "pure": true
     },
     {
       "name": "lin-community/pki",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/pki",
       "description": "Pure-Lin Internal CA and X.509 v3 PKI library with Ed25519, ECDSA P-256, and GM SM2 signing, PKCS#10 CSR validation, CRL v2, OCSP status codec, and SPIFFE X.509-SVID issuance and rotation.",
       "description_zh": "纯 Lin 内部 CA 与 X.509 v3 PKI 库，支持 Ed25519、ECDSA P-256 与国密 SM2 签发、PKCS#10 CSR 校验、CRL v2 吊销列表、OCSP 状态编解码及 SPIFFE X.509-SVID 签发与轮换。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T15:26:17Z",
+      "indexed_at": "2027-01-02T17:07:42Z",
       "pure": true
     },
     {
@@ -2098,12 +2098,12 @@
     },
     {
       "name": "lin-community/pqc",
-      "vers": "0.2.7",
+      "vers": "0.2.8",
       "git": "https://github.com/lin-community/pqc",
       "description": "Pure-Lin Post-Quantum Cryptography: FIPS 202 (SHA-3, SHAKE), FIPS 203 (ML-KEM-512/768/1024), and FIPS 204 (ML-DSA-44/65/87).",
       "description_zh": "纯 Lin 实现的后量子密码库：FIPS 202（SHA-3、SHAKE）、FIPS 203（ML-KEM-512/768/1024）与 FIPS 204（ML-DSA-44/65/87）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T12:05:28Z",
+      "indexed_at": "2027-01-02T17:07:48Z",
       "pure": true
     },
     {
@@ -2547,12 +2547,12 @@
     },
     {
       "name": "lin-community/stdio",
-      "vers": "0.1.1",
+      "vers": "0.1.2",
       "git": "https://github.com/lin-community/stdio",
       "description": "Ergonomic, zero-dependency pure-Lin console I/O, streaming Scanner, type-safe Formatter, buffered Writer, and mockable interactive prompts.",
       "description_zh": "零依赖、纯 Lin 的高人体工学标准输入输出库，提供流式 Scanner、类型安全 Formatter、缓冲 Writer 与可测试交互提示。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:41:39Z",
+      "indexed_at": "2027-01-02T17:08:18Z",
       "pure": true
     },
     {
@@ -2974,21 +2974,21 @@
     },
     {
       "name": "lin-community/wgpu",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/wgpu",
       "description": "WebGPU (wgpu-native) C API dynamic FFI bindings and idiomatic Lin wrappers for GPU compute and rendering.",
       "description_zh": "基于 core.ffi 与 dynload 动态加载的 Lin 语言 WebGPU (wgpu-native) C API 绑定与惯用封装，覆盖实例、适配器、设备、队列、缓冲区、着色器模块与命令编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:52:25Z"
+      "indexed_at": "2027-01-02T17:08:53Z"
     },
     {
       "name": "lin-community/window",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/window",
       "description": "Cross-platform native window, event queue, RGBA8888 presentation, and surface handle bindings via dynload (zero third-party C DLLs), with deterministic MockWindow backend.",
       "description_zh": "基于 dynload 动态加载的跨平台原生窗口、事件队列、RGBA8888 软件呈现与渲染表面句柄库（零第三方 C DLL），内置确定性 MockWindow 无头后端。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:12:35Z"
+      "indexed_at": "2027-01-02T17:08:55Z"
     },
     {
       "name": "lin-community/ws",
