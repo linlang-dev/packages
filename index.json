@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "packages": [
     {
       "name": "izouxv/lin-grpc",
@@ -100,12 +100,12 @@
     },
     {
       "name": "lin-community/argon2",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/argon2",
       "description": "Pure-Lin RFC 9106 Argon2id/Argon2i/Argon2d password hashing and PHC string format library.",
       "description_zh": "纯 Lin 实现的 RFC 9106 Argon2id/Argon2i/Argon2d 密码哈希与 PHC 字符串格式库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:21:59Z",
+      "indexed_at": "2027-01-02T06:45:26Z",
       "pure": true
     },
     {
@@ -150,12 +150,12 @@
     },
     {
       "name": "lin-community/auth-extra",
-      "vers": "0.2.5",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/auth-extra",
       "description": "Pure-Lin RFC 4226/6238 HOTP/TOTP (Base32, otpauth:// URI, recovery codes) and legacy OpenBSD BCrypt ($2a$/$2b$/$2y$) migration helper.",
       "description_zh": "纯 Lin 实现的 RFC 4226/6238 HOTP/TOTP（含 Base32、otpauth:// URI、恢复码）与遗留 OpenBSD BCrypt（$2a$/$2b$/$2y$）迁移助手。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:10Z",
+      "indexed_at": "2027-01-02T06:45:30Z",
       "pure": true
     },
     {
@@ -684,12 +684,12 @@
     },
     {
       "name": "lin-community/fs-bare",
-      "vers": "0.1.2",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/fs-bare",
       "description": "Zero-GC pure-Lin bare-metal COW block filesystem with dual-slot atomic superblocks, CRC32C integrity, bad-block skip list, and optional storage PageIo adapter.",
       "description_zh": "零 GC 纯 Lin 裸机写时复制（COW）块文件系统：双槽位原子超级块、CRC32C 端到端校验、坏块跳过表与可选 storage PageIo 宿主适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:15:27Z",
+      "indexed_at": "2027-01-02T06:46:03Z",
       "pure": true
     },
     {
@@ -1048,12 +1048,12 @@
     },
     {
       "name": "lin-community/kv",
-      "vers": "0.2.6",
+      "vers": "0.2.7",
       "git": "https://github.com/lin-community/kv",
       "description": "Pure-Lin zero-dependency embedded single-file persistent key-value store (Bitcask append-only log + WAL + in-memory hash index + online compaction + CRC32C).",
       "description_zh": "纯 Lin 零依赖嵌入式单文件持久化键值存储（Bitcask 追加日志 + WAL + 内存哈希索引 + 在线压缩 + CRC32C 校验）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:24:16Z",
+      "indexed_at": "2027-01-02T06:46:27Z",
       "pure": true
     },
     {
@@ -1389,12 +1389,12 @@
     },
     {
       "name": "lin-community/net-bare",
-      "vers": "0.1.2",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/net-bare",
       "description": "Zero-GC pure-Lin bare-metal TCP/IP stack over net-pkt with NetDevice DIP trait, ARP cache, IPv4/IPv6/ICMP/ICMPv6, UDP sockets, RFC 9293 TCP state machine, and DHCPv4 codec.",
       "description_zh": "基于 net-pkt 的零 GC 纯 Lin 裸机零堆 TCP/IP 网络协议栈：NetDevice DIP 契约、ARP 缓存、IPv4/IPv6/ICMP/ICMPv6、UDP 套接字、RFC 9293 TCP 状态机与 DHCPv4 编解码。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:16:22Z",
+      "indexed_at": "2027-01-02T06:46:47Z",
       "pure": true
     },
     {
@@ -1828,12 +1828,12 @@
     },
     {
       "name": "lin-community/rtos",
-      "vers": "0.1.2",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/rtos",
       "description": "Zero-GC deterministic pure-Lin RTOS kernel core with O(1) priority bitmap scheduler, priority inheritance mutexes, tickless delta timer wheel, bounded IPC primitives, and software watchdog.",
       "description_zh": "零 GC 确定性纯 Lin 实时操作系统（RTOS）内核核心：O(1) 优先级位图调度器、优先级继承互斥锁、无滴答增量时间轮、有界静态 IPC 原语与软件看门狗。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:43Z",
+      "indexed_at": "2027-01-02T06:47:15Z",
       "pure": true
     },
     {
@@ -2028,12 +2028,12 @@
     },
     {
       "name": "lin-community/ssh",
-      "vers": "0.2.1",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/ssh",
-      "description": "Pure-Lin RFC 4251-4254 SSH-2 client with curve25519-sha256, AEAD transport, Fail-Closed known_hosts, multiplexed session channels, and SFTP v3",
-      "description_zh": "纯 Lin RFC 4251-4254 SSH-2 客户端库，支持 curve25519-sha256、AEAD 加密传输、默认 Fail-Closed known_hosts、多路复用会话通道与 SFTP v3",
+      "description": "Pure-Lin RFC 4251-4254 SSH-2 client with RFC 10042 mlkem768x25519-sha256 hybrid PQ KEX, curve25519-sha256, AEAD transport, Fail-Closed known_hosts, multiplexed session channels, and SFTP v3",
+      "description_zh": "纯 Lin RFC 4251-4254 SSH-2 客户端库，支持 RFC 10042 mlkem768x25519-sha256 混合后量子 KEX、curve25519-sha256、AEAD 加密传输、默认 Fail-Closed known_hosts、多路复用会话通道与 SFTP v3",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:26:06Z",
+      "indexed_at": "2027-01-02T06:47:29Z",
       "pure": true
     },
     {
@@ -2356,12 +2356,12 @@
     },
     {
       "name": "lin-community/webauthn",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/webauthn",
       "description": "Pure-Lin W3C WebAuthn Level 2/3 (Passkeys / FIDO2) server-side verification library supporting ES256, EdDSA, and RS256.",
       "description_zh": "纯 Lin 实现的 W3C WebAuthn Level 2/3（Passkeys / FIDO2）服务端验证库，支持 ES256、EdDSA 与 RS256。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:17:31Z",
+      "indexed_at": "2027-01-02T06:47:49Z",
       "pure": true
     },
     {
