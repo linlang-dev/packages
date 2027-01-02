@@ -2577,6 +2577,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/wasm-rt",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/wasm-rt",
+      "description": "Pure-Lin WebAssembly 1.0 interpreter with strict binary decoder, deterministic instruction fuel metering, bounds-checked linear memory, and fail-closed WASI preview1 sandbox.",
+      "description_zh": "纯 Lin WebAssembly 1.0 解释器运行时，提供严格二进制解码器、确定性指令燃料计量（Fuel Metering）、越界防护线性内存与默认拒绝（Fail-Closed）WASI preview1 沙箱。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:24:00Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/web",
       "vers": "0.2.6",
       "git": "https://github.com/lin-community/web",

@@ -1039,6 +1039,10 @@
     "repository_id": 1516478921,
     "owner_id": 370594606
   },
+  "lin-community/wasm-rt": {
+    "repository_id": 1521889751,
+    "owner_id": 370594606
+  },
   "lin-community/web": {
     "repository_id": 1504504743,
     "owner_id": 370594606
