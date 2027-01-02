@@ -503,6 +503,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/doc-layout",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/doc-layout",
+      "description": "Pure-Lin lightweight static document HTML5-subset DOM, CSS selector/cascade, and Block/Inline/Flex/Table layout solver emitting deterministic LayoutBox display lists (non-browser, zero JS, zero networking).",
+      "description_zh": "纯 Lin 轻量级静态文档 HTML5 子集 DOM、CSS 选择器级联与 Block/Inline/Flex/Table 布局引擎，输出确定性 LayoutBox 显示列表（非浏览器、零 JS、零网络）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T13:37:24Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/docx",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/docx",
