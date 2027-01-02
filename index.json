@@ -913,12 +913,12 @@
     },
     {
       "name": "lin-community/gui-kit",
-      "vers": "0.2.2",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/gui-kit",
-      "description": "Pure-Lin GPUI-Component desktop widget library powered by gui@0.3.0 with macOS Native Crisp default theme, UiSurface DIP trait, and deterministic SoftwareSurface.",
-      "description_zh": "基于 gui@0.3.0 的纯 Lin GPUI-Component 原生桌面组件库，默认内置 macOS Native Crisp 主题，并保留 UiSurface 依赖倒置 Trait 与无头 SoftwareSurface。",
+      "description": "Pure-Lin GPUI-Component desktop widget library powered by gui@0.4.0 with WgpuSurfaceAdapter/GoldenSurface, A11yFocusTree FocusNavController, CommandPalette, DataTableView, and macOS Native Crisp theme.",
+      "description_zh": "基于 gui@0.4.0 的纯 Lin GPUI-Component 原生桌面组件库，提供 WgpuSurfaceAdapter/GoldenSurface、A11yFocusTree 焦点导航控制器、CommandPalette、DataTableView 与 macOS Native Crisp 主题。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:50:18Z",
+      "indexed_at": "2027-01-02T15:07:31Z",
       "pure": true
     },
     {
@@ -1052,12 +1052,12 @@
     },
     {
       "name": "lin-community/iot-edge",
-      "vers": "0.1.0",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/iot-edge",
-      "description": "Pure-Lin industrial IoT edge point-table & thing-model engine with ABCD/CDAB/BADC/DCBA register codecs, Mutex hot-reload, CRC32C store-and-forward WAL, and offline edge alarm rules.",
-      "description_zh": "纯 Lin 工业物联网边缘点表与物模型引擎：支持 ABCD/CDAB/BADC/DCBA 寄存器编解码、Mutex 热更新快照、CRC32C 断网续传 WAL 队列与离线边缘规则触发器。",
+      "description": "Pure-Lin industrial IoT edge point-table, persistent 7-day fs-extent COW store-and-forward WAL, Modbus/OPC-UA/MQTT ingress adapters with deadband/quality filters, ABCD/CDAB/BADC/DCBA codecs, and offline alarm rules.",
+      "description_zh": "纯 Lin 工业物联网边缘数据面引擎：支持 ABCD/CDAB/BADC/DCBA 寄存器编解码、Mutex 热更新点表、基于 fs-extent COW 块设备的 7 天持久化断网续传 WAL、Modbus/OPC-UA/MQTT 接入适配器与死区/质量过滤，以及离线边缘告警规则。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T13:36:56Z",
+      "indexed_at": "2027-01-02T15:07:41Z",
       "pure": true
     },
     {
