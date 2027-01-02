@@ -130,12 +130,12 @@
     },
     {
       "name": "lin-community/audio",
-      "vers": "0.1.12",
+      "vers": "0.1.13",
       "git": "https://github.com/lin-community/audio",
       "description": "Pure-Lin audio buffer, RIFF WAVE, RFC 9639 FLAC lossless codec, RFC 3533 Ogg container, and DSP pipeline.",
       "description_zh": "纯 Lin 实现的音频缓冲区、RIFF WAVE、RFC 9639 FLAC 无损编解码器、RFC 3533 Ogg 容器与 DSP 信号处理管线。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:06Z",
+      "indexed_at": "2027-01-02T11:16:29Z",
       "pure": true
     },
     {
@@ -160,12 +160,12 @@
     },
     {
       "name": "lin-community/authz",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/authz",
       "description": "Pure-Lin unified RBAC, multi-tenant domain, ABAC (safe expr VM), and ReBAC authorization engine with Casbin-style model/CSV loading, atomic hot-reload snapshots, policy combiners, and audit traces.",
       "description_zh": "纯 Lin 统一权限引擎：支持 RBAC、多租户域隔离、ABAC（基于 expr 安全虚拟机）与 ReBAC 关系图（带环路与深度防线），提供 Casbin 风格 .conf/.csv 加载、原子热更新快照、组合策略与决策审计轨迹。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:14:51Z",
+      "indexed_at": "2027-01-02T11:16:33Z",
       "pure": true
     },
     {
@@ -322,12 +322,12 @@
     },
     {
       "name": "lin-community/cli-gen",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/cli-gen",
       "description": "Pure-Lin std.gen source generator for strongly typed CLI argument parsing, help text, and subcommand dispatch.",
       "description_zh": "基于 std.gen 的纯 Lin 命令行源码生成器，为注解结构体生成强类型参数解析、帮助文本与子命令分发。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:33:30Z",
+      "indexed_at": "2027-01-02T11:16:47Z",
       "pure": true
     },
     {
@@ -342,12 +342,12 @@
     },
     {
       "name": "lin-community/cmdkit",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/cmdkit",
       "description": "Pure-Lin safe local command execution, port probing, listening-table parsing, and cross-platform service control toolkit.",
       "description_zh": "纯 Lin 安全本机命令执行、端口探测、监听表解析与跨平台服务控制工具箱。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:33:33Z",
+      "indexed_at": "2027-01-02T11:16:51Z",
       "pure": true
     },
     {
@@ -484,12 +484,12 @@
     },
     {
       "name": "lin-community/diff",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/diff",
       "description": "Pure-Lin Myers O(ND) linear-space diff with unified patch parse/apply and line/word/char comparison.",
       "description_zh": "纯 Lin 线性空间 Myers O(ND) 差异库，支持 Unified Diff 解析与应用、路径安全校验及行/词/字符级对比。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:33:51Z",
+      "indexed_at": "2027-01-02T11:17:03Z",
       "pure": true
     },
     {
@@ -514,12 +514,12 @@
     },
     {
       "name": "lin-community/dotenv",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/dotenv",
       "description": "Lightweight, zero-dependency .env file parser and environment loader.",
       "description_zh": "轻量零依赖 .env 文件解析与环境变量加载器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:23:04Z",
+      "indexed_at": "2027-01-02T11:17:07Z",
       "pure": true
     },
     {
@@ -704,12 +704,12 @@
     },
     {
       "name": "lin-community/gb28181",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/gb28181",
       "description": "Pure-Lin GB/T 28181-2016/2022 & GB 35114 video surveillance signaling and media protocol library: Sans-IO SIP core, MD5/SHA-256/SM3 Digest auth with replay guard, MANSCDP XML & 8-byte PTZ codec, GB28181 SDP, RFC 4571 & MPEG-PS over RTP muxer/demuxer, and smart-socket TCP/TLS/TLCP transport.",
       "description_zh": "纯 Lin 实现的 GB/T 28181-2016/2022 与 GB 35114 视频监控信令与媒体协议库：Sans-IO SIP 信令核、支持 MD5/SHA-256/国密 SM3 与防重放的 Digest 认证、MANSCDP XML 与 8 字节 PTZ 编解码、GB28181 SDP、RFC 4571 与 MPEG-PS over RTP 复用/解复用及 smart-socket TCP/TLS/TLCP 传输适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:35:55Z",
+      "indexed_at": "2027-01-02T11:17:21Z",
       "pure": true
     },
     {
@@ -801,12 +801,12 @@
     },
     {
       "name": "lin-community/graphql",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/graphql",
       "description": "Zero-dependency pure-Lin Sans-IO GraphQL (October 2021) lexer, flat-arena parser, fragment-expanding DoS validator, and immutable schema executor.",
       "description_zh": "零依赖纯 Lin Sans-IO GraphQL（October 2021）词法器、扁平 Arena 解析器、片段展开防 DoS 校验器与不可变 Schema 执行器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:34:32Z",
+      "indexed_at": "2027-01-02T11:17:33Z",
       "pure": true
     },
     {
@@ -1500,12 +1500,12 @@
     },
     {
       "name": "lin-community/openapi",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/openapi",
       "description": "Pure-Lin, zero-dependency OpenAPI 3.1.0 document builder, strict validator, deterministic JSON serializer, and XSS-safe Swagger UI HTML renderer.",
       "description_zh": "纯 Lin 零依赖 OpenAPI 3.1.0 文档构建器：支持严格校验、确定性 JSON 序列化与防 XSS Swagger UI 页面渲染。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:08Z",
+      "indexed_at": "2027-01-02T11:18:27Z",
       "pure": true
     },
     {
