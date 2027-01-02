@@ -1588,6 +1588,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/pcap",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/pcap",
+      "description": "Zero-dependency, zero-GC (@file:NoGC, --bare) pure-Lin libpcap (LE/BE, us/ns) and PCAPNG (SHB/IDB/EPB/SPB/ISB) streaming packet capture codec with zero-alloc L2-L4 packet filtering.",
+      "description_zh": "零依赖、零 GC（@file:NoGC、--bare）纯 Lin 抓包格式编解码库，支持经典 libpcap（大小端、微秒/纳秒）与 PCAPNG（SHB/IDB/EPB/SPB/ISB）流式读写及零分配 L2-L4 报文过滤。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T13:36:36Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/pcsc",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/pcsc",
