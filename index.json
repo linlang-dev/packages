@@ -2338,6 +2338,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/snmp",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/snmp",
+      "description": "Pure-Lin Sans-IO SNMP v1/v2c/v3 network management protocol core: strict BER codecs, Get/GetNext/GetBulk/Set/Response/Trap/Inform PDUs, USM HMAC-SHA256-128 + AES-128-CFB with 150s replay window, and Mutex-safe MIB agent simulator.",
+      "description_zh": "纯 Lin Sans-IO SNMP v1/v2c/v3 网管协议核：严格 BER 编解码、Get/GetNext/GetBulk/Set/Response/Trap/Inform PDU、USM HMAC-SHA256-128 与 AES-128-CFB 150 秒防重放保护及并发安全 MIB 代理模拟器。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:42:33Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/socket-io",
       "vers": "0.1.10",
       "git": "https://github.com/lin-community/socket-io",
