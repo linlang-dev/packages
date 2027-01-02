@@ -1968,6 +1968,16 @@
       "indexed_at": "2027-01-02T10:51:29Z"
     },
     {
+      "name": "lin-community/rdp",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/rdp",
+      "description": "Pure-Lin Sans-IO MS-RDPBCGR protocol core: RFC 1006 TPKT, X.224 CR/CC/DT with RDP/SSL/HYBRID negotiation, MCS T.125 BER Connect-Initial/Response & domain PDUs, basic GCC/Security headers, bounded virtual channel chunking/reassembly, and CRC32C-verified RDPR v1 graphical session audit recording.",
+      "description_zh": "纯 Lin Sans-IO MS-RDPBCGR 协议核心库：实现 RFC 1006 TPKT、X.224 连接协商（含 RDP/SSL/HYBRID 标志）、MCS T.125 BER Connect-Initial/Response 与域 PDU、基础 GCC 与安全头编解码、带防炸弹上限的虚拟通道分片重组，以及基于 CRC32C 防篡改校验的 RDPR v1 图形会话审计录制与回放。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:29:53Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/redis",
       "vers": "0.2.10",
       "git": "https://github.com/lin-community/redis",
