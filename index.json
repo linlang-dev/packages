@@ -634,6 +634,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/eon-pkg",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/eon-pkg",
+      "description": "100% Pure-Lin EON1 cross-device application/service/driver package format: byte-compatible 144-byte EON1 binary header, everon.toml manifest validator, acorn container packer/verifier with BLAKE3 and Ed25519 signatures, pre-allocation zip-bomb guards, 3-mode target selection (native/wasm/lbc), and fail-closed CapabilityPolicy.",
+      "description_zh": "100% 纯 Lin 实现的 EON1 跨端应用/服务/驱动打包与验签库：与 lin-os 逐字节兼容的 144B EON1 二进制头、everon.toml 清单校验器、基于 acorn/BLAKE3/Ed25519 的打包与先验签后解压校验器、防解压炸弹配额、三态目标择优（native/wasm/lbc）与默认拒绝 CapabilityPolicy。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T14:56:06Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/erasure",
       "vers": "0.1.5",
       "git": "https://github.com/lin-community/erasure",
