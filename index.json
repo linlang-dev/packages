@@ -1690,6 +1690,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/netcode",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/netcode",
+      "description": "Pure-Lin Sans-IO deterministic GGPO-style rollback netcode, redundant NCD1 wire codec, delta-compressed snapshots, jitter-buffer interpolation, and spatial AOI interest management.",
+      "description_zh": "纯 Lin 实现的 Sans-IO 确定性类 GGPO 回滚网络同步、NCD1 冗余协议编解码、增量压缩快照、抖动缓冲插值与空间 AOI 兴趣管理库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:47:44Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/netlink-linux",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/netlink-linux",
