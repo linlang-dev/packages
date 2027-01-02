@@ -321,6 +321,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/chunk-store",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/chunk-store",
+      "description": "Pure-Lin PBS-style FastCDC variable-length content-addressed chunk deduplication store with BLAKE3 digests, per-chunk Zstd compression, client-side AES-256-GCM encryption, manifest verification, and mark-and-sweep GC.",
+      "description_zh": "纯 Lin 实现的类 PBS FastCDC 可变长内容寻址分块去重存储库，支持 BLAKE3 摘要、单块 Zstd 压缩、客户端 AES-256-GCM 加密、快照校验与标记清除 GC。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:22:03Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cli-gen",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/cli-gen",
