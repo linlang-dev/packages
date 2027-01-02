@@ -34,12 +34,12 @@
     },
     {
       "name": "lin-community/acorn",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/acorn",
       "description": "100% Pure-Lin modern 7z-class archiver, library, and CLI: ACRN v1 chunked/solid multi-codec (Zstd/LZ4/Brotli/Gzip/Store) container, hardware AES-256-GCM + Argon2id + BLAKE3 authenticated encryption, Reed-Solomon self-healing recovery records, multi-core fiber parallelism, and Zip/Tar compatibility.",
       "description_zh": "100% 纯 Lin 实现的现代 7z 级归档库与 CLI：ACRN v1 分块/固实多算法容器（Zstd/LZ4/Brotli/Gzip/Store）、硬件 AES-256-GCM + Argon2id + BLAKE3 认证加密、Reed-Solomon 自愈恢复记录、多核纤程并行与 Zip/Tar 兼容。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T12:02:01Z",
+      "indexed_at": "2027-01-02T17:34:02Z",
       "bins": [
         "acorn"
       ],
@@ -1062,12 +1062,12 @@
     },
     {
       "name": "lin-community/gui",
-      "vers": "0.4.0",
+      "vers": "0.4.1",
       "git": "https://github.com/lin-community/gui",
       "description": "Pure-Lin GPUI-paradigm direct UI core engine and immediate-mode cross-platform GUI library with macOS Native Crisp theme, 6-primitive Scene + SDF/GPU dual backend, TrueType/CJK text atlas, and virtualized UniformList.",
       "description_zh": "纯 Lin GPUI 范式直连 UI 核心引擎与即时模式跨平台 GUI 库，内置 macOS Native Crisp 主题、6 图元 Scene 与 SDF/GPU 双后端、TrueType/CJK 字形图集与虚拟化 UniformList。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T13:40:32Z",
+      "indexed_at": "2027-01-02T17:35:18Z",
       "pure": true
     },
     {
@@ -1839,12 +1839,12 @@
     },
     {
       "name": "lin-community/oakbox",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/oakbox",
       "description": "100% Pure-Lin deterministic verification sandbox library (simbox parity): kernel routing/lease/grant/manifest, BLAKE3+SHA-256 world snapshots, multi-world atomic cuts, SQLite WAL crash plans, HTTP/TCP fault proxy, cassette replay, and QMP RR ledger.",
       "description_zh": "100% 纯 Lin 实现的确定性验证沙盒库（完整对标 simbox）：内核路由/租约/授权/清单、BLAKE3+SHA-256 世界快照、多世界原子切分、SQLite WAL 崩溃计划、HTTP/TCP 故障代理、磁带录制回放与 QMP RR 账本。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T12:04:59Z",
+      "indexed_at": "2027-01-02T17:36:16Z",
       "bins": [
         "oakbox"
       ],
@@ -2178,12 +2178,12 @@
     },
     {
       "name": "lin-community/raylib",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/raylib",
       "description": "Raylib 5 dynamic FFI bindings (core.ffi/std.ffi) and idiomatic 2D/3D graphics, input, and audio wrapper for Lin.",
       "description_zh": "基于 core.ffi/std.ffi 动态加载的 Lin 语言 Raylib 5 绑定与惯用 2D/3D 图形、输入及音频封装库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:51:29Z"
+      "indexed_at": "2027-01-02T17:36:43Z"
     },
     {
       "name": "lin-community/rdp",
@@ -2425,12 +2425,12 @@
     },
     {
       "name": "lin-community/shell-core",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/shell-core",
       "description": "Pure-Lin L2 structured shell engine core with zero external dependencies: lexer/AST parser, typed ValueStream pipelines, fail-closed CapabilityPolicy, ShellHost DIP trait + MemoryHost, structured builtins (ls/where/select/sort/grep/etc.), and PosixSubset mode.",
       "description_zh": "零外部依赖纯 Lin L2 结构化 Shell 引擎核心：包含词法/AST 解析器、类型化 ValueStream 管道、默认拒绝 CapabilityPolicy、ShellHost 依赖倒置 Trait 与 MemoryHost、结构化内建命令（ls/where/select/sort/grep 等）与 PosixSubset 兼容模式。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T13:27:44Z",
+      "indexed_at": "2027-01-02T17:37:03Z",
       "pure": true
     },
     {
