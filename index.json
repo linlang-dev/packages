@@ -1072,12 +1072,12 @@
     },
     {
       "name": "lin-community/gui-kit",
-      "vers": "0.3.0",
+      "vers": "0.3.1",
       "git": "https://github.com/lin-community/gui-kit",
-      "description": "Pure-Lin GPUI-Component desktop widget library powered by gui@0.4.0 with WgpuSurfaceAdapter/GoldenSurface, A11yFocusTree FocusNavController, CommandPalette, DataTableView, and macOS Native Crisp theme.",
-      "description_zh": "基于 gui@0.4.0 的纯 Lin GPUI-Component 原生桌面组件库，提供 WgpuSurfaceAdapter/GoldenSurface、A11yFocusTree 焦点导航控制器、CommandPalette、DataTableView 与 macOS Native Crisp 主题。",
+      "description": "Pure-Lin GPUI-Component desktop widget library powered by zero-unsafe gui@0.4.1 with WgpuSurfaceAdapter/GoldenSurface, A11yFocusTree FocusNavController, CommandPalette, DataTableView, and macOS Native Crisp theme.",
+      "description_zh": "基于零 unsafe gui@0.4.1 的纯 Lin GPUI-Component 原生桌面组件库，提供 WgpuSurfaceAdapter/GoldenSurface、A11yFocusTree 焦点导航控制器、CommandPalette、DataTableView 与 macOS Native Crisp 主题。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T15:07:31Z",
+      "indexed_at": "2027-01-02T17:45:07Z",
       "pure": true
     },
     {
