@@ -311,6 +311,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/cdc-pool",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/cdc-pool",
+      "description": "Pure-Lin PgBouncer-style database connection pool (Session/Transaction/Statement modes, reset-on-checkin safety), lag-aware read-write split router with read-your-writes stickiness and circuit-breaker failover, and Debezium-lite CRC32C WAL CDC change-stream engine with durable checkpointing.",
+      "description_zh": "纯 Lin PgBouncer 风格数据库连接池（支持 Session/Transaction/Statement 三模式与归还重置隔离）、读写分离与读己所写粘滞路由器（含延迟感知与熔断回退），以及 Debezium-lite CRC32C WAL CDC 变更流引擎（支持持久化检查点与死信队列）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:41:40Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cdp",
       "vers": "0.1.7",
       "git": "https://github.com/lin-community/cdp",
