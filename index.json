@@ -1620,6 +1620,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/navmesh",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/navmesh",
+      "description": "Pure-Lin Recast/Detour-style convex polygon navigation mesh builder, A* corridor search, SSFA funnel string-pulling, and RVO2/ORCA local crowd avoidance.",
+      "description_zh": "纯 Lin 实现的类 Recast/Detour 凸多边形导航网格构建器、A* 走廊搜索、SSFA 漏斗路径平滑与 RVO2/ORCA 局部人群避障库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:40:43Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/net-bare",
       "vers": "0.2.1",
       "git": "https://github.com/lin-community/net-bare",
