@@ -78,12 +78,12 @@
     },
     {
       "name": "lin-community/ansi",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/ansi",
       "description": "Zero-dependency ANSI terminal colors, 24-bit TrueColor, and escape-sequence stripping.",
       "description_zh": "零依赖 ANSI 终端颜色、24 位真彩色与转义序列剥离。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:21:55Z",
+      "indexed_at": "2027-01-02T10:39:04Z",
       "pure": true
     },
     {
@@ -372,12 +372,12 @@
     },
     {
       "name": "lin-community/console",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/console",
       "description": "Pure-Lin unified rich terminal I/O facade combining stdio, ansi, prompt, table, and progress with automatic NO_COLOR/TTY adaptation and headless Memory testing.",
       "description_zh": "纯 Lin 富终端统一输入输出门面：整合 stdio、ansi、prompt、table 与 progress，支持 NO_COLOR/非 TTY 自动降级与无头确定性单测。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T14:50:13Z",
+      "indexed_at": "2027-01-02T10:39:27Z",
       "pure": true
     },
     {
@@ -1123,12 +1123,12 @@
     },
     {
       "name": "lin-community/lin-s3",
-      "vers": "0.3.8",
+      "vers": "0.3.9",
       "git": "https://github.com/lin-community/lin-s3",
       "description": "Production-grade pure-Lin S3-compatible object storage (v0.3) powered by smart-http L7 ingress (RFC 9112 anti-smuggling, bounded streaming multipart uploads, unlimited keep-alive, zero-leak RequestCtxPool SigV4 zeroization), k=4,m=2 Reed-Solomon erasure coding with bit-rot auto-healing, AWS SigV4 + Presigned URLs, WORM Object Lock, TLS 1.3 (+mTLS) & GM/T 0024 SM2 dual-cert TLCP, WAL-persisted Argon2id/TOTP IAM, and zero-CDN svg/icons/chart/loom-ui Web Console.",
       "description_zh": "生产级纯 Lin S3 兼容对象存储系统（v0.3），集成 smart-http 高性能 L7 接入层（RFC 9112 防走私、有界流式分段上传、无限长连接、RequestCtxPool 零泄漏与 SigV4 授权头显式清零）、k=4,m=2 Reed-Solomon 纠删码与 Bit-rot 自愈、AWS SigV4 与预签名 URL、WORM 对象锁、TLS 1.3（含双向 mTLS）与国密 GM/T 0024 SM2 双证书 TLCP、WAL 持久化 Argon2id/TOTP IAM 以及零 CDN svg/icons/chart/loom-ui Web 管理后台。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:50:01Z",
+      "indexed_at": "2027-01-02T10:40:26Z",
       "bins": [
         "lin-s3"
       ],
@@ -1679,12 +1679,12 @@
     },
     {
       "name": "lin-community/prompt",
-      "vers": "0.1.11",
+      "vers": "0.1.12",
       "git": "https://github.com/lin-community/prompt",
       "description": "Pure-Lin interactive CLI prompts and TUI components (Input, Password, Confirm, Select, MultiSelect, FuzzySelect) with VT100/ANSI key decoding and headless testing.",
       "description_zh": "纯 Lin 交互式命令行提示与 TUI 组件库（Input、Password、Confirm、Select、MultiSelect、FuzzySelect），内置 VT100/ANSI 按键解码与无头测试支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T14:46:57Z",
+      "indexed_at": "2027-01-02T10:41:10Z",
       "pure": true
     },
     {
@@ -1719,12 +1719,12 @@
     },
     {
       "name": "lin-community/raft",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/raft",
       "description": "Pure-Lin zero-dependency Sans-IO Raft consensus engine with PreVote, fast conflict backtracking, snapshots, single-server membership changes, ReadIndex, and CRC32C binary RPC codec.",
       "description_zh": "纯 Lin 零依赖 Sans-IO Raft 共识状态机引擎，支持 PreVote、快速冲突回退、快照压缩与安装、单节点成员变更、线性一致 ReadIndex 与 CRC32C 二进制 RPC 编解码。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:36:20Z",
+      "indexed_at": "2027-01-02T10:41:14Z",
       "pure": true
     },
     {
@@ -1808,12 +1808,12 @@
     },
     {
       "name": "lin-community/router",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/router",
       "description": "Lightweight, zero-dependency HTTP router and middleware chain for Lin std.http.",
       "description_zh": "面向 Lin std.http 的零依赖 HTTP 路由器与中间件库，支持路径参数、通配符与路由分组。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:36:30Z",
+      "indexed_at": "2027-01-02T10:41:22Z",
       "pure": true
     },
     {
@@ -1959,12 +1959,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.2.9",
+      "vers": "0.2.10",
       "git": "https://github.com/lin-community/smart-socket",
       "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
       "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:33:24Z",
+      "indexed_at": "2027-01-02T10:41:32Z",
       "pure": true
     },
     {
@@ -2038,12 +2038,12 @@
     },
     {
       "name": "lin-community/stdio",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/stdio",
       "description": "Ergonomic, zero-dependency pure-Lin console I/O, streaming Scanner, type-safe Formatter, buffered Writer, and mockable interactive prompts.",
       "description_zh": "零依赖、纯 Lin 的高人体工学标准输入输出库，提供流式 Scanner、类型安全 Formatter、缓冲 Writer 与可测试交互提示。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T14:42:37Z",
+      "indexed_at": "2027-01-02T10:41:39Z",
       "pure": true
     },
     {
@@ -2058,12 +2058,12 @@
     },
     {
       "name": "lin-community/supervisor",
-      "vers": "0.3.3",
+      "vers": "0.3.4",
       "git": "https://github.com/lin-community/supervisor",
       "description": "Pure-Lin OTP-style coroutine and task supervisor with OneForOne/OneForAll restart strategies, exponential backoff via resilience.RetryPolicy, restart-intensity tripping, optional health probes, and LIFO graceful shutdown.",
       "description_zh": "纯 Lin Erlang/OTP 风格协程与子任务监督树：支持 OneForOne / OneForAll 重启策略、复用 resilience.RetryPolicy 的指数退避、重启强度熔断、可选健康探针回调与 LIFO 逆序优雅停机。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:29:29Z",
+      "indexed_at": "2027-01-02T10:41:42Z",
       "pure": true
     },
     {
