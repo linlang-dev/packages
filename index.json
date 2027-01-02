@@ -1879,6 +1879,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/plugin-host",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/plugin-host",
+      "description": "Pure-Lin extensible plugin runtime and priority-ordered Hook bus with fail-closed capability manifests, lifecycle quarantine FSM, native HostPlugin trait, and sandboxed wasm-rt guest execution.",
+      "description_zh": "纯 Lin 可扩展插件运行时与优先级 Hook 总线，提供默认拒绝能力清单、生命周期熔断隔离状态机、原生 HostPlugin Trait 与基于 wasm-rt 的 WebAssembly 1.0 沙箱插件执行。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:34:57Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/pointcloud",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/pointcloud",
