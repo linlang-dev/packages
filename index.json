@@ -2365,6 +2365,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/shader-ir",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/shader-ir",
+      "description": "Pure-Lin WGSL subset parser, semantic validator, exact host-shareable uniform-layout reflector (AlignOf/SizeOf/std140), and declarative RenderGraph DAG scheduler with dead-pass culling and barrier planning.",
+      "description_zh": "纯 Lin WGSL 子集词法/语法解析器、语义校验器、精确主机共享 Uniform 内存布局反射器（AlignOf/SizeOf/std140）与声明式 RenderGraph DAG 调度器（死 Pass 裁剪、资源屏障与生命周期规划）。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T16:03:53Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/shell-core",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/shell-core",
