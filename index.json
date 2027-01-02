@@ -664,6 +664,19 @@
       "pure": true
     },
     {
+      "name": "lin-community/everon-shell",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/everon-shell",
+      "description": "Pure-Lin L4 interactive EveronOS shell, structured pipeline runner, and unified everon (.eon) CLI built on shell-core, console, ansi, and table, with PosixShellHost, MemoryShellAdapter, PAL-47 PalWireAdapter, and fail-closed CapabilityPolicy auditing.",
+      "description_zh": "基于 shell-core、console、ansi 与 table 构建的纯 Lin L4 EveronOS 交互式 Shell、结构化管道运行器与统一 everon (.eon) CLI，内置 PosixShellHost、MemoryShellAdapter、PAL-47 PalWireAdapter 与默认拒绝 CapabilityPolicy 审计。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T14:56:54Z",
+      "bins": [
+        "everon"
+      ],
+      "pure": true
+    },
+    {
       "name": "lin-community/expr",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/expr",
