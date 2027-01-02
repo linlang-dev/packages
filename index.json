@@ -962,6 +962,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/hdf",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/hdf",
+      "description": "100% Pure-Lin zero-GC (@file:NoGC) EveronOS Hardware Driver Foundation (HDF) and Flattened Device Tree (.dtb / FDT v17) parser & builder: zero-copy FDT walking, fixed-capacity DriverRegistry & DeviceBus (Mmio/Pcie/I2c/Spi/Uart), HdfDriver lifecycle FSM with fault isolation and quarantine.",
+      "description_zh": "100% 纯 Lin 零 GC（@file:NoGC）长青 OS（EveronOS）硬件驱动框架（HDF）与扁平设备树（.dtb / FDT v17）解析/构建库：零拷贝设备树遍历、固定容量 DriverRegistry 与五类总线 DeviceBus（Mmio/Pcie/I2c/Spi/Uart）、HdfDriver 生命周期状态机与故障隔离熔断。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:23:07Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/highlight",
       "vers": "0.2.4",
       "git": "https://github.com/lin-community/highlight",
