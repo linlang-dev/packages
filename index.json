@@ -2415,6 +2415,16 @@
       "indexed_at": "2027-01-02T11:41:08Z"
     },
     {
+      "name": "lin-community/vision-track",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/vision-track",
+      "description": "Pure-Lin computer vision tracking and analytics engine featuring RGBA/RGB letterbox NCHW preprocessing, IoU/GIoU/DIoU NMS, YOLO decoder, 2D Kalman + Hungarian ByteTrack, line-crossing counters, polygon ROI dwell alerts, and density heatmaps.",
+      "description_zh": "纯 Lin 计算机视觉跟踪与分析引擎，提供 RGBA/RGB Letterbox NCHW 预处理、IoU/GIoU/DIoU NMS、YOLO 解码、2D 卡尔曼 + 匈牙利 ByteTrack 多目标跟踪、越线双向计数、多边形 ROI 滞留告警与网格密度热力图。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T14:30:14Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/vmm",
       "vers": "0.3.0",
       "git": "https://github.com/lin-community/vmm",
