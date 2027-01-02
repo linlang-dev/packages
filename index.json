@@ -2797,6 +2797,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/vector-gpu",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/vector-gpu",
+      "description": "Pure-Lin Lyon/Vello-style 2D vector path geometry, adaptive de Casteljau flattening, stroke expansion, and NonZero/EvenOdd GPU triangle tessellation engine.",
+      "description_zh": "纯 Lin 实现的 Lyon/Vello 风格二维矢量路径几何、自适应 de Casteljau 曲线扁平化、描边展开与 NonZero/EvenOdd GPU 三角剖分引擎。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T16:05:35Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/video",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/video",
