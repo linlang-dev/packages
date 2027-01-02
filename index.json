@@ -553,6 +553,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/dsp-ctrl",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/dsp-ctrl",
+      "description": "Pure-Lin @file:NoGC bare-metal real-time control and DSP library: PID with anti-windup and bumpless transfer, 1D/2D Kalman and EKF, Madgwick 6-DoF IMU, FIR/IIR Butterworth filters, and in-place radix-2 STFT.",
+      "description_zh": "纯 Lin @file:NoGC 裸机实时控制与数字信号处理库：抗积分饱和无扰切换 PID、1D/2D 卡尔曼与 EKF、Madgwick 六轴姿态融合、FIR/IIR 巴特沃斯滤波器及原地基-2 STFT 频谱分析。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:21:37Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/dts",
       "vers": "0.1.13",
       "git": "https://github.com/lin-community/dts",
