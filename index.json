@@ -1958,6 +1958,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/rfb",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/rfb",
+      "description": "Pure-Lin Sans-IO RFC 6143 RFB 3.8 (VNC) wire codec, handshake state machine, NoVNC WebSocket binary framer, and deterministic session recorder/replayer.",
+      "description_zh": "纯 Lin 无 IO（Sans-IO）RFC 6143 RFB 3.8（VNC）协议编解码器、握手状态机、NoVNC WebSocket 二进制封帧器与确定性会话录制回放器。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:05:21Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/router",
       "vers": "0.2.2",
       "git": "https://github.com/lin-community/router",
