@@ -1179,6 +1179,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/ledger",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/ledger",
+      "description": "Pure-Lin exact-decimal double-entry financial ledger engine with idempotency keys, pre-auth Hold/Capture/Release, daily proration & plan-change calculator, trial balance verification, and hash-chained audit export.",
+      "description_zh": "纯 Lin 精确十进制复式记账金融账本引擎，支持每币种借贷必相等约束、幂等键防重扣、预授权 Hold/Capture/Release 防超卖透支、按日按比例分摊与套餐升降配计算、试算平衡校验及哈希链审计导出。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:04:28Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/lin-audit",
       "vers": "0.5.3",
       "git": "https://github.com/lin-community/lin-audit",
