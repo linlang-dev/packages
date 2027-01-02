@@ -1033,12 +1033,12 @@
     },
     {
       "name": "lin-community/grove",
-      "vers": "0.9.0",
+      "vers": "0.10.0",
       "git": "https://github.com/lin-community/grove",
-      "description": "Pure-Lin batteries-included standard extension kit (32 modules, 38 optional direct deps, zero FFI) with native Lin [features] for zero-dependency core builds, slim default, or opt-in net/tls-native/gm/quic/auth/ops/compress-extra/render.",
-      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（32 模块、38 可选直接依赖、零 FFI），支持原生 Lin [features] 零外部依赖核构建、轻量默认集，以及按需启用 net/tls-native/gm/quic/auth/ops/compress-extra/render。",
+      "description": "Pure-Lin batteries-included standard extension kit (38 modules, 65 optional direct deps, zero FFI) with native Lin [features] for zero-dependency core builds, slim default, or opt-in net/tls-native/gm/quic/auth/ops/compress-extra/render/gui/stdio/codec/db/security/flow.",
+      "description_zh": "面向 Lin 的纯 Lin 一站式高层开发套件（38 模块、65 可选直接依赖、零 FFI），支持原生 Lin [features] 零外部依赖核构建、轻量默认集，以及按需启用 net/tls-native/gm/quic/auth/ops/compress-extra/render/gui/stdio/codec/db/security/flow。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:49:36Z",
+      "indexed_at": "2027-01-02T18:07:30Z",
       "pure": true
     },
     {
