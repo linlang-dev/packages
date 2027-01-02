@@ -15,12 +15,12 @@
     },
     {
       "name": "lin-community/acme",
-      "vers": "0.3.3",
+      "vers": "0.3.4",
       "git": "https://github.com/lin-community/acme",
       "description": "Pure-Lin RFC 8555 ACME v2 client with Sans-IO state machine, EdDSA/ES256 JWS strict jwk/kid switching, pluggable HTTP-01/DNS-01 hooks, CSR finalization, certificate chain validation, and deterministic renewal checks.",
       "description_zh": "纯 Lin RFC 8555 ACME v2 客户端，提供 Sans-IO 状态机、EdDSA/ES256 JWS 严格 jwk/kid 切换、可插拔 HTTP-01/DNS-01 钩子、CSR 终结、证书链校验与确定性续期判断。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:17:59Z",
+      "indexed_at": "2027-01-02T10:20:26Z",
       "pure": true
     },
     {
@@ -170,12 +170,12 @@
     },
     {
       "name": "lin-community/aws",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/aws",
       "description": "Pure-Lin AWS core SDK with SigV4 signing and SQS, DynamoDB, and SES clients.",
       "description_zh": "纯 Lin AWS 核心 SDK，内置 SigV4 签名与 SQS / DynamoDB / SES 客户端。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:18:13Z",
+      "indexed_at": "2027-01-02T10:20:43Z",
       "pure": true
     },
     {
@@ -302,12 +302,12 @@
     },
     {
       "name": "lin-community/cdp",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/cdp",
       "description": "Pure-Lin Chrome DevTools Protocol (CDP) client with loopback HTTP target discovery and WebSocket JSON-RPC.",
       "description_zh": "纯 Lin Chrome DevTools Protocol（CDP）客户端，支持环回 HTTP Target 发现与 WebSocket JSON-RPC 通信。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:18:27Z",
+      "indexed_at": "2027-01-02T10:20:58Z",
       "pure": true
     },
     {
@@ -332,12 +332,12 @@
     },
     {
       "name": "lin-community/clickhouse",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/clickhouse",
       "description": "Pure-Lin ClickHouse HTTP & Native TCP protocol client with columnar Data blocks, streaming JSONEachRow/TSV StreamRows cursor, gzip batch inserts, and multi-endpoint ClusterClient failover.",
       "description_zh": "纯 Lin 实现的 ClickHouse HTTP 与 Native TCP 协议客户端，支持列式 Data 块编解码、流式 JSONEachRow/TSV 游标、gzip 批量写入与多节点 ClusterClient 故障转移。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:11:57Z",
+      "indexed_at": "2027-01-02T10:21:03Z",
       "pure": true
     },
     {
@@ -821,12 +821,12 @@
     },
     {
       "name": "lin-community/grove-webview",
-      "vers": "0.5.3",
+      "vers": "0.5.4",
       "git": "https://github.com/lin-community/grove-webview",
       "description": "Thin cross-platform native WebView FFI plugin for grove.webview (WebView2 / WKWebView / WebKit2GTK) built on dynload.",
       "description_zh": "面向 grove.webview 的跨平台轻量原生 WebView FFI 插件（WebView2 / WKWebView / WebKit2GTK），基于 dynload 动态加载。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:19:09Z"
+      "indexed_at": "2027-01-02T10:21:53Z"
     },
     {
       "name": "lin-community/grpc",
@@ -1018,12 +1018,12 @@
     },
     {
       "name": "lin-community/k8s",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/k8s",
       "description": "Pure-Lin Kubernetes API client with kubeconfig YAML & client-cert validation, in-cluster auth, streaming WatchStream, thread-safe Informer cache, and typed core resources.",
       "description_zh": "纯 Lin 实现的 Kubernetes API 客户端，支持 kubeconfig YAML 与客户端证书校验、In-Cluster 凭据、流式 WatchStream、线程安全 Informer 缓存与核心资源强类型模型。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:19:27Z",
+      "indexed_at": "2027-01-02T10:22:15Z",
       "pure": true
     },
     {
@@ -1038,12 +1038,12 @@
     },
     {
       "name": "lin-community/keyring",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/keyring",
       "description": "Pure-Lin encrypted secret vault and keyring abstraction using Argon2id and AES-256-GCM with atomic writes and zeroization.",
       "description_zh": "纯 Lin 加密凭据保险库与 Keyring 抽象，基于 Argon2id 与 AES-256-GCM，支持原子落盘与内存密钥清零。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:19:30Z",
+      "indexed_at": "2027-01-02T10:22:19Z",
       "pure": true
     },
     {
@@ -1369,12 +1369,12 @@
     },
     {
       "name": "lin-community/nacos",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/nacos",
       "description": "Pure-Lin Nacos 2.x (HTTP OpenAPI + gRPC 9848 bidirectional push codecs & HeartbeatManager) and Consul HTTP API client.",
       "description_zh": "纯 Lin 的 Nacos 2.x（HTTP OpenAPI 与 gRPC 9848 双向推送协议及后台 HeartbeatManager）与 Consul HTTP API 客户端。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:13:09Z",
+      "indexed_at": "2027-01-02T10:22:53Z",
       "pure": true
     },
     {
@@ -1897,12 +1897,12 @@
     },
     {
       "name": "lin-community/search",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/search",
       "description": "Pure-Lin unified search client for Meilisearch v1 and Elasticsearch / OpenSearch 8.x with strict index/ID validation, bounded JSON parsing, and Sans-IO codecs.",
       "description_zh": "纯 Lin 统一搜索引擎客户端，覆盖 Meilisearch v1 与 Elasticsearch / OpenSearch 8.x，内置严格索引/ID 防穿越校验、有界 JSON 解析与 Sans-IO 编解码核。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:20:43Z",
+      "indexed_at": "2027-01-02T10:23:48Z",
       "pure": true
     },
     {
@@ -2018,12 +2018,12 @@
     },
     {
       "name": "lin-community/ssg",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/ssg",
       "description": "Pure-Lin static site generator with TOML/YAML frontmatter, Markdown + syntax highlighting, grove.tmpl layouts, incremental builds, symlink-safe IO, and RSS 2.0 / Atom 1.0 / Sitemap feeds.",
       "description_zh": "纯 Lin 静态站点生成器，支持 TOML/YAML Frontmatter、Markdown 与代码高亮、grove.tmpl 布局模板、内容哈希增量构建、防符号链接穿越与 RSS 2.0 / Atom 1.0 / Sitemap 输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:20:55Z",
+      "indexed_at": "2027-01-02T10:24:02Z",
       "pure": true
     },
     {
@@ -2346,12 +2346,12 @@
     },
     {
       "name": "lin-community/web-kit",
-      "vers": "0.2.7",
+      "vers": "0.2.8",
       "git": "https://github.com/lin-community/web-kit",
       "description": "Pure-Lin zero-reflection, white-box scan-resistant enterprise application framework built on grove.web (successor to sprout).",
       "description_zh": "架在 grove.web 之上的纯 Lin 零反射、白盒抗扫描企业级应用骨架框架（sprout 更名继任包）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T09:21:24Z",
+      "indexed_at": "2027-01-02T10:24:37Z",
       "pure": true
     },
     {
