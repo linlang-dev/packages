@@ -1371,6 +1371,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/linux-ns",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/linux-ns",
+      "description": "Linux container and sandbox isolation primitives behind a clean SandboxBackend trait: namespaces, cgroups v2 resource plans, seccomp-BPF bytecode compiler/evaluator, and tc HTB/TBF QoS planner, with a pure-Lin OfflineMockBackend and Linux-only FFI LinuxSysBackend.",
+      "description_zh": "面向 Linux 容器与沙箱隔离的统一抽象库（SandboxBackend Trait）：提供 Namespace 标志校验、cgroups v2 配额文件规划、seccomp-BPF 字节码编译与求值器以及 tc HTB/TBF 限速规划，内置纯 Lin OfflineMockBackend 与仅限 Linux 的 FFI LinuxSysBackend。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:35:55Z"
+    },
+    {
       "name": "lin-community/llama",
       "vers": "0.2.3",
       "git": "https://github.com/lin-community/llama",
