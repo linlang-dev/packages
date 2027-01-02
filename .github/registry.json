@@ -593,6 +593,10 @@
     "repository_id": 1504066664,
     "owner_id": 370594606
   },
+  "lin-community/log-tsdb": {
+    "repository_id": 1521935500,
+    "owner_id": 370594606
+  },
   "lin-community/loom": {
     "repository_id": 1504506050,
     "owner_id": 370594606

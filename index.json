@@ -1479,6 +1479,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/log-tsdb",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/log-tsdb",
+      "description": "Pure-Lin unified observability backend (Prometheus TSDB + Alertmanager + Loki subset) with Gorilla/DoD compressed chunks, CRC32C WAL crash recovery, cardinality hard-caps, PromQL rate/aggregation, alert grouping/inhibit/silences, and redacted Loki log store.",
+      "description_zh": "纯 Lin 统一可观测性底座库（Prometheus TSDB + Alertmanager + Loki 子集）：支持 Gorilla/DoD 压缩分块、CRC32C WAL 崩溃恢复、高基数上限防 OOM、PromQL 速率与聚合、告警分组/抑制/静默及 Loki 标签日志脱敏存储。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T16:04:41Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/loom",
       "vers": "0.2.6",
       "git": "https://github.com/lin-community/loom",
