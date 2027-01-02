@@ -664,6 +664,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/everon-core",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/everon-core",
+      "description": "100% Pure-Lin EveronOS core services (EO-3): everon-init DAG service supervisor with <100ms driver self-heal and watchdog backoff, everon-samgr capability-gated generational IPC broker with bounded .evidl frame codec and audit sink, and everon-ota A/B atomic OTA state machine with Ed25519/BLAKE3 verification and fs-extent dual-slot torn-write recovery.",
+      "description_zh": "100% 纯 Lin 实现的长青 OS（EveronOS）核心系统服务（EO-3）：everon-init DAG 服务编排与 <100ms 驱动自愈看门狗、everon-samgr 能力门控代际句柄 IPC 代理与有界 .evidl 帧编解码审计、everon-ota 基于 Ed25519/BLAKE3 验签与 fs-extent 双槽掉电恢复的 A/B 原子升级状态机。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:06:14Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/everon-shell",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/everon-shell",
