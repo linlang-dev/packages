@@ -415,12 +415,12 @@
     },
     {
       "name": "lin-community/csv",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/csv",
       "description": "Pure-Lin RFC 4180 CSV/TSV library with configurable CsvDialect, typed header-aware Row helpers, and low-alloc streaming Reader/Writer.",
       "description_zh": "纯 Lin 实现的 RFC 4180 CSV/TSV 库，支持可配置 CsvDialect 方言、表头强类型 Row 与低分配流式 Reader/Writer。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:33:43Z",
+      "indexed_at": "2027-01-02T11:10:13Z",
       "pure": true
     },
     {
@@ -445,12 +445,12 @@
     },
     {
       "name": "lin-community/decimal",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/decimal",
       "description": "Pure-Lin, zero-dependency arbitrary-precision BigInt and financial Decimal arithmetic library.",
       "description_zh": "纯 Lin 零依赖任意精度 BigInt 与金融级 Decimal 算术库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:31:11Z",
+      "indexed_at": "2027-01-02T11:10:16Z",
       "pure": true
     },
     {
@@ -534,12 +534,12 @@
     },
     {
       "name": "lin-community/dts",
-      "vers": "0.1.12",
+      "vers": "0.1.13",
       "git": "https://github.com/lin-community/dts",
       "description": "Pure-Lin std.gen TypeScript .d.ts declaration generator for Lin WebAssembly and ES Module JS exports.",
       "description_zh": "基于 std.gen 的纯 Lin TypeScript .d.ts 类型声明生成器，面向 WebAssembly 与 ES Module JS 导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:15:17Z",
+      "indexed_at": "2027-01-02T11:10:23Z",
       "pure": true
     },
     {
@@ -585,12 +585,12 @@
     },
     {
       "name": "lin-community/encoding",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/encoding",
       "description": "Pure-Lin, zero-dependency character set transcoding (ASCII, Latin-1, Windows-1252, UTF-16LE/BE, GBK, GB18030) and Unicode NFC/NFD normalization.",
       "description_zh": "纯 Lin 零依赖字符集转码（ASCII、Latin-1、Windows-1252、UTF-16LE/BE、GBK、GB18030）与 Unicode NFC/NFD 规范化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:34:05Z",
+      "indexed_at": "2027-01-02T11:10:28Z",
       "pure": true
     },
     {
@@ -969,12 +969,12 @@
     },
     {
       "name": "lin-community/ip-trie",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/ip-trie",
       "description": "Pure-Lin dual-stack IPv4/IPv6 CIDR longest-prefix-match trie backed by a flat arena.",
       "description_zh": "基于扁平 Arena 的纯 Lin 双栈 IPv4/IPv6 CIDR 最长前缀匹配树。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:24:08Z",
+      "indexed_at": "2027-01-02T11:10:54Z",
       "pure": true
     },
     {
@@ -1028,12 +1028,12 @@
     },
     {
       "name": "lin-community/kafka",
-      "vers": "0.3.5",
+      "vers": "0.3.6",
       "git": "https://github.com/lin-community/kafka",
       "description": "Pure-Lin Apache Kafka binary wire protocol client with TLS 1.3, SASL PLAIN/SCRAM, RecordBatch v2 gzip compression, multi-broker leader routing, and Consumer Group rebalance state machine.",
       "description_zh": "纯 Lin 实现的 Apache Kafka 二进制线协议客户端，支持 TLS 1.3、SASL PLAIN/SCRAM 认证、RecordBatch v2 gzip 压缩、多 Broker Leader 路由与消费者组再均衡状态机。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:42:38Z",
+      "indexed_at": "2027-01-02T11:10:59Z",
       "pure": true
     },
     {
@@ -1168,12 +1168,12 @@
     },
     {
       "name": "lin-community/llm",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/llm",
       "description": "Pure-Lin OpenAI-compatible LLM HTTP API client with chat completions, tool calling, embeddings, model listing, and SSE streaming.",
       "description_zh": "纯 Lin 实现的 OpenAI 兼容大语言模型 HTTP 客户端，支持对话补全、工具调用、向量嵌入、模型列表与 SSE 流式解析。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:36:36Z",
+      "indexed_at": "2027-01-02T11:11:09Z",
       "pure": true
     },
     {
@@ -1299,12 +1299,12 @@
     },
     {
       "name": "lin-community/mmdb",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/mmdb",
       "description": "Pure-Lin MaxMind DB (.mmdb) GeoIP reader supporting 24/28/32-bit records, IPv4-in-IPv6 lookup, and bounded pointer decoding.",
       "description_zh": "纯 Lin MaxMind DB (.mmdb) GeoIP 解析器，支持 24/28/32 位记录、IPv6 树内 IPv4 查询及带防环/深度限制的指针解码。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:35:27Z",
+      "indexed_at": "2027-01-02T11:11:19Z",
       "pure": true
     },
     {
@@ -1399,12 +1399,12 @@
     },
     {
       "name": "lin-community/net-pkt",
-      "vers": "0.1.2",
+      "vers": "0.1.3",
       "git": "https://github.com/lin-community/net-pkt",
       "description": "Zero-GC pure-Lin L2-L4 network packet parser, builder, flow inspector, and RFC checksum kernel.",
       "description_zh": "零 GC 纯 Lin L2-L4 网络数据包解析器、构造器、流五元组检查与 RFC 校验和核心库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:24:58Z",
+      "indexed_at": "2027-01-02T11:11:27Z",
       "pure": true
     },
     {
@@ -1878,12 +1878,12 @@
     },
     {
       "name": "lin-community/sanitize",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/sanitize",
       "description": "Pure-Lin whitelist HTML sanitizer with Strict, UGC, and RichText policies, custom PolicyBuilder, entity/control-char URL scheme defense, CSS subset filter, and nesting/size bomb caps.",
       "description_zh": "纯 Lin 实现的白名单 HTML 净化器，内置 Strict、UGC 与 RichText 策略、自定义 PolicyBuilder、实体与控制字符 URL 协议防护、安全 CSS 子集过滤以及嵌套深度与输入体积上限保护。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:29:05Z",
+      "indexed_at": "2027-01-02T11:11:59Z",
       "pure": true
     },
     {
@@ -2404,12 +2404,12 @@
     },
     {
       "name": "lin-community/window",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/window",
       "description": "Cross-platform native window, event queue, RGBA8888 presentation, and surface handle bindings via dynload (zero third-party C DLLs), with deterministic MockWindow backend.",
       "description_zh": "基于 dynload 动态加载的跨平台原生窗口、事件队列、RGBA8888 软件呈现与渲染表面句柄库（零第三方 C DLL），内置确定性 MockWindow 无头后端。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:30:14Z"
+      "indexed_at": "2027-01-02T11:12:35Z"
     },
     {
       "name": "lin-community/ws",
@@ -2433,12 +2433,12 @@
     },
     {
       "name": "lin-community/xml",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/xml",
       "description": "Pure-Lin, zero-dependency XML 1.0 pull parser, flat-arena DOM, and strict-escaping writer with DTD/ENTITY expansion disabled by default.",
       "description_zh": "纯 Lin 零依赖 XML 1.0 拉取式解析器、扁平 Arena DOM 与严格转义写入器，默认彻底禁用 DTD/ENTITY 展开。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:27:14Z",
+      "indexed_at": "2027-01-02T11:12:38Z",
       "pure": true
     },
     {
