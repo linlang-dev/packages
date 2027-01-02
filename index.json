@@ -504,12 +504,12 @@
     },
     {
       "name": "lin-community/dns",
-      "vers": "0.1.7",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/dns",
-      "description": "Pure-Lin RFC 1035 DNS codec (Sans-IO) and client with UDP (EDNS0 + TC=1 TCP fallback), DNS-over-TLS (RFC 7858), and DNS-over-HTTPS (RFC 8484).",
-      "description_zh": "纯 Lin 实现的 RFC 1035 DNS 报文编解码库（Sans-IO）及客户端，支持 UDP（EDNS0 与 TC=1 自动回退 TCP）、DoT（RFC 7858）与 DoH（RFC 8484）。",
+      "description": "Pure-Lin RFC 1035 DNS codec (Sans-IO), UDP/TCP/DoT/DoH client, authoritative RFC 1035 zone & AXFR engine, TTL cache, DoH/DoT/DoQ/mDNS server dispatchers, and GeoDNS/GSLB router.",
+      "description_zh": "纯 Lin 实现的 RFC 1035 DNS 编解码器（Sans-IO）、UDP/TCP/DoT/DoH 客户端、权威区域解析与 AXFR、TTL 缓存、DoH/DoT/DoQ/mDNS 服务端分发器及 GeoDNS/GSLB 路由库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:01:43Z",
+      "indexed_at": "2027-01-02T13:40:05Z",
       "pure": true
     },
     {
@@ -592,12 +592,12 @@
     },
     {
       "name": "lin-community/edge",
-      "vers": "0.3.9",
+      "vers": "0.4.0",
       "git": "https://github.com/lin-community/edge",
-      "description": "Pure-Lin all-in-one edge proxy (v0.3) powered by smart-http L7 ingress/radix router, quic HTTP/3 + Alt-Svc, TLS 1.3 (+mTLS) & GM/T 0024 SM2 dual-cert TLCP, WebSocket/gRPC/streaming proxy, Nacos/etcd discovery, OTel tracing, 2-tier CDN with Singleflight, lin-fn, zero-CDN svg/icons/chart/loom-ui dashboard, and Prometheus metrics.",
-      "description_zh": "纯 Lin 一体化边缘代理（v0.3），集成 smart-http 高性能 L7 接入/基数树路由核心、quic HTTP/3 与 Alt-Svc、TLS 1.3（含双向 mTLS）与国密 GM/T 0024 SM2 双证书 TLCP、WebSocket/gRPC/流式转发、Nacos/etcd 动态上游、OpenTelemetry 链路追踪、二级 CDN 与 Singleflight、lin-fn、零 CDN svg/icons/chart/loom-ui 运维大盘与 Prometheus 指标。",
+      "description": "Pure-Lin all-in-one edge proxy (v0.4) powered by smart-http L7 ingress/radix router, PROXY protocol v1/v2, L4 TCP/UDP SNI load balancer, quic HTTP/3 + Alt-Svc, TLS 1.3 (+mTLS) & SM2 dual-cert TLCP, WebSocket/gRPC/streaming proxy, Nacos/etcd discovery, OTel tracing, persistent disk CDN + Origin Shield, lin-fn, zero-CDN ops dashboard, and Prometheus metrics.",
+      "description_zh": "纯 Lin 一体化边缘代理（v0.4），集成 smart-http L7 接入/基数树路由、PROXY protocol v1/v2、L4 TCP/UDP SNI 负载均衡、quic HTTP/3 与 Alt-Svc、TLS 1.3（含双向 mTLS）与国密 SM2 双证书 TLCP、WebSocket/gRPC/流式转发、Nacos/etcd 动态上游、OpenTelemetry 链路追踪、持久化磁盘 CDN 与 Origin Shield、lin-fn、零 CDN 运维大盘与 Prometheus 指标。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:43:04Z",
+      "indexed_at": "2027-01-02T13:40:11Z",
       "bins": [
         "edge"
       ],
@@ -694,12 +694,12 @@
     },
     {
       "name": "lin-community/font",
-      "vers": "0.1.11",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/font",
-      "description": "Pure-Lin TrueType (glyf/loca) font parser, glyph outline extractor, and anti-aliased software rasterizer.",
-      "description_zh": "纯 Lin 实现的 TrueType (glyf/loca) 字体解析、字形轮廓提取与抗锯齿软件光栅化库。",
+      "description": "Pure-Lin TrueType (glyf/loca) font parser, glyph outline extractor, anti-aliased software rasterizer, 3-channel MSDF generator, and deterministic system/CJK fallback chain.",
+      "description_zh": "纯 Lin 实现的 TrueType (glyf/loca) 字体解析、字形轮廓提取、抗锯齿软件光栅化、3 通道 MSDF 距离场生成与确定性系统/CJK 回退链库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:27Z",
+      "indexed_at": "2027-01-02T13:40:18Z",
       "pure": true
     },
     {
@@ -802,12 +802,12 @@
     },
     {
       "name": "lin-community/gltf",
-      "vers": "0.2.5",
+      "vers": "0.3.0",
       "git": "https://github.com/lin-community/gltf",
-      "description": "Pure-Lin glTF 2.0 / GLB loader with safe limits, accessors, node transforms, materials, textures, skins, keyframe animations, cameras, and GPU-agnostic decoded output.",
-      "description_zh": "纯 Lin 实现的 glTF 2.0 / GLB 加载器，内置安全上限、访问器解码、节点变换、材质纹理、骨骼蒙皮、关键帧动画、相机与 GPU 无关输出。",
+      "description": "Pure-Lin glTF 2.0 / GLB loader and skinning runtime with safe limits, accessors, node transforms, Mat4/SkinHierarchy/SkinningPalette, Step/Linear/CubicSpline animation evaluation, materials, textures, and cameras.",
+      "description_zh": "纯 Lin 实现的 glTF 2.0 / GLB 加载器与骨骼动画运行时，内置安全上限、访问器解码、Mat4/SkinHierarchy/SkinningPalette、Step/Linear/CubicSpline 动画求值与姿态混合、材质纹理及相机解析。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:43Z",
+      "indexed_at": "2027-01-02T13:40:26Z",
       "pure": true
     },
     {
@@ -870,12 +870,12 @@
     },
     {
       "name": "lin-community/gui",
-      "vers": "0.3.4",
+      "vers": "0.4.0",
       "git": "https://github.com/lin-community/gui",
       "description": "Pure-Lin GPUI-paradigm direct UI core engine and immediate-mode cross-platform GUI library with macOS Native Crisp theme, 6-primitive Scene + SDF/GPU dual backend, TrueType/CJK text atlas, and virtualized UniformList.",
       "description_zh": "纯 Lin GPUI 范式直连 UI 核心引擎与即时模式跨平台 GUI 库，内置 macOS Native Crisp 主题、6 图元 Scene 与 SDF/GPU 双后端、TrueType/CJK 字形图集与虚拟化 UniformList。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:50:15Z",
+      "indexed_at": "2027-01-02T13:40:32Z",
       "pure": true
     },
     {
@@ -1360,12 +1360,12 @@
     },
     {
       "name": "lin-community/miniaudio",
-      "vers": "0.1.6",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/miniaudio",
-      "description": "miniaudio C API dynamic FFI bindings and idiomatic Lin wrappers for high-level audio engine/sound playback, spatialization, and low-level audio devices.",
-      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 miniaudio 绑定与惯用封装，覆盖高阶音频引擎/声音播放/空间化与低阶音频设备配置。",
+      "description": "miniaudio C API dynamic FFI bindings, idiomatic Lin audio engine/sound/device wrappers, and a zero-GC lock-free SPSC audio ring buffer with xrun fade-out.",
+      "description_zh": "基于 std.ffi 动态加载的 Lin 语言 miniaudio 绑定与惯用封装，涵盖高阶音频引擎/声音播放/3D空间化、低阶音频设备与零 GC 无锁 SPSC 音频环形缓冲（含 xrun 平滑淡出）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:39:28Z"
+      "indexed_at": "2027-01-02T13:41:06Z"
     },
     {
       "name": "lin-community/mmdb",
@@ -1678,12 +1678,12 @@
     },
     {
       "name": "lin-community/physics3d",
-      "vers": "0.1.5",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/physics3d",
-      "description": "Pure-Lin deterministic 3D rigid-body physics engine: dynamic SAH BVH broadphase, GJK+EPA convex narrowphase, 4-point manifold clipping, no-GC SoA sequential impulse solver, island sleeping, and spatial queries.",
-      "description_zh": "纯 Lin 确定性 3D 刚体物理引擎：动态 SAH BVH 宽相、GJK+EPA 凸体窄相、4 点接触流形裁剪、无 GC SoA 顺序冲量求解器、睡眠岛与空间查询。",
+      "description": "Pure-Lin deterministic 3D rigid-body physics engine: dynamic SAH BVH broadphase, GJK+EPA convex narrowphase, 4-point manifold clipping, no-GC SoA solver, analytic CCD TOI solvers, articulated PGS joints, and spatial queries.",
+      "description_zh": "纯 Lin 确定性 3D 刚体物理引擎：动态 SAH BVH 宽相、GJK+EPA 凸体窄相、4 点接触流形、无 GC SoA 求解器、解析 CCD TOI 连续碰撞检测、PGS 铰链/球窝/距离关节与空间查询。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:51:17Z",
+      "indexed_at": "2027-01-02T13:41:26Z",
       "pure": true
     },
     {
@@ -1847,12 +1847,12 @@
     },
     {
       "name": "lin-community/render3d",
-      "vers": "0.1.6",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/render3d",
-      "description": "Pure-Lin 3D scene graph, glTF skinning, BVH picking, 2x2-quad SIMD software rasterizer, and LWG3 WebGPU wire encoder.",
-      "description_zh": "纯 Lin 3D 场景图、glTF 蒙皮、BVH 射线拾取、2x2 Quad SIMD 软件光栅化器与 LWG3 WebGPU 二进制命令流编码器。",
+      "description": "Pure-Lin 3D scene graph, glTF skinning, BVH picking, 2x2-quad SIMD software rasterizer, LWG3 WebGPU wire encoder, KTX2 metadata decoder, and frame profiler HUD.",
+      "description_zh": "纯 Lin 3D 场景图、glTF 蒙皮、BVH 射线拾取、2x2 Quad SIMD 软件光栅化器、LWG3 WebGPU 命令流编码器、KTX2 容器解析与帧耗时统计 HUD。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:12:08Z",
+      "indexed_at": "2027-01-02T13:41:37Z",
       "pure": true
     },
     {
@@ -2217,12 +2217,12 @@
     },
     {
       "name": "lin-community/text",
-      "vers": "0.1.6",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/text",
-      "description": "Pure-Lin 2D text layout and skyline glyph atlas foundation (wrapping, alignment, rich spans, quad/UV render lists) built on the font package.",
-      "description_zh": "纯 Lin 实现的 2D 文本布局与 Skyline 字形图集底座（自动换行、对齐、富文本 span、quad/UV 渲染列表），基于 font 包构建。",
+      "description": "Pure-Lin 2D text layout, UAX #9 BiDi reorderer, grapheme/ligature shaper, and skyline glyph atlas built on the font package.",
+      "description_zh": "纯 Lin 实现的 2D 文本布局、UAX #9 双向重排、字素/连字整形与 Skyline 字形图集底座，基于 font 包构建。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:10:52Z",
+      "indexed_at": "2027-01-02T13:42:07Z",
       "pure": true
     },
     {
