@@ -1448,6 +1448,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/lorawan",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/lorawan",
+      "description": "Pure-Lin Sans-IO LoRaWAN 1.0.4/1.1 MAC frame and OTAA/ABP crypto codec: RFC 4493 AES-128-CMAC MIC, CTR FRMPayload cipher, JoinRequest/JoinAccept/Rejoin, DevNonce & FCnt32 anti-replay, Class A/C RX windows, EU868 duty-cycle limiter, and ADR.",
+      "description_zh": "纯 Lin Sans-IO LoRaWAN 1.0.4/1.1 MAC 帧与 OTAA/ABP 密码核：RFC 4493 AES-128-CMAC MIC、CTR 载荷加解密、Join/Rejoin 编解码、DevNonce/FCnt32 防重放、Class A/C 接收窗、EU868 占空比限流与 ADR 速率步进。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:48:23Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/lz4",
       "vers": "0.1.7",
       "git": "https://github.com/lin-community/lz4",
