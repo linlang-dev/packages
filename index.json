@@ -1062,6 +1062,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/huks",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/huks",
+      "description": "Pure-Lin EveronOS HUKS (Universal Keystore) service core: per-uid/appId namespace ACL isolation, HSM-backed master KEK envelope encryption persisted over storage PageIo with CRC32C tamper checks, Ed25519/P-256/SM2/AES-256-GCM/SM4-GCM crypto and rotation, X.509 key attestation via pki, and hash-chained audit ring.",
+      "description_zh": "纯 Lin 实现的长青 OS（EveronOS）通用密钥库服务（HUKS）核心：按 uid/appId 命名空间强隔离、基于 hsm 主 KEK 信封加密与 storage PageIo+CRC32C 原子持久化、Ed25519/P-256/SM2/AES-256-GCM/SM4-GCM 运算与版本轮换、基于 pki 的 X.509 密钥证明以及哈希链防篡改审计环。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:46:05Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/hvf",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/hvf",
