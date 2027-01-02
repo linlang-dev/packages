@@ -534,6 +534,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/dds-rtps",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/dds-rtps",
+      "description": "Pure-Lin Sans-IO DDS-RTPS 2.5 wire protocol core: 20B RTPS header & LE/BE submessages, CDR PID parameter lists, SPDP/SEDP discovery with QoS RxO matching, reliable HEARTBEAT/ACKNACK/GAP writer-reader FSM, and Mutex-safe loopback domain bus.",
+      "description_zh": "纯 Lin Sans-IO DDS-RTPS 2.5 线格式协议核：20B RTPS 报头与大小端子消息、CDR 参数列表、SPDP/SEDP 发现与 QoS RxO 匹配、可靠 HEARTBEAT/ACKNACK/GAP 读写状态机及并发安全内存域总线。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:54:00Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/decimal",
       "vers": "0.2.6",
       "git": "https://github.com/lin-community/decimal",
