@@ -48,12 +48,12 @@
     },
     {
       "name": "lin-community/amqp",
-      "vers": "0.1.11",
+      "vers": "0.1.12",
       "git": "https://github.com/lin-community/amqp",
       "description": "Pure-Lin AMQP 0-9-1 (RabbitMQ) wire protocol codec and TCP client with field tables, basic properties, multi-frame bodies, publisher confirms, and consumers.",
       "description_zh": "纯 Lin 实现的 AMQP 0-9-1（RabbitMQ）线协议编解码器与 TCP 客户端，支持字段表、BasicProperties、多帧消息体、发布者确认与消费者。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:41:15Z",
+      "indexed_at": "2027-01-02T11:01:12Z",
       "pure": true
     },
     {
@@ -120,12 +120,12 @@
     },
     {
       "name": "lin-community/asn1",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/asn1",
       "description": "Pure-Lin, zero-dependency strict ASN.1 DER/PEM codec with Flat Arena TLV, OID registry (including SM2/SM3/ML-KEM/ML-DSA), and X.509 v3 / PKCS#10 CSR support.",
       "description_zh": "纯 Lin 零依赖严格 ASN.1 DER/PEM 编解码器，基于扁平 Arena TLV，内置常用 OID（含 SM2/SM3/ML-KEM/ML-DSA），支持 X.509 v3 证书摘要与 PKCS#10 CSR 构建。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:03Z",
+      "indexed_at": "2027-01-02T11:01:18Z",
       "pure": true
     },
     {
@@ -292,12 +292,12 @@
     },
     {
       "name": "lin-community/cbor",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/cbor",
       "description": "Pure-Lin zero-dependency RFC 8949 CBOR codec with deterministic encoding, strict UTF-8 validation, and anti-bomb bounds.",
       "description_zh": "纯 Lin 零外部依赖 RFC 8949 CBOR 编解码库，支持确定性规范编码、严格 UTF-8 校验与防炸弹硬边界。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:39Z",
+      "indexed_at": "2027-01-02T11:01:29Z",
       "pure": true
     },
     {
@@ -352,12 +352,12 @@
     },
     {
       "name": "lin-community/coap",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/coap",
       "description": "Pure-Lin RFC 7252 CoAP IoT protocol binary codec, RFC 7959 Block1/Block2 options, and std.net UDP client/server.",
       "description_zh": "纯 Lin 实现的 RFC 7252 CoAP 物联网协议二进制编解码器、RFC 7959 分块传输选项与 std.net UDP 客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:25:34Z",
+      "indexed_at": "2027-01-02T11:01:34Z",
       "pure": true
     },
     {
@@ -494,12 +494,12 @@
     },
     {
       "name": "lin-community/dns",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/dns",
       "description": "Pure-Lin RFC 1035 DNS codec (Sans-IO) and client with UDP (EDNS0 + TC=1 TCP fallback), DNS-over-TLS (RFC 7858), and DNS-over-HTTPS (RFC 8484).",
       "description_zh": "纯 Lin 实现的 RFC 1035 DNS 报文编解码库（Sans-IO）及客户端，支持 UDP（EDNS0 与 TC=1 自动回退 TCP）、DoT（RFC 7858）与 DoH（RFC 8484）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:41:50Z",
+      "indexed_at": "2027-01-02T11:01:43Z",
       "pure": true
     },
     {
@@ -929,12 +929,12 @@
     },
     {
       "name": "lin-community/imap",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/imap",
       "description": "Pure-Lin IMAP4rev1/rev2 client (RFC 3501/9051) with Sans-IO Flat Arena response/literal parser and verified TLS 1.3 IMAPS/STARTTLS transport over tls.",
       "description_zh": "纯 Lin 实现的 IMAP4rev1/rev2 客户端（RFC 3501/9051）：Sans-IO 扁平 Arena 响应与字面量解析器，以及基于 tls 的已校验 TLS 1.3 IMAPS/STARTTLS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:42:29Z",
+      "indexed_at": "2027-01-02T11:02:10Z",
       "pure": true
     },
     {
@@ -1136,12 +1136,12 @@
     },
     {
       "name": "lin-community/linalg",
-      "vers": "0.4.2",
+      "vers": "0.4.3",
       "git": "https://github.com/lin-community/linalg",
       "description": "Pure-Lin dense Vector, Matrix, and N-dimensional Tensor linear algebra library (LU, QR, Cholesky, linear solvers, and eigensolvers).",
       "description_zh": "纯 Lin 实现的稠密向量、矩阵与多维张量线性代数库，支持 LU/QR/Cholesky 分解、线性方程组求解、最小二乘与特征值计算。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:35:08Z",
+      "indexed_at": "2027-01-02T11:02:24Z",
       "pure": true
     },
     {
@@ -1280,12 +1280,12 @@
     },
     {
       "name": "lin-community/migrate",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/migrate",
       "description": "Zero-dependency pure-Lin database rolling migration engine with native @Embed core.embed.Fs support, SHA-256 immutable checksums, advisory locking, dirty-state protection, and zero-downtime DDL rolling-safety linting.",
       "description_zh": "零外部依赖纯 Lin 数据库滚动迁移引擎，原生支持 @Embed core.embed.Fs、SHA-256 不可变校验和、多副本分布式迁移锁、脏状态自锁保护与零停机滚动发布 DDL 静态安检。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:24:45Z",
+      "indexed_at": "2027-01-02T11:02:34Z",
       "pure": true
     },
     {
@@ -1339,12 +1339,12 @@
     },
     {
       "name": "lin-community/mqtt",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/mqtt",
       "description": "Pure-Lin MQTT 3.1.1 and MQTT 5.0 packet codec and TCP/TLS 1.3 client library built on std.net.",
       "description_zh": "基于 std.net 的纯 Lin MQTT 3.1.1 与 MQTT 5.0 协议编解码及 TCP/TLS 1.3 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:36:50Z",
+      "indexed_at": "2027-01-02T11:02:38Z",
       "pure": true
     },
     {
@@ -1969,22 +1969,22 @@
     },
     {
       "name": "lin-community/smtp",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/smtp",
       "description": "Pure-Lin SMTP client with Sans-IO protocol state machine, plaintext/SMTPS/STARTTLS transport over tls, PLAIN/LOGIN auth, and RFC 5322 MIME builder for text, HTML, and attachments.",
       "description_zh": "纯 Lin 实现的 SMTP 客户端：Sans-IO 协议状态机、基于 tls 的明文/SMTPS/STARTTLS 传输、PLAIN/LOGIN 认证，以及支持文本、HTML 与附件的 RFC 5322 MIME 构建器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:37:52Z",
+      "indexed_at": "2027-01-02T11:03:17Z",
       "pure": true
     },
     {
       "name": "lin-community/smux",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/smux",
       "description": "Pure-Lin stream multiplexing library wire-compatible with xtaci/smux v1 and v2.",
       "description_zh": "纯 Lin 实现的流多路复用协议库，线格式严格兼容 xtaci/smux v1 与 v2。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:36:44Z",
+      "indexed_at": "2027-01-02T11:03:18Z",
       "pure": true
     },
     {
@@ -2278,12 +2278,12 @@
     },
     {
       "name": "lin-community/vec-index",
-      "vers": "0.3.1",
+      "vers": "0.3.2",
       "git": "https://github.com/lin-community/vec-index",
       "description": "Pure Lin embedded vector search index with SIMD kernels, Flat, HNSW, F16/SQ8 quantization, metadata filtering, and CRC32 snapshots",
       "description_zh": "纯 Lin 嵌入式向量检索引擎，支持 SIMD 距离核、Flat 精确检索、HNSW 图索引、F16/SQ8 量化、元数据过滤与 CRC32 快照持久化",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:26:50Z",
+      "indexed_at": "2027-01-02T11:03:37Z",
       "pure": true
     },
     {
