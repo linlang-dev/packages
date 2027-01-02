@@ -351,6 +351,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/cloud-init",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/cloud-init",
+      "description": "Pure-Lin VM cloud-init seed generator (NoCloud & ConfigDrive v2) and strict ISO9660 reader/writer with fail-closed security validation for path traversal, CRLF injection, weak plaintext passwords, and malformed ISO bombs.",
+      "description_zh": "纯 Lin 虚拟机 cloud-init 种子生成器（NoCloud 与 ConfigDrive v2）及严格 ISO9660 读写器，内置路径穿越、CRLF 注入、弱明文密码与畸形 ISO 炸弹的 fail-closed 安全校验。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:34:04Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/cmdkit",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/cmdkit",
