@@ -107,12 +107,12 @@
     },
     {
       "name": "lin-community/arbor",
-      "vers": "0.4.7",
+      "vers": "0.4.8",
       "git": "https://github.com/lin-community/arbor",
       "description": "Full-stack web framework rooted in Lin (companion to grove): Single-Port 4-in-1 (HTTP+WS+SSE+MCP), compile-time zero-reflection @Attribute + std.gen, std.hot Ed25519 signed live-reload, @Embed SPA & rolling migrations, vertical slices, and opt-in MLPS3/GM-TLCP/PQC compliance.",
       "description_zh": "根植 Lin 原生的全栈 Web 框架（与 grove 生态一脉相承）：内置单端口四合一（HTTP+WS+SSE+MCP）、编译期零反射 @Attribute + std.gen、std.hot Ed25519 签名热更新、@Embed 单二进制 SPA 与滚动迁移、纵向切片及可选三级等保/国密 TLCP/抗量子合规栈。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T12:02:10Z",
+      "indexed_at": "2027-01-02T17:38:59Z",
       "bins": [
         "arbor"
       ]
@@ -441,12 +441,12 @@
     },
     {
       "name": "lin-community/config",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/config",
       "description": "Pure-Lin layered configuration loader with defaults, TOML/YAML/JSON/.env files, env prefix mapping, dotted-path typed queries, secret redaction, and debounced atomic hot reload.",
       "description_zh": "纯 Lin 分层配置加载器：支持默认值、TOML/YAML/JSON/.env 文件、环境变量前缀映射、点路径强类型查询、敏感字段脱敏与防抖原子热重载。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:37:54Z",
+      "indexed_at": "2027-01-02T17:39:20Z",
       "pure": true
     },
     {
