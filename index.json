@@ -213,12 +213,12 @@
     },
     {
       "name": "lin-community/blake3",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/blake3",
       "description": "Pure-Lin BLAKE3 cryptographic hash, keyed hash, XOF, and key derivation library with @NoGC compression.",
       "description_zh": "纯 Lin 实现的 BLAKE3 密码学哈希、带密钥哈希、XOF 与密钥派生库，热路径 @NoGC 零堆分配。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:30:45Z",
+      "indexed_at": "2027-01-02T09:10:26Z",
       "pure": true
     },
     {
@@ -312,12 +312,12 @@
     },
     {
       "name": "lin-community/chart",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/chart",
       "description": "Pure-Lin SVG and anti-aliased PNG charting library supporting Line, Bar, Area, Scatter, Pie, Nice-Number auto scales, and three editorial themes.",
       "description_zh": "纯 Lin 数据图表渲染库，支持矢量 SVG 与抗锯齿 PNG 双后端、折线/柱状/面积/散点/饼图、Nice-Number 自动刻度及三套现代主题。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:47:58Z",
+      "indexed_at": "2027-01-02T09:10:33Z",
       "pure": true
     },
     {
@@ -392,12 +392,12 @@
     },
     {
       "name": "lin-community/create-lin",
-      "vers": "0.3.7",
+      "vers": "0.3.8",
       "git": "https://github.com/lin-community/create-lin",
-      "description": "Zero-dependency offline CLI project scaffolder for api/crud/fullstack/desktop/tui/mcp Lin applications with environment doctor.",
-      "description_zh": "面向 api/crud/fullstack/desktop/tui/mcp 应用的零依赖离线 Lin 项目脚手架 CLI，内置 doctor 环境探测。",
+      "description": "Pure-Lin offline CLI project scaffolder for api/crud/fullstack/desktop/tui/mcp Lin applications with console/stdio NO_COLOR adaptation and environment doctor.",
+      "description_zh": "纯 Lin 离线项目脚手架 CLI，支持 api/crud/fullstack/desktop/tui/mcp 预设、基于 stdio/console 的 NO_COLOR 自适应输出与 doctor 环境探测。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:33:39Z",
+      "indexed_at": "2027-01-02T09:10:39Z",
       "bins": [
         "create-lin"
       ],
@@ -625,12 +625,12 @@
     },
     {
       "name": "lin-community/etcd",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/etcd",
       "description": "Pure-Lin etcd v3 client over gRPC/HTTP2: KV (Range/Put/Delete/Txn), Lease (Grant/KeepAliveOnce/Revoke), incremental WatchStream, and atomic Lease+Txn CAS distributed Mutex.",
       "description_zh": "纯 Lin etcd v3 gRPC/HTTP2 客户端：KV（Range/Put/Delete/Txn）、Lease 租约、长连增量 WatchStream 及基于 Lease+Txn CAS 的分布式原子锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:48:23Z",
+      "indexed_at": "2027-01-02T09:10:53Z",
       "pure": true
     },
     {
@@ -890,12 +890,12 @@
     },
     {
       "name": "lin-community/hvf",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/hvf",
       "description": "macOS Hypervisor.framework backend implementing vmm.backend.HypervisorBackend via dynload dynamic symbol resolution with zero hard-linked frameworks.",
       "description_zh": "基于 dynload 动态符号解析实现 vmm.backend.HypervisorBackend 契约的 macOS Hypervisor.framework 虚拟化后端，无需静态硬链接系统框架。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:54:42Z"
+      "indexed_at": "2027-01-02T09:11:10Z"
     },
     {
       "name": "lin-community/i18n",
@@ -1058,12 +1058,12 @@
     },
     {
       "name": "lin-community/kvm",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/kvm",
       "description": "Linux /dev/kvm ioctl hypervisor backend implementing vmm.backend.HypervisorBackend via dynload with exact x86_64/aarch64 UAPI ioctl numbers and kvm_run ABI layouts.",
       "description_zh": "基于 dynload 实现 vmm.backend.HypervisorBackend 契约的 Linux /dev/kvm ioctl 虚拟化后端，提供精确的 x86_64/aarch64 UAPI ioctl 编号与 kvm_run 内存布局。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:55:01Z"
+      "indexed_at": "2027-01-02T09:11:21Z"
     },
     {
       "name": "lin-community/ldap",
@@ -1110,12 +1110,12 @@
     },
     {
       "name": "lin-community/lin-redis",
-      "vers": "0.3.6",
+      "vers": "0.3.7",
       "git": "https://github.com/lin-community/lin-redis",
       "description": "Pure-Lin embeddable in-memory cache engine and standalone RESP2/RESP3 Redis-compatible server (v0.3) powered by smart-socket (Protocol, SharedBytes, pooled write batching, slow-client backpressure), TLS 1.3/mTLS listener & inter-node replication links, SkipList ZSet, Streams, BLPOP/BRPOP, Master-Replica PSYNC & REPLICAOF NO ONE failover, TTL/LRU eviction, WATCH/MULTI/EXEC, PUB/SUB, AOF, LZ4+CRC32C RDB, constant-time AUTH, Prometheus metrics, and OpenTelemetry tracing.",
       "description_zh": "纯 Lin 可嵌入内存缓存引擎与独立 RESP2/RESP3 高性能服务端（v0.3）：基于 smart-socket 统一长连接引擎（Protocol、SharedBytes、池化写批处理与慢客户端背压保护）、原生 TLS 1.3/mTLS 监听与节点间加密复制链路、跳表 ZSet、Streams、BLPOP/BRPOP 阻塞队列、主从 PSYNC 复制与 REPLICAOF NO ONE 故障切换、TTL/LRU 淘汰、WATCH/MULTI/EXEC、实时 PUB/SUB、AOF、LZ4+CRC32C RDB 快照、常数时间 AUTH、Prometheus 指标与 OpenTelemetry 链路追踪。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:55:09Z",
+      "indexed_at": "2027-01-02T09:11:25Z",
       "bins": [
         "lin-redis"
       ],
@@ -1146,12 +1146,12 @@
     },
     {
       "name": "lin-community/lindb",
-      "vers": "0.3.6",
+      "vers": "0.4.0",
       "git": "https://github.com/lin-community/lindb",
-      "description": "Pure-Lin embeddable single-file relational database and PostgreSQL Wire v3.0 server (v0.3) powered by smart-socket (Protocol, SharedBytes, pooled buffers), native TLS 1.3 (+mTLS) SSLRequest upgrade, 4KB Slotted-Page B+Tree, composite indexes, ALTER TABLE, foreign keys, subqueries, CRC32C WAL crash recovery, MVCC, SCRAM-SHA-256, and Prometheus/OTel observability.",
-      "description_zh": "纯 Lin 可嵌入单文件关系型数据库与 PostgreSQL v3.0 服务端（v0.3）：基于 smart-socket 统一长连接引擎（Protocol、SharedBytes、池化缓冲区）、原生 TLS 1.3（含双向 mTLS）SSLRequest 升级、4KB 槽页 B+Tree、复合索引、ALTER TABLE、外键级联、子查询、CRC32C WAL 崩溃恢复、MVCC、SCRAM-SHA-256 与 Prometheus/OTel 可观测性。",
+      "description": "Pure-Lin embeddable single-file relational database (lindb.Embedded + Database) and PostgreSQL Wire v3.0 server (v0.4) powered by smart-socket (Protocol, SharedBytes, pooled buffers), native TLS 1.3 (+mTLS) SSLRequest upgrade, 4KB Slotted-Page B+Tree, composite indexes, ALTER TABLE, foreign keys, subqueries, CRC32C WAL crash recovery, MVCC, SCRAM-SHA-256, and Prometheus/OTel observability.",
+      "description_zh": "纯 Lin 可嵌入单文件关系型数据库（lindb.Embedded + Database）与 PostgreSQL v3.0 服务端（v0.4）：基于 smart-socket 统一长连接引擎（Protocol、SharedBytes、池化缓冲区）、原生 TLS 1.3（含双向 mTLS）SSLRequest 升级、4KB 槽页 B+Tree、复合索引、ALTER TABLE、外键级联、子查询、CRC32C WAL 崩溃恢复、MVCC、SCRAM-SHA-256 与 Prometheus/OTel 可观测性。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:49:05Z",
+      "indexed_at": "2027-01-02T09:11:28Z",
       "bins": [
         "lindb"
       ],
@@ -1442,22 +1442,22 @@
     },
     {
       "name": "lin-community/oauth2",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/oauth2",
       "description": "Pure-Lin Sans-IO OAuth 2.0 (RFC 6749 / RFC 7636 PKCE / RFC 8628) and OIDC Core 1.0 client with JWKS caching, ID token validation, and thin TLS 1.3 HTTPS transport.",
       "description_zh": "纯 Lin 实现的 Sans-IO OAuth 2.0（RFC 6749 / RFC 7636 PKCE / RFC 8628）与 OIDC Core 1.0 客户端，内置 JWKS 缓存、ID Token 全量校验与轻量 TLS 1.3 HTTPS 传输层。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:55:45Z",
+      "indexed_at": "2027-01-02T09:11:46Z",
       "pure": true
     },
     {
       "name": "lin-community/oci",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/oci",
       "description": "Pure-Lin lightweight OCI / microVM container runtime and image unpacker built as a layered acyclic DAG over vmm, tar, gzip, zstd-pure, s3, fs-bare, net-bare, and bytes.",
       "description_zh": "纯 Lin 轻量级 OCI / microVM 容器运行时与镜像解包器，基于 vmm、tar、gzip、zstd-pure、s3、fs-bare、net-bare 与 bytes 构建严格无环分层 DAG 架构。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:55:48Z",
+      "indexed_at": "2027-01-02T09:11:48Z",
       "pure": true
     },
     {
@@ -1699,12 +1699,12 @@
     },
     {
       "name": "lin-community/queue",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/queue",
       "description": "Pure-Lin distributed background job queue with JobBroker DIP trait (Memory/Redis/SQL adapters), strict & weighted priority queues, delayed RunAt jobs, cron recurring scheduler, UniqueKey TTL deduplication, exponential backoff retry, DLQ, bounded worker pool, and Prometheus stats.",
       "description_zh": "纯 Lin 分布式后台任务队列：提供 JobBroker DIP 抽象（Memory/Redis/SQL 适配器）、严格与加权优先级调度、延迟任务、Cron 周期调度、UniqueKey TTL 去重锁、指数退避重试、死信队列（查看/重放/清空）、有界协程工作池与 Prometheus 指标导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:49:51Z",
+      "indexed_at": "2027-01-02T09:12:03Z",
       "pure": true
     },
     {
@@ -1758,12 +1758,12 @@
     },
     {
       "name": "lin-community/render3d",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/render3d",
       "description": "Pure-Lin 3D scene graph, glTF skinning, BVH picking, 2x2-quad SIMD software rasterizer, and LWG3 WebGPU wire encoder.",
       "description_zh": "纯 Lin 3D 场景图、glTF 蒙皮、BVH 射线拾取、2x2 Quad SIMD 软件光栅化器与 LWG3 WebGPU 二进制命令流编码器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:56:21Z",
+      "indexed_at": "2027-01-02T09:12:08Z",
       "pure": true
     },
     {
@@ -1946,12 +1946,12 @@
     },
     {
       "name": "lin-community/smart-mqtt",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/smart-mqtt",
       "description": "Pure-Lin single-binary lightweight MQTT 3.1.1 / 5.0 broker (Mosquitto-lite + embeddable library) built on smart-socket and mqtt.",
       "description_zh": "基于 smart-socket 与 mqtt 构建的纯 Lin 单二进制轻量 MQTT 3.1.1 / 5.0 Broker（Mosquitto 平替 + 可内嵌库）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:50:11Z",
+      "indexed_at": "2027-01-02T09:12:21Z",
       "bins": [
         "smart-mqtt"
       ],
@@ -2068,12 +2068,12 @@
     },
     {
       "name": "lin-community/svg",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/svg",
       "description": "Pure-Lin SVG 1.1/Tiny DOM parser & serializer (xml), strict XSS/SSRF sanitizer, full Path d command parser (M/L/H/V/C/S/Q/T/A/Z), 2D affine transforms, linear/radial gradients, and draw2d/image RGBA/PNG rasterizer.",
       "description_zh": "纯 Lin SVG 1.1/Tiny 解析与序列化库（复用 xml）：含严格 XSS/SSRF 净化器、完整 Path d 指令解析（M/L/H/V/C/S/Q/T/A/Z）、2D 仿射变换、线性/径向渐变以及 draw2d/image RGBA 与 PNG 光栅化。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-01T08:50:19Z",
+      "indexed_at": "2027-01-02T09:12:29Z",
       "pure": true
     },
     {
