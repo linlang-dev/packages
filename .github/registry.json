@@ -1151,6 +1151,10 @@
     "repository_id": 1521832174,
     "owner_id": 370594606
   },
+  "lin-community/vm-agent": {
+    "repository_id": 1521995001,
+    "owner_id": 370594606
+  },
   "lin-community/vm-controller": {
     "repository_id": 1521994475,
     "owner_id": 370594606
