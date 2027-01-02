@@ -25,12 +25,12 @@
     },
     {
       "name": "lin-community/acorn",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/acorn",
       "description": "100% Pure-Lin modern 7z-class archiver, library, and CLI: ACRN v1 chunked/solid multi-codec (Zstd/LZ4/Brotli/Gzip/Store) container, hardware AES-256-GCM + Argon2id + BLAKE3 authenticated encryption, Reed-Solomon self-healing recovery records, multi-core fiber parallelism, and Zip/Tar compatibility.",
       "description_zh": "100% 纯 Lin 实现的现代 7z 级归档库与 CLI：ACRN v1 分块/固实多算法容器（Zstd/LZ4/Brotli/Gzip/Store）、硬件 AES-256-GCM + Argon2id + BLAKE3 认证加密、Reed-Solomon 自愈恢复记录、多核纤程并行与 Zip/Tar 兼容。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:18:51Z",
+      "indexed_at": "2027-01-02T12:02:01Z",
       "bins": [
         "acorn"
       ],
@@ -88,24 +88,24 @@
     },
     {
       "name": "lin-community/arbor",
-      "vers": "0.4.6",
+      "vers": "0.4.7",
       "git": "https://github.com/lin-community/arbor",
       "description": "Full-stack web framework rooted in Lin (companion to grove): Single-Port 4-in-1 (HTTP+WS+SSE+MCP), compile-time zero-reflection @Attribute + std.gen, std.hot Ed25519 signed live-reload, @Embed SPA & rolling migrations, vertical slices, and opt-in MLPS3/GM-TLCP/PQC compliance.",
       "description_zh": "根植 Lin 原生的全栈 Web 框架（与 grove 生态一脉相承）：内置单端口四合一（HTTP+WS+SSE+MCP）、编译期零反射 @Attribute + std.gen、std.hot Ed25519 签名热更新、@Embed 单二进制 SPA 与滚动迁移、纵向切片及可选三级等保/国密 TLCP/抗量子合规栈。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:42:34Z",
+      "indexed_at": "2027-01-02T12:02:10Z",
       "bins": [
         "arbor"
       ]
     },
     {
       "name": "lin-community/argon2",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/argon2",
       "description": "Pure-Lin RFC 9106 Argon2id/Argon2i/Argon2d password hashing and PHC string format library.",
       "description_zh": "纯 Lin 实现的 RFC 9106 Argon2id/Argon2i/Argon2d 密码哈希与 PHC 字符串格式库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:37:30Z",
+      "indexed_at": "2027-01-02T12:02:13Z",
       "pure": true
     },
     {
@@ -213,12 +213,12 @@
     },
     {
       "name": "lin-community/blake3",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/blake3",
       "description": "Pure-Lin BLAKE3 cryptographic hash, keyed hash, XOF, and key derivation library with @NoGC compression.",
       "description_zh": "纯 Lin 实现的 BLAKE3 密码学哈希、带密钥哈希、XOF 与密钥派生库，热路径 @NoGC 零堆分配。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:10:26Z",
+      "indexed_at": "2027-01-02T12:02:26Z",
       "pure": true
     },
     {
@@ -252,22 +252,22 @@
     },
     {
       "name": "lin-community/bytes",
-      "vers": "0.3.10",
+      "vers": "0.3.11",
       "git": "https://github.com/lin-community/bytes",
       "description": "Pure-Lin binary encoding, hex, byte-slice, ASCII, UTF-8, and ZigZag utilities (big/little-endian integers, hex encode/decode/nibble, slice append/copy/clone/range, strict RFC 3629 UTF-8 validation, UTF-8 BOM, ASCII case folding, byte search, ZigZag 32/64, LEB128/ZigZag varint and SLEB128).",
       "description_zh": "纯 Lin 二进制编解码、十六进制、字节切片、ASCII、UTF-8 与 ZigZag 工具库（大小端整数读写、Hex 编解码/半字节、切片追加/拷贝/克隆/范围、严格 RFC 3629 UTF-8 校验、UTF-8 BOM、ASCII 大小写折叠、字节子串查找、ZigZag 32/64、LEB128/ZigZag varint 与 SLEB128）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:30:52Z",
+      "indexed_at": "2027-01-02T12:02:32Z",
       "pure": true
     },
     {
       "name": "lin-community/cache",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/cache",
       "description": "Pure-Lin, zero-dependency concurrent cache with LRU and W-TinyLFU admission, deterministic TTL, hard capacity limits, and Singleflight request coalescing.",
       "description_zh": "纯 Lin 零依赖并发缓存：支持 LRU 与 W-TinyLFU 准入、确定性 TTL、容量硬上限与 Singleflight 请求合并。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:30:54Z",
+      "indexed_at": "2027-01-02T12:02:35Z",
       "pure": true
     },
     {
@@ -435,12 +435,12 @@
     },
     {
       "name": "lin-community/db",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/db",
       "description": "Pure-Lin unified database abstraction layer (database/sql / JDBC-lite) with DbConn, DbValue, Row, Tx, Savepoint, WithTx, MockDriver, and sql-builder integration.",
       "description_zh": "纯 Lin 统一数据库抽象层（对标 database/sql 与 JDBC-lite），提供 DbConn、DbValue、Row、Tx、Savepoint、WithTx、MockDriver 与 sql-builder 集成。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:07:38Z",
+      "indexed_at": "2027-01-02T12:02:54Z",
       "pure": true
     },
     {
@@ -782,12 +782,12 @@
     },
     {
       "name": "lin-community/gm",
-      "vers": "0.3.6",
+      "vers": "0.3.7",
       "git": "https://github.com/lin-community/gm",
       "description": "Pure-Lin Chinese national cryptography (SM2, SM3, SM4) suite with HMAC/PBKDF2/HKDF-SM3, SM4 ECB/CBC/CTR/GCM, and SM2 signing and encryption.",
       "description_zh": "纯 Lin 实现的国密算法库（SM2、SM3、SM4），涵盖 HMAC/PBKDF2/HKDF-SM3、SM4 ECB/CBC/CTR/GCM 及 SM2 签名与加解密。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:31:40Z",
+      "indexed_at": "2027-01-02T12:03:30Z",
       "pure": true
     },
     {
@@ -830,12 +830,12 @@
     },
     {
       "name": "lin-community/grpc",
-      "vers": "0.2.10",
+      "vers": "0.2.11",
       "git": "https://github.com/lin-community/grpc",
       "description": "Pure-Lin RFC 9113 HTTP/2, RFC 7541 HPACK (with Huffman coding), and gRPC client/server over h2c or TLS 1.3 (ALPN h2).",
       "description_zh": "纯 Lin 实现的 RFC 9113 HTTP/2、RFC 7541 HPACK（含哈夫曼编解码）与 gRPC 客户端/服务端库（支持 h2c 与 ALPN h2 TLS 1.3）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:40:35Z",
+      "indexed_at": "2027-01-02T12:03:37Z",
       "pure": true
     },
     {
@@ -860,12 +860,12 @@
     },
     {
       "name": "lin-community/gzip",
-      "vers": "0.3.6",
+      "vers": "0.3.7",
       "git": "https://github.com/lin-community/gzip",
       "description": "Pure-Lin RFC 1951 DEFLATE, RFC 1950 zlib, and RFC 1952 gzip compression and decompression library.",
       "description_zh": "纯 Lin 实现的 RFC 1951 DEFLATE、RFC 1950 zlib 与 RFC 1952 gzip 压缩与解压缩库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:08:22Z",
+      "indexed_at": "2027-01-02T12:03:42Z",
       "pure": true
     },
     {
@@ -1008,12 +1008,12 @@
     },
     {
       "name": "lin-community/jwt",
-      "vers": "0.4.5",
+      "vers": "0.4.6",
       "git": "https://github.com/lin-community/jwt",
       "description": "Pure-Lin RFC 7519/7515/7517 JWT/JWS signing and verification (HS256/384/512, EdDSA, ES256, RS256/384/512, PS256/384/512), JWKS parsing, claims validation, and Bearer helpers.",
       "description_zh": "纯 Lin 实现的 RFC 7519/7515/7517 JWT/JWS 签发与验签（HS256/384/512、EdDSA、ES256、RS256/384/512、PS256/384/512）、JWKS 解析、声明校验与 OAuth2 Bearer 提取库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:40:47Z",
+      "indexed_at": "2027-01-02T12:03:58Z",
       "pure": true
     },
     {
@@ -1048,12 +1048,12 @@
     },
     {
       "name": "lin-community/kv",
-      "vers": "0.2.8",
+      "vers": "0.2.9",
       "git": "https://github.com/lin-community/kv",
       "description": "Pure-Lin zero-dependency embedded single-file persistent key-value store (Bitcask append-only log + WAL + in-memory hash index + online compaction + CRC32C).",
       "description_zh": "纯 Lin 零依赖嵌入式单文件持久化键值存储（Bitcask 追加日志 + WAL + 内存哈希索引 + 在线压缩 + CRC32C 校验）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:39:08Z",
+      "indexed_at": "2027-01-02T12:04:05Z",
       "pure": true
     },
     {
@@ -1090,32 +1090,32 @@
     },
     {
       "name": "lin-community/lin-link",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/lin-link",
       "description": "Pure-Lin weak-network transport core: 16B aligned zero-copy framing, X25519 + AES-256-GCM E2EE with 64-bit ReplayWindow, adaptive RS/XOR FEC (via erasure), RFC 5389 STUN/ICE-lite with stateless anti-amplification cookies, and HoL-free multi-stream mux with AIMD congestion control.",
       "description_zh": "纯 Lin 弱网打洞与加密传输核心库：16B 对齐零拷贝帧头、X25519 + AES-256-GCM 端到端加密与 64 位防重放窗口、基于 erasure 的自适应 RS/XOR FEC 抗丢包引擎、RFC 5389 STUN/ICE-lite 与无状态防放大 Cookie 以及无队头阻塞多路流复用与 AIMD 拥塞控制。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:08:55Z",
+      "indexed_at": "2027-01-02T12:04:11Z",
       "pure": true
     },
     {
       "name": "lin-community/lin-os",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/lin-os",
       "description": "Pure-Lin zero-GC microkernel OS and unikernel skeleton with layered acyclic 6-layer DAG architecture, UEFI/x86_64/AArch64/RISC-V/LoongArch64 boot & trap descriptors, dynamic MMU/frame/slab/uaccess, capability handles, HAL/ShmRing, VFS mounting fs-bare + tmpfs, net-bare networking, rtos scheduling, domain syscalls, PAL-47 contract, and L0 rescue shell.",
       "description_zh": "纯 Lin 零 GC 微内核操作系统与 Unikernel 骨架，采用严格分层无环 6 层 DAG 架构，包含 UEFI/x86_64/AArch64/RISC-V/LoongArch64 引导与陷阱抽象、动态 MMU/页帧/Slab/用户态访存保护、能力句柄表、HAL 与共享环、挂载 fs-bare 与长路径 tmpfs 的 VFS、net-bare 协议栈、rtos 调度器、分域系统调用、PAL-47 契约与 L0 急救 Shell。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:40:54Z",
+      "indexed_at": "2027-01-02T12:04:14Z",
       "pure": true
     },
     {
       "name": "lin-community/lin-redis",
-      "vers": "0.3.7",
+      "vers": "0.3.8",
       "git": "https://github.com/lin-community/lin-redis",
       "description": "Pure-Lin embeddable in-memory cache engine and standalone RESP2/RESP3 Redis-compatible server (v0.3) powered by smart-socket (Protocol, SharedBytes, pooled write batching, slow-client backpressure), TLS 1.3/mTLS listener & inter-node replication links, SkipList ZSet, Streams, BLPOP/BRPOP, Master-Replica PSYNC & REPLICAOF NO ONE failover, TTL/LRU eviction, WATCH/MULTI/EXEC, PUB/SUB, AOF, LZ4+CRC32C RDB, constant-time AUTH, Prometheus metrics, and OpenTelemetry tracing.",
       "description_zh": "纯 Lin 可嵌入内存缓存引擎与独立 RESP2/RESP3 高性能服务端（v0.3）：基于 smart-socket 统一长连接引擎（Protocol、SharedBytes、池化写批处理与慢客户端背压保护）、原生 TLS 1.3/mTLS 监听与节点间加密复制链路、跳表 ZSet、Streams、BLPOP/BRPOP 阻塞队列、主从 PSYNC 复制与 REPLICAOF NO ONE 故障切换、TTL/LRU 淘汰、WATCH/MULTI/EXEC、实时 PUB/SUB、AOF、LZ4+CRC32C RDB 快照、常数时间 AUTH、Prometheus 指标与 OpenTelemetry 链路追踪。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:11:25Z",
+      "indexed_at": "2027-01-02T12:04:18Z",
       "bins": [
         "lin-redis"
       ],
@@ -1123,12 +1123,12 @@
     },
     {
       "name": "lin-community/lin-s3",
-      "vers": "0.3.9",
+      "vers": "0.3.10",
       "git": "https://github.com/lin-community/lin-s3",
       "description": "Production-grade pure-Lin S3-compatible object storage (v0.3) powered by smart-http L7 ingress (RFC 9112 anti-smuggling, bounded streaming multipart uploads, unlimited keep-alive, zero-leak RequestCtxPool SigV4 zeroization), k=4,m=2 Reed-Solomon erasure coding with bit-rot auto-healing, AWS SigV4 + Presigned URLs, WORM Object Lock, TLS 1.3 (+mTLS) & GM/T 0024 SM2 dual-cert TLCP, WAL-persisted Argon2id/TOTP IAM, and zero-CDN svg/icons/chart/loom-ui Web Console.",
       "description_zh": "生产级纯 Lin S3 兼容对象存储系统（v0.3），集成 smart-http 高性能 L7 接入层（RFC 9112 防走私、有界流式分段上传、无限长连接、RequestCtxPool 零泄漏与 SigV4 授权头显式清零）、k=4,m=2 Reed-Solomon 纠删码与 Bit-rot 自愈、AWS SigV4 与预签名 URL、WORM 对象锁、TLS 1.3（含双向 mTLS）与国密 GM/T 0024 SM2 双证书 TLCP、WAL 持久化 Argon2id/TOTP IAM 以及零 CDN svg/icons/chart/loom-ui Web 管理后台。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:40:26Z",
+      "indexed_at": "2027-01-02T12:04:21Z",
       "bins": [
         "lin-s3"
       ],
@@ -1146,12 +1146,12 @@
     },
     {
       "name": "lin-community/lindb",
-      "vers": "0.4.0",
+      "vers": "0.4.1",
       "git": "https://github.com/lin-community/lindb",
       "description": "Pure-Lin embeddable single-file relational database (lindb.Embedded + Database) and PostgreSQL Wire v3.0 server (v0.4) powered by smart-socket (Protocol, SharedBytes, pooled buffers), native TLS 1.3 (+mTLS) SSLRequest upgrade, 4KB Slotted-Page B+Tree, composite indexes, ALTER TABLE, foreign keys, subqueries, CRC32C WAL crash recovery, MVCC, SCRAM-SHA-256, and Prometheus/OTel observability.",
       "description_zh": "纯 Lin 可嵌入单文件关系型数据库（lindb.Embedded + Database）与 PostgreSQL v3.0 服务端（v0.4）：基于 smart-socket 统一长连接引擎（Protocol、SharedBytes、池化缓冲区）、原生 TLS 1.3（含双向 mTLS）SSLRequest 升级、4KB 槽页 B+Tree、复合索引、ALTER TABLE、外键级联、子查询、CRC32C WAL 崩溃恢复、MVCC、SCRAM-SHA-256 与 Prometheus/OTel 可观测性。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:11:28Z",
+      "indexed_at": "2027-01-02T12:04:25Z",
       "bins": [
         "lindb"
       ],
@@ -1359,12 +1359,12 @@
     },
     {
       "name": "lin-community/mysql",
-      "vers": "0.3.6",
+      "vers": "0.3.7",
       "git": "https://github.com/lin-community/mysql",
       "description": "Pure-Lin MySQL wire protocol client with TLS 1.3 (CLIENT_SSL), mysql_native_password, caching_sha2_password (fast-auth + RSA-OAEP full-auth), prepared statements, transactions, connection pooling, and lin-community/db driver adapter.",
       "description_zh": "纯 Lin 实现的 MySQL 客户端协议库，支持 TLS 1.3（CLIENT_SSL）、mysql_native_password、caching_sha2_password（快速认证与纯 Lin RSA-OAEP 完整认证）、二进制预处理语句、事务、连接池与 lin-community/db 驱动适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:11Z",
+      "indexed_at": "2027-01-02T12:04:48Z",
       "pure": true
     },
     {
@@ -1379,12 +1379,12 @@
     },
     {
       "name": "lin-community/nats",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/nats",
       "description": "Pure-Lin NATS text protocol client library built on std.net with decoupled streaming codec and header support.",
       "description_zh": "基于 std.net 的纯 Lin NATS 文本协议客户端库，提供解耦的流式编解码器与消息头支持。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:13Z",
+      "indexed_at": "2027-01-02T12:04:52Z",
       "pure": true
     },
     {
@@ -1429,12 +1429,12 @@
     },
     {
       "name": "lin-community/oakbox",
-      "vers": "0.2.2",
+      "vers": "0.2.3",
       "git": "https://github.com/lin-community/oakbox",
       "description": "100% Pure-Lin deterministic verification sandbox library (simbox parity): kernel routing/lease/grant/manifest, BLAKE3+SHA-256 world snapshots, multi-world atomic cuts, SQLite WAL crash plans, HTTP/TCP fault proxy, cassette replay, and QMP RR ledger.",
       "description_zh": "100% 纯 Lin 实现的确定性验证沙盒库（完整对标 simbox）：内核路由/租约/授权/清单、BLAKE3+SHA-256 世界快照、多世界原子切分、SQLite WAL 崩溃计划、HTTP/TCP 故障代理、磁带录制回放与 QMP RR 账本。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:50:27Z",
+      "indexed_at": "2027-01-02T12:04:59Z",
       "bins": [
         "oakbox"
       ],
@@ -1520,12 +1520,12 @@
     },
     {
       "name": "lin-community/orm",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/orm",
       "description": "Pure-Lin L2 compile-time ORM with db.ConnectionPool sessions, N+1-free HasMany/BelongsTo preloading, L2 schema migrator, QueryWrapper, sqlc templates, soft-delete, and optimistic locking.",
       "description_zh": "纯 Lin L2 编译期 ORM，支持 db.ConnectionPool 会话与事务、无 N+1 HasMany/BelongsTo 批量预加载、L2 Schema 迁移器、QueryWrapper、sqlc 模板、软删除与乐观锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:23Z",
+      "indexed_at": "2027-01-02T12:05:10Z",
       "pure": true
     },
     {
@@ -1629,12 +1629,12 @@
     },
     {
       "name": "lin-community/postgres",
-      "vers": "0.3.5",
+      "vers": "0.3.6",
       "git": "https://github.com/lin-community/postgres",
       "description": "Pure-Lin PostgreSQL v3.0 wire protocol client with SCRAM-SHA-256/MD5/cleartext auth, extended parameterized queries, prepared statements, transactions, connection pooling, and lin-community/db driver adapter.",
       "description_zh": "纯 Lin 实现的 PostgreSQL v3.0 线协议客户端，支持 SCRAM-SHA-256/MD5/明文认证、参数化扩展查询、预编译语句、事务、连接池与 lin-community/db 驱动适配。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:32Z",
+      "indexed_at": "2027-01-02T12:05:24Z",
       "pure": true
     },
     {
@@ -1649,12 +1649,12 @@
     },
     {
       "name": "lin-community/pqc",
-      "vers": "0.2.6",
+      "vers": "0.2.7",
       "git": "https://github.com/lin-community/pqc",
       "description": "Pure-Lin Post-Quantum Cryptography: FIPS 202 (SHA-3, SHAKE), FIPS 203 (ML-KEM-512/768/1024), and FIPS 204 (ML-DSA-44/65/87).",
       "description_zh": "纯 Lin 实现的后量子密码库：FIPS 202（SHA-3、SHAKE）、FIPS 203（ML-KEM-512/768/1024）与 FIPS 204（ML-DSA-44/65/87）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:32:53Z",
+      "indexed_at": "2027-01-02T12:05:28Z",
       "pure": true
     },
     {
@@ -1709,22 +1709,22 @@
     },
     {
       "name": "lin-community/quic",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/quic",
       "description": "Pure-Lin RFC 9000/9001/9002 QUIC v1, RFC 9114 HTTP/3, and RFC 9204 QPACK transport engine with Sans-IO state machine, header protection, anti-amplification Retry, connection migration, and native UDP adapter.",
       "description_zh": "纯 Lin RFC 9000/9001/9002 QUIC v1、RFC 9114 HTTP/3 与 RFC 9204 QPACK 传输引擎，提供严格 Sans-IO 状态机、包号保护、防放大 Retry、连接迁移与原生 UDP 适配器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:38Z",
+      "indexed_at": "2027-01-02T12:05:36Z",
       "pure": true
     },
     {
       "name": "lin-community/raft",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/raft",
       "description": "Pure-Lin zero-dependency Sans-IO Raft consensus engine with PreVote, fast conflict backtracking, snapshots, single-server membership changes, ReadIndex, and CRC32C binary RPC codec.",
       "description_zh": "纯 Lin 零依赖 Sans-IO Raft 共识状态机引擎，支持 PreVote、快速冲突回退、快照压缩与安装、单节点成员变更、线性一致 ReadIndex 与 CRC32C 二进制 RPC 编解码。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:41:14Z",
+      "indexed_at": "2027-01-02T12:05:39Z",
       "pure": true
     },
     {
@@ -1738,12 +1738,12 @@
     },
     {
       "name": "lin-community/redis",
-      "vers": "0.2.9",
+      "vers": "0.2.10",
       "git": "https://github.com/lin-community/redis",
       "description": "Pure-Lin RESP2/RESP3 Redis client library built on std.net with streaming codec, command wrappers, and bounded connection pooling.",
       "description_zh": "基于 std.net 的纯 Lin RESP2/RESP3 Redis 客户端库，支持流式编解码、常用命令封装与有界连接池。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:41Z",
+      "indexed_at": "2027-01-02T12:05:44Z",
       "pure": true
     },
     {
@@ -1798,22 +1798,22 @@
     },
     {
       "name": "lin-community/resilience",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/resilience",
       "description": "Pure-Lin, zero-dependency resilience primitives: deterministic retry backoff with FullJitter, three-state circuit breaker, token-bucket and sliding-window rate limiters with bounded keyed limiter, and channel-based bulkhead.",
       "description_zh": "纯 Lin 零依赖弹性容错原语：确定性重试退避与 FullJitter、三态熔断器、令牌桶与滑动窗口限流器（含防 OOM 的 maxKeys 有界多键限流）、以及基于 Channel 的并发舱壁。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:33:11Z",
+      "indexed_at": "2027-01-02T12:05:52Z",
       "pure": true
     },
     {
       "name": "lin-community/router",
-      "vers": "0.2.1",
+      "vers": "0.2.2",
       "git": "https://github.com/lin-community/router",
       "description": "Lightweight, zero-dependency HTTP router and middleware chain for Lin std.http.",
       "description_zh": "面向 Lin std.http 的零依赖 HTTP 路由器与中间件库，支持路径参数、通配符与路由分组。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:41:22Z",
+      "indexed_at": "2027-01-02T12:05:55Z",
       "pure": true
     },
     {
@@ -1858,12 +1858,12 @@
     },
     {
       "name": "lin-community/s3",
-      "vers": "0.3.5",
+      "vers": "0.3.6",
       "git": "https://github.com/lin-community/s3",
       "description": "Pure-Lin S3-compatible object storage client with AWS Signature Version 4 signing, presigned URLs, and XML response parsing.",
       "description_zh": "纯 Lin 实现的 S3 兼容对象存储客户端，内置 AWS SigV4 签名、预签名 URL 与 XML 响应解析（支持 AWS S3、MinIO、Cloudflare R2、阿里云 OSS）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:49Z",
+      "indexed_at": "2027-01-02T12:06:02Z",
       "pure": true
     },
     {
@@ -1936,22 +1936,22 @@
     },
     {
       "name": "lin-community/smart-http",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/smart-http",
       "description": "Pure-Lin high-performance HTTP/1.1 server built directly on smart-socket, tls 1.3/mTLS, and optional GM/T 0024 TLCP dual-certificate transport, featuring strict RFC 9112 request-smuggling defense, bounded streaming bodies, zero-leak pooled RequestCtx isolation, zero-alloc radix routing, SwitchableProtocol upgrades, and coalesced pipelined batching.",
       "description_zh": "纯 Lin 高性能 HTTP/1.1 服务端，直接构建于 smart-socket、tls 1.3/mTLS 与可选国密 TLCP 双证书传输层之上，内置严格 RFC 9112 请求走私防御、有界流式请求体、零泄漏池化 RequestCtx 隔离、零分配基数树路由、SwitchableProtocol 协议热升级与管线化合并批量刷写。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:41:55Z",
+      "indexed_at": "2027-01-02T12:06:12Z",
       "pure": true
     },
     {
       "name": "lin-community/smart-mqtt",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/smart-mqtt",
       "description": "Pure-Lin single-binary lightweight MQTT 3.1.1 / 5.0 broker (Mosquitto-lite + embeddable library) built on smart-socket and mqtt.",
       "description_zh": "基于 smart-socket 与 mqtt 构建的纯 Lin 单二进制轻量 MQTT 3.1.1 / 5.0 Broker（Mosquitto 平替 + 可内嵌库）。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T09:12:21Z",
+      "indexed_at": "2027-01-02T12:06:15Z",
       "bins": [
         "smart-mqtt"
       ],
@@ -1959,12 +1959,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.2.10",
+      "vers": "0.2.11",
       "git": "https://github.com/lin-community/smart-socket",
       "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
       "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:41:32Z",
+      "indexed_at": "2027-01-02T12:06:18Z",
       "pure": true
     },
     {
@@ -2028,12 +2028,12 @@
     },
     {
       "name": "lin-community/ssh",
-      "vers": "0.3.1",
+      "vers": "0.3.2",
       "git": "https://github.com/lin-community/ssh",
       "description": "Pure-Lin RFC 4251-4254 SSH-2 client with RFC 10042 mlkem768x25519-sha256 hybrid PQ KEX, curve25519-sha256, AEAD transport, Fail-Closed known_hosts, multiplexed session channels, and SFTP v3",
       "description_zh": "纯 Lin RFC 4251-4254 SSH-2 客户端库，支持 RFC 10042 mlkem768x25519-sha256 混合后量子 KEX、curve25519-sha256、AEAD 加密传输、默认 Fail-Closed known_hosts、多路复用会话通道与 SFTP v3",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:40:37Z",
+      "indexed_at": "2027-01-02T12:06:27Z",
       "pure": true
     },
     {
@@ -2158,22 +2158,22 @@
     },
     {
       "name": "lin-community/tlcp",
-      "vers": "0.1.8",
+      "vers": "0.1.9",
       "git": "https://github.com/lin-community/tlcp",
       "description": "Pure-Lin GM/T 0024-2014 TLCP 1.1 dual-certificate (signing + encryption) transport layer supporting ECC_SM4_GCM_SM3 (0xE053), ECC_SM4_CBC_SM3 (0xE013), optional mTLS, and GM/T 0009 SM2Cipher DER wire interop.",
       "description_zh": "纯 Lin GM/T 0024-2014 TLCP 1.1 国密双证书（签名证+加密证）传输层协议库，支持 ECC_SM4_GCM_SM3 (0xE053)、ECC_SM4_CBC_SM3 (0xE013)、可选双向 mTLS 与 GM/T 0009 SM2Cipher ASN.1 DER 线格式互通。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:10:58Z",
+      "indexed_at": "2027-01-02T12:06:42Z",
       "pure": true
     },
     {
       "name": "lin-community/tls",
-      "vers": "0.5.4",
+      "vers": "0.5.5",
       "git": "https://github.com/lin-community/tls",
       "description": "Pure-Lin RFC 8446 TLS 1.3 client, server, X.509 v3 certificate verifier, X25519MLKEM768 post-quantum hybrid key exchange, and HTTPS/1.1 client.",
       "description_zh": "纯 Lin RFC 8446 TLS 1.3 客户端与服务端、X.509 v3 证书解析与校验、X25519MLKEM768 抗量子混合密钥交换及原生 HTTPS/1.1 客户端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:11:01Z",
+      "indexed_at": "2027-01-02T12:06:45Z",
       "pure": true
     },
     {
@@ -2413,12 +2413,12 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.5.6",
+      "vers": "0.5.7",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:33:57Z",
+      "indexed_at": "2027-01-02T12:07:12Z",
       "pure": true
     },
     {
@@ -2453,12 +2453,12 @@
     },
     {
       "name": "lin-community/zip",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/zip",
       "description": "Pure-Lin ZIP/ZIP64 archive reader, writer, and streaming Data Descriptor writer with Store, Deflate, Zip Slip, and zip-bomb ratio protection.",
       "description_zh": "纯 Lin 实现的 ZIP/ZIP64 归档与流式数据描述符读写库，支持 Store/Deflate、Zip Slip 与压缩炸弹比率防护。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:42:29Z",
+      "indexed_at": "2027-01-02T12:07:18Z",
       "pure": true
     },
     {
@@ -2472,12 +2472,12 @@
     },
     {
       "name": "lin-community/zstd-pure",
-      "vers": "0.2.9",
+      "vers": "0.2.10",
       "git": "https://github.com/lin-community/zstd-pure",
       "description": "Pure-Lin RFC 8878 Zstandard (zstd) compression and decompression library with XXH64 checksum support.",
       "description_zh": "纯 Lin 实现的 RFC 8878 Zstandard (zstd) 压缩与解压缩库，支持 XXH64 校验和。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T07:34:04Z",
+      "indexed_at": "2027-01-02T12:07:22Z",
       "pure": true
     }
   ]
