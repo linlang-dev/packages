@@ -213,12 +213,12 @@
     },
     {
       "name": "lin-community/blake3",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/blake3",
       "description": "Pure-Lin BLAKE3 cryptographic hash, keyed hash, XOF, and key derivation library with @NoGC compression.",
       "description_zh": "纯 Lin 实现的 BLAKE3 密码学哈希、带密钥哈希、XOF 与密钥派生库，热路径 @NoGC 零堆分配。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:20Z",
+      "indexed_at": "2027-01-02T07:30:45Z",
       "pure": true
     },
     {
@@ -242,32 +242,32 @@
     },
     {
       "name": "lin-community/brotli",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/brotli",
       "description": "Pure-Lin zero-dependency RFC 7932 Brotli decompressor and LZ77/Huffman compressor.",
       "description_zh": "纯 Lin 零依赖 RFC 7932 Brotli 解压器与 LZ77/Huffman 压缩器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:26Z",
+      "indexed_at": "2027-01-02T07:30:49Z",
       "pure": true
     },
     {
       "name": "lin-community/bytes",
-      "vers": "0.3.9",
+      "vers": "0.3.10",
       "git": "https://github.com/lin-community/bytes",
       "description": "Pure-Lin binary encoding, hex, byte-slice, ASCII, UTF-8, and ZigZag utilities (big/little-endian integers, hex encode/decode/nibble, slice append/copy/clone/range, strict RFC 3629 UTF-8 validation, UTF-8 BOM, ASCII case folding, byte search, ZigZag 32/64, LEB128/ZigZag varint and SLEB128).",
       "description_zh": "纯 Lin 二进制编解码、十六进制、字节切片、ASCII、UTF-8 与 ZigZag 工具库（大小端整数读写、Hex 编解码/半字节、切片追加/拷贝/克隆/范围、严格 RFC 3629 UTF-8 校验、UTF-8 BOM、ASCII 大小写折叠、字节子串查找、ZigZag 32/64、LEB128/ZigZag varint 与 SLEB128）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:29Z",
+      "indexed_at": "2027-01-02T07:30:52Z",
       "pure": true
     },
     {
       "name": "lin-community/cache",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/cache",
       "description": "Pure-Lin, zero-dependency concurrent cache with LRU and W-TinyLFU admission, deterministic TTL, hard capacity limits, and Singleflight request coalescing.",
       "description_zh": "纯 Lin 零依赖并发缓存：支持 LRU 与 W-TinyLFU 准入、确定性 TTL、容量硬上限与 Singleflight 请求合并。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:32Z",
+      "indexed_at": "2027-01-02T07:30:54Z",
       "pure": true
     },
     {
@@ -405,12 +405,12 @@
     },
     {
       "name": "lin-community/cron",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/cron",
       "description": "Pure-Lin, zero-dependency Sans-IO cron expression parser, deterministic next-run calculator, and lightweight coroutine scheduler with an explicit handler whitelist.",
       "description_zh": "纯 Lin 零依赖 Sans-IO Cron 表达式解析器、确定性下一次触发计算与带显式处理器白名单的轻量协程调度器。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:50Z",
+      "indexed_at": "2027-01-02T07:31:06Z",
       "pure": true
     },
     {
@@ -445,12 +445,12 @@
     },
     {
       "name": "lin-community/decimal",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/decimal",
       "description": "Pure-Lin, zero-dependency arbitrary-precision BigInt and financial Decimal arithmetic library.",
       "description_zh": "纯 Lin 零依赖任意精度 BigInt 与金融级 Decimal 算术库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:22:56Z",
+      "indexed_at": "2027-01-02T07:31:11Z",
       "pure": true
     },
     {
@@ -615,12 +615,12 @@
     },
     {
       "name": "lin-community/erasure",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/erasure",
       "description": "Pure-Lin zero-GC SIMD GF(2^8) Reed-Solomon erasure coding and packet-level FEC library.",
       "description_zh": "纯 Lin 零 GC SIMD GF(2^8) Reed-Solomon 纠删码与低延迟包级前向纠错（FEC）单库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:23:19Z",
+      "indexed_at": "2027-01-02T07:31:25Z",
       "pure": true
     },
     {
@@ -782,12 +782,12 @@
     },
     {
       "name": "lin-community/gm",
-      "vers": "0.3.5",
+      "vers": "0.3.6",
       "git": "https://github.com/lin-community/gm",
       "description": "Pure-Lin Chinese national cryptography (SM2, SM3, SM4) suite with HMAC/PBKDF2/HKDF-SM3, SM4 ECB/CBC/CTR/GCM, and SM2 signing and encryption.",
       "description_zh": "纯 Lin 实现的国密算法库（SM2、SM3、SM4），涵盖 HMAC/PBKDF2/HKDF-SM3、SM4 ECB/CBC/CTR/GCM 及 SM2 签名与加解密。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:23:46Z",
+      "indexed_at": "2027-01-02T07:31:40Z",
       "pure": true
     },
     {
@@ -870,12 +870,12 @@
     },
     {
       "name": "lin-community/highlight",
-      "vers": "0.2.3",
+      "vers": "0.2.4",
       "git": "https://github.com/lin-community/highlight",
       "description": "Zero-dependency pure-Lin single-pass lexical syntax highlighter for 10 languages with XSS-safe HTML (light/dark CSS themes) and 24-bit ANSI output.",
       "description_zh": "零依赖纯 Lin 单遍词法语法高亮库，支持 10 种语言、XSS 安全 HTML（亮/暗双主题 CSS）与 24-bit ANSI 终端输出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:23:56Z",
+      "indexed_at": "2027-01-02T07:31:48Z",
       "pure": true
     },
     {
@@ -1187,22 +1187,22 @@
     },
     {
       "name": "lin-community/loom-ui",
-      "vers": "0.1.3",
+      "vers": "0.1.4",
       "git": "https://github.com/lin-community/loom-ui",
       "description": "Pure-Lin zero-dependency responsive Web UI component library with Lin Cyan dual themes, zero-trust SSR escaping, and ops widgets.",
       "description_zh": "纯 Lin 零依赖响应式 Web UI 组件库，内置 Lin Cyan 亮/暗双主题 Token、零信任 SSR 转义与运维大盘组件。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:24:29Z",
+      "indexed_at": "2027-01-02T07:32:14Z",
       "pure": true
     },
     {
       "name": "lin-community/lz4",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/lz4",
       "description": "Pure-Lin, zero-dependency LZ4 block and frame compression library with xxHash32.",
       "description_zh": "纯 Lin 零依赖 LZ4 块与帧压缩解压库（内置 xxHash32 校验）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:24:31Z",
+      "indexed_at": "2027-01-02T07:32:16Z",
       "pure": true
     },
     {
@@ -1217,12 +1217,12 @@
     },
     {
       "name": "lin-community/markdown",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/markdown",
       "description": "Pure-Lin CommonMark and GFM Markdown AST parser, safe HTML renderer, and heading/TOC extractor.",
       "description_zh": "纯 Lin 实现的 CommonMark 与 GFM Markdown AST 解析器、防 XSS HTML 渲染器与目录提取库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:24:37Z",
+      "indexed_at": "2027-01-02T07:32:19Z",
       "pure": true
     },
     {
@@ -1649,32 +1649,32 @@
     },
     {
       "name": "lin-community/pqc",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/pqc",
       "description": "Pure-Lin Post-Quantum Cryptography: FIPS 202 (SHA-3, SHAKE), FIPS 203 (ML-KEM-512/768/1024), and FIPS 204 (ML-DSA-44/65/87).",
       "description_zh": "纯 Lin 实现的后量子密码库：FIPS 202（SHA-3、SHAKE）、FIPS 203（ML-KEM-512/768/1024）与 FIPS 204（ML-DSA-44/65/87）。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:22Z",
+      "indexed_at": "2027-01-02T07:32:53Z",
       "pure": true
     },
     {
       "name": "lin-community/progress",
-      "vers": "0.1.11",
+      "vers": "0.1.12",
       "git": "https://github.com/lin-community/progress",
       "description": "Zero-dependency terminal progress bars, smooth Unicode bars, throughput/ETA estimators, and CLI spinners for Lin.",
       "description_zh": "零依赖终端进度条、高精度平滑进度渲染、吞吐率/剩余时间估算与加载动画（Spinner）库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:24Z",
+      "indexed_at": "2027-01-02T07:32:55Z",
       "pure": true
     },
     {
       "name": "lin-community/prometheus",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/prometheus",
       "description": "Zero-dependency Prometheus text exposition format metrics (Counter, Gauge, Histogram, Summary) and std.http exporter for Lin.",
       "description_zh": "零依赖 Prometheus 指标收集与文本导出库，支持 Counter、Gauge、Histogram、Summary、多维标签与 std.http 端点导出。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:26Z",
+      "indexed_at": "2027-01-02T07:32:58Z",
       "pure": true
     },
     {
@@ -1748,12 +1748,12 @@
     },
     {
       "name": "lin-community/regex",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/regex",
       "description": "Pure-Lin, zero-dependency, linear-time regular expression engine using Thompson NFA and PikeVM.",
       "description_zh": "基于 Thompson NFA 与 PikeVM 的纯 Lin 零依赖线性时间正则表达式引擎。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:34Z",
+      "indexed_at": "2027-01-02T07:33:05Z",
       "pure": true
     },
     {
@@ -1798,12 +1798,12 @@
     },
     {
       "name": "lin-community/resilience",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/resilience",
       "description": "Pure-Lin, zero-dependency resilience primitives: deterministic retry backoff with FullJitter, three-state circuit breaker, token-bucket and sliding-window rate limiters with bounded keyed limiter, and channel-based bulkhead.",
       "description_zh": "纯 Lin 零依赖弹性容错原语：确定性重试退避与 FullJitter、三态熔断器、令牌桶与滑动窗口限流器（含防 OOM 的 maxKeys 有界多键限流）、以及基于 Channel 的并发舱壁。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:39Z",
+      "indexed_at": "2027-01-02T07:33:11Z",
       "pure": true
     },
     {
@@ -1959,12 +1959,12 @@
     },
     {
       "name": "lin-community/smart-socket",
-      "vers": "0.2.8",
+      "vers": "0.2.9",
       "git": "https://github.com/lin-community/smart-socket",
       "description": "Pure-Lin minimalist high-performance TCP/TLS/UDP long-connection engine: immutable SharedBytes zero-copy broadcasting, SIMD ReadBuffer scanning, zero-alloc PeekLengthField decoding, sharded ordered UDP virtual sessions, type-safe SwitchableProtocol hot upgrades, and pluggable CustomTransport.",
       "description_zh": "纯 Lin 极简高性能 TCP/TLS/UDP 长连接引擎：不可变 SharedBytes 零拷贝广播、SIMD ReadBuffer 扫描、零分配 PeekLengthField 解码、分片有序 UDP 虚拟会话、类型安全 SwitchableProtocol 动态协议升级与可插拔 CustomTransport。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:25:57Z",
+      "indexed_at": "2027-01-02T07:33:24Z",
       "pure": true
     },
     {
@@ -2178,12 +2178,12 @@
     },
     {
       "name": "lin-community/toml",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/toml",
       "description": "Pure-Lin TOML v1.0 parser, document AST, path query helpers, and deterministic serializer.",
       "description_zh": "纯 Lin 实现的 TOML v1.0 解析器、文档树查询与确定性序列化库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:26:31Z",
+      "indexed_at": "2027-01-02T07:33:40Z",
       "pure": true
     },
     {
@@ -2208,12 +2208,12 @@
     },
     {
       "name": "lin-community/tzdb",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/tzdb",
       "description": "Pure-Lin, zero-dependency IANA timezone database with embedded 100+ zones, RFC 8536 TZif v2/v3 parser, POSIX TZ rules, DST resolution, and human duration formatting.",
       "description_zh": "纯 Lin 零依赖 IANA 时区库，内置 100+ 常用时区、RFC 8536 TZif v2/v3 解析、POSIX TZ 规则、夏令时消歧与人类可读时长格式化。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:26:38Z",
+      "indexed_at": "2027-01-02T07:33:43Z",
       "pure": true
     },
     {
@@ -2248,12 +2248,12 @@
     },
     {
       "name": "lin-community/url",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/url",
       "description": "Pure-Lin RFC 3986 URL, query string, percent-encoding, and form-urlencoded parser and builder.",
       "description_zh": "纯 Lin 实现的 RFC 3986 URL、Query 参数、百分号编解码与表单解析库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:26:43Z",
+      "indexed_at": "2027-01-02T07:33:46Z",
       "pure": true
     },
     {
@@ -2413,12 +2413,12 @@
     },
     {
       "name": "lin-community/ws",
-      "vers": "0.5.5",
+      "vers": "0.5.6",
       "git": "https://github.com/lin-community/ws",
       "description": "Pure-Lin RFC 6455 WebSocket frame codec, handshake verifier, fragmentation assembler, and std.net client/server.",
       "description_zh": "纯 Lin 实现的 RFC 6455 WebSocket 帧编解码、握手校验、分片重组与客户端/服务端库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:27:11Z",
+      "indexed_at": "2027-01-02T07:33:57Z",
       "pure": true
     },
     {
@@ -2443,12 +2443,12 @@
     },
     {
       "name": "lin-community/yaml",
-      "vers": "0.2.4",
+      "vers": "0.2.5",
       "git": "https://github.com/lin-community/yaml",
       "description": "Pure-Lin YAML 1.2 Core Schema parser, multi-document loader, serializer, and std.json bridge.",
       "description_zh": "纯 Lin 实现的 YAML 1.2 解析器、多文档加载器、序列化器与 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:27:16Z",
+      "indexed_at": "2027-01-02T07:34:00Z",
       "pure": true
     },
     {
@@ -2472,12 +2472,12 @@
     },
     {
       "name": "lin-community/zstd-pure",
-      "vers": "0.2.8",
+      "vers": "0.2.9",
       "git": "https://github.com/lin-community/zstd-pure",
       "description": "Pure-Lin RFC 8878 Zstandard (zstd) compression and decompression library with XXH64 checksum support.",
       "description_zh": "纯 Lin 实现的 RFC 8878 Zstandard (zstd) 压缩与解压缩库，支持 XXH64 校验和。",
       "license": "Apache-2.0",
-      "indexed_at": "2026-12-31T19:27:20Z",
+      "indexed_at": "2027-01-02T07:34:04Z",
       "pure": true
     }
   ]
