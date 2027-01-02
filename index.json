@@ -1362,6 +1362,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/meet-room",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/meet-room",
+      "description": "Pure-Lin WebRTC meeting room control plane, CRDT collaborative whiteboard, and RFC 9605 SFrame E2EE with HPKE/GM epoch key rotation.",
+      "description_zh": "纯 Lin 实时会议室控制面、CRDT 协同白板与 RFC 9605 SFrame 端到端加密（HPKE/国密 SM2·SM4 密钥轮换）库。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T14:57:43Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/memcached",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/memcached",
