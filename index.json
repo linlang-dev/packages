@@ -1438,6 +1438,15 @@
       "pure": true
     },
     {
+      "name": "lin-community/netlink-linux",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/netlink-linux",
+      "description": "Pure-Lin cross-platform Linux RTNETLINK binary codec with an isolated Linux-only AF_NETLINK socket FFI driver for VIP and dummy NIC lifecycle management.",
+      "description_zh": "纯 Lin 跨平台 Linux RTNETLINK 二进制编解码库与隔离式 Linux 专用 AF_NETLINK 套接字 FFI 驱动，用于 VIP 与 dummy 网卡生命周期管理。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T13:28:42Z"
+    },
+    {
       "name": "lin-community/nmea",
       "vers": "0.1.3",
       "git": "https://github.com/lin-community/nmea",
