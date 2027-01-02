@@ -1955,6 +1955,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/shell-core",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/shell-core",
+      "description": "Pure-Lin L2 structured shell engine core with zero external dependencies: lexer/AST parser, typed ValueStream pipelines, fail-closed CapabilityPolicy, ShellHost DIP trait + MemoryHost, structured builtins (ls/where/select/sort/grep/etc.), and PosixSubset mode.",
+      "description_zh": "零外部依赖纯 Lin L2 结构化 Shell 引擎核心：包含词法/AST 解析器、类型化 ValueStream 管道、默认拒绝 CapabilityPolicy、ShellHost 依赖倒置 Trait 与 MemoryHost、结构化内建命令（ls/where/select/sort/grep 等）与 PosixSubset 兼容模式。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T13:27:44Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/smart-http",
       "vers": "0.2.5",
       "git": "https://github.com/lin-community/smart-http",
