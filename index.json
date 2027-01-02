@@ -129,6 +129,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/asset-pipe",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/asset-pipe",
+      "description": "Pure-Lin asynchronous AssetServer and importer pipeline with virtual asset URIs, mountable memory/FS/acorn PAK sources, generational handles, cycle-checked dependency graphs, atomic hot-reload rollback, and ASP1 scene manifest codec.",
+      "description_zh": "纯 Lin 异步 AssetServer 与资源导入管线，支持虚拟资源 URI、可挂载内存/文件系统/acorn PAK 资源源、代数句柄、环路检测依赖图、热重载原子回滚及 ASP1 场景清单编解码。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:51:51Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/audio",
       "vers": "0.2.0",
       "git": "https://github.com/lin-community/audio",
