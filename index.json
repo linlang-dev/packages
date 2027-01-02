@@ -15,12 +15,12 @@
     },
     {
       "name": "lin-community/a11y-bridge",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/a11y-bridge",
       "description": "AccessKit-style cross-OS screen-reader and accessibility tree bridge: typed ARIA/UI roles, incremental TreeUpdate diff validation, action routing, A11Y JSON/binary export, offline mock backend, and isolated native FFI surface.",
       "description_zh": "类 AccessKit 跨平台屏幕阅读器与无障碍树桥接库：强类型无障碍角色、增量 TreeUpdate 差异校验、动作路由、A11Y JSON/二进制导出、纯 Lin 离线模拟后端与隔离原生 FFI 边界。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T16:05:58Z"
+      "indexed_at": "2027-01-02T17:12:37Z"
     },
     {
       "name": "lin-community/acme",
@@ -77,12 +77,12 @@
     },
     {
       "name": "lin-community/anim",
-      "vers": "0.1.7",
+      "vers": "0.1.8",
       "git": "https://github.com/lin-community/anim",
       "description": "Zero-dependency, pure-Lin, deterministic @NoGC Robert Penner easing functions, tweens, keyframe tracks, and event timelines.",
       "description_zh": "零依赖、纯 Lin、确定性的 @NoGC Robert Penner 缓动函数、补间动画、关键帧轨道与事件时间线库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:37:27Z",
+      "indexed_at": "2027-01-02T17:12:45Z",
       "pure": true
     },
     {
@@ -331,12 +331,12 @@
     },
     {
       "name": "lin-community/cbor",
-      "vers": "0.1.5",
+      "vers": "0.1.6",
       "git": "https://github.com/lin-community/cbor",
       "description": "Pure-Lin zero-dependency RFC 8949 CBOR codec with deterministic encoding, strict UTF-8 validation, and anti-bomb bounds.",
       "description_zh": "纯 Lin 零外部依赖 RFC 8949 CBOR 编解码库，支持确定性规范编码、严格 UTF-8 校验与防炸弹硬边界。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:01:29Z",
+      "indexed_at": "2027-01-02T17:13:12Z",
       "pure": true
     },
     {
@@ -514,12 +514,12 @@
     },
     {
       "name": "lin-community/dag-flow",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/dag-flow",
       "description": "Pure-Lin stateful DAG workflow and reliable scheduler engine with cycle validation, checkpoint/resume codecs, idempotent deduplication, retries/DLQ, cron matching, and HA fencing-lease hooks.",
       "description_zh": "纯 Lin 有状态 DAG 工作流与可靠调度引擎，支持环路检测、检查点/断点续跑编解码、幂等去重、重试与死信队列、Cron 调度匹配及 HA 租约围栏钩子。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T13:38:13Z",
+      "indexed_at": "2027-01-02T17:13:31Z",
       "pure": true
     },
     {
@@ -534,12 +534,12 @@
     },
     {
       "name": "lin-community/db",
-      "vers": "0.2.5",
+      "vers": "0.2.6",
       "git": "https://github.com/lin-community/db",
       "description": "Pure-Lin unified database abstraction layer (database/sql / JDBC-lite) with DbConn, DbValue, Row, Tx, Savepoint, WithTx, MockDriver, and sql-builder integration.",
       "description_zh": "纯 Lin 统一数据库抽象层（对标 database/sql 与 JDBC-lite），提供 DbConn、DbValue、Row、Tx、Savepoint、WithTx、MockDriver 与 sql-builder 集成。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T12:02:54Z",
+      "indexed_at": "2027-01-02T17:13:35Z",
       "pure": true
     },
     {
@@ -603,12 +603,12 @@
     },
     {
       "name": "lin-community/diff",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/diff",
       "description": "Pure-Lin Myers O(ND) linear-space diff with unified patch parse/apply and line/word/char comparison.",
       "description_zh": "纯 Lin 线性空间 Myers O(ND) 差异库，支持 Unified Diff 解析与应用、路径安全校验及行/词/字符级对比。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:17:03Z",
+      "indexed_at": "2027-01-02T17:13:44Z",
       "pure": true
     },
     {
@@ -653,12 +653,12 @@
     },
     {
       "name": "lin-community/draw2d",
-      "vers": "0.3.2",
+      "vers": "0.4.0",
       "git": "https://github.com/lin-community/draw2d",
       "description": "Zero-dependency 2D software framebuffer, @NoGC raster primitives (RGB565/RGBA8888/Mono1), clipping, and built-in bitmap font renderer.",
       "description_zh": "零依赖极简 2D 帧缓冲与 @NoGC 绘图辅助库，支持 RGB565/RGBA8888/单色位图、裁剪、几何光栅化与内置点阵字体。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:38:07Z",
+      "indexed_at": "2027-01-02T17:13:51Z",
       "pure": true
     },
     {
@@ -886,12 +886,12 @@
     },
     {
       "name": "lin-community/font",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/font",
       "description": "Pure-Lin TrueType (glyf/loca) font parser, glyph outline extractor, anti-aliased software rasterizer, 3-channel MSDF generator, and deterministic system/CJK fallback chain.",
       "description_zh": "纯 Lin 实现的 TrueType (glyf/loca) 字体解析、字形轮廓提取、抗锯齿软件光栅化、3 通道 MSDF 距离场生成与确定性系统/CJK 回退链库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T13:40:18Z",
+      "indexed_at": "2027-01-02T17:14:16Z",
       "pure": true
     },
     {
@@ -1201,12 +1201,12 @@
     },
     {
       "name": "lin-community/image",
-      "vers": "0.2.8",
+      "vers": "0.2.9",
       "git": "https://github.com/lin-community/image",
       "description": "Pure-Lin PNG, JPEG (ITU-T T.81 / JFIF), and WebP Lossless (VP8L / RFC 9649) image codec and RGBA8 pixel buffer manipulation library.",
       "description_zh": "纯 Lin 实现的 PNG、JPEG (ITU-T T.81 / JFIF) 与无损 WebP (VP8L / RFC 9649) 图像编解码与 RGBA8 像素缓冲处理库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:40:41Z",
+      "indexed_at": "2027-01-02T17:14:49Z",
       "pure": true
     },
     {
@@ -1310,12 +1310,12 @@
     },
     {
       "name": "lin-community/json-tape",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/json-tape",
       "description": "Zero-GC (@NoGC) zero-DOM SIMD tape JSON parser, NDJSON streaming scanner, RFC 6901 JSON Pointer evaluator, and RFC 6902 JSON Patch engine for Lin.",
       "description_zh": "零 GC（@NoGC）无 DOM SIMD 磁带式 JSON 解析器、NDJSON 流式扫描器、RFC 6901 JSON Pointer 求值器与 RFC 6902 JSON Patch 引擎。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T13:13:19Z",
+      "indexed_at": "2027-01-02T17:15:02Z",
       "pure": true
     },
     {
@@ -1720,12 +1720,12 @@
     },
     {
       "name": "lin-community/msgpack",
-      "vers": "0.2.6",
+      "vers": "0.2.7",
       "git": "https://github.com/lin-community/msgpack",
       "description": "Pure-Lin MessagePack and RFC 8949 CBOR binary serialization codecs with std.json interoperability.",
       "description_zh": "纯 Lin 实现的 MessagePack 与 RFC 8949 CBOR 二进制序列化编解码及 JSON 互转库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:09:21Z",
+      "indexed_at": "2027-01-02T17:15:43Z",
       "pure": true
     },
     {
@@ -1939,12 +1939,12 @@
     },
     {
       "name": "lin-community/orm",
-      "vers": "0.1.9",
+      "vers": "0.1.10",
       "git": "https://github.com/lin-community/orm",
       "description": "Pure-Lin L2 compile-time ORM with db.ConnectionPool sessions, N+1-free HasMany/BelongsTo preloading, L2 schema migrator, QueryWrapper, sqlc templates, soft-delete, and optimistic locking.",
       "description_zh": "纯 Lin L2 编译期 ORM，支持 db.ConnectionPool 会话与事务、无 N+1 HasMany/BelongsTo 批量预加载、L2 Schema 迁移器、QueryWrapper、sqlc 模板、软删除与乐观锁。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T12:05:10Z",
+      "indexed_at": "2027-01-02T17:16:07Z",
       "pure": true
     },
     {
@@ -2138,12 +2138,12 @@
     },
     {
       "name": "lin-community/protobuf",
-      "vers": "0.1.14",
+      "vers": "0.1.15",
       "git": "https://github.com/lin-community/protobuf",
       "description": "Pure-Lin Protocol Buffers (proto2/proto3) binary wire codec, .proto schema parser, and std.gen source code generator.",
       "description_zh": "纯 Lin 实现的 Protocol Buffers（proto2/proto3）二进制线协议编解码器、.proto 模式解析器与 std.gen 代码生成器。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T08:09:59Z",
+      "indexed_at": "2027-01-02T17:16:28Z",
       "pure": true
     },
     {
@@ -2327,12 +2327,12 @@
     },
     {
       "name": "lin-community/rule-stream",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/rule-stream",
       "description": "Pure-Lin edge CEP streaming rule engine: typed TelemetryEvent wire codec, tumbling/sliding/session watermark windows, deadband filter, 4-state hysteresis and debounce alarm FSM, and Mutex-safe composable RulePipeline.",
       "description_zh": "纯 Lin 边缘 CEP 流式规则引擎：类型化 TelemetryEvent 编解码、滚动/滑动/会话水位窗口聚合、死区过滤、四态迟滞防抖告警状态机及基于 Mutex 的可组合 RulePipeline。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T15:29:24Z",
+      "indexed_at": "2027-01-02T17:16:48Z",
       "pure": true
     },
     {
@@ -2508,12 +2508,12 @@
     },
     {
       "name": "lin-community/sql-builder",
-      "vers": "0.1.6",
+      "vers": "0.1.7",
       "git": "https://github.com/lin-community/sql-builder",
       "description": "Pure-Lin zero-dependency type-safe SQL query builder (SELECT/INSERT/UPDATE/DELETE/JOIN/subquery) and deterministic versioned migration planner for PostgreSQL, MySQL, and SQLite.",
       "description_zh": "纯 Lin 零依赖的类型安全 SQL 查询构建器（SELECT/INSERT/UPDATE/DELETE/JOIN/子查询）与确定性版本化迁移规划器，对齐 PostgreSQL、MySQL 与 SQLite 三种方言。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T10:57:16Z",
+      "indexed_at": "2027-01-02T17:17:08Z",
       "pure": true
     },
     {
@@ -2637,22 +2637,22 @@
     },
     {
       "name": "lin-community/text",
-      "vers": "0.2.0",
+      "vers": "0.2.1",
       "git": "https://github.com/lin-community/text",
       "description": "Pure-Lin 2D text layout, UAX #9 BiDi reorderer, grapheme/ligature shaper, and skyline glyph atlas built on the font package.",
       "description_zh": "纯 Lin 实现的 2D 文本布局、UAX #9 双向重排、字素/连字整形与 Skyline 字形图集底座，基于 font 包构建。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T13:42:07Z",
+      "indexed_at": "2027-01-02T17:17:23Z",
       "pure": true
     },
     {
       "name": "lin-community/text-rope",
-      "vers": "0.1.4",
+      "vers": "0.1.5",
       "git": "https://github.com/lin-community/text-rope",
       "description": "Pure-Lin zero-dependency balanced AVL piece-tree rope for large-document editing, UTF-8 safe boundaries, line indexing, cross-piece KMP search, and bounded undo/redo.",
       "description_zh": "纯 Lin 零依赖平衡 AVL Piece-Tree 大文本编辑核，支持 UTF-8 字符边界安全、O(log P) 行号映射、跨片段 KMP 检索与有界 Undo/Redo。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:40:45Z",
+      "indexed_at": "2027-01-02T17:17:26Z",
       "pure": true
     },
     {
@@ -2827,12 +2827,12 @@
     },
     {
       "name": "lin-community/vector-gpu",
-      "vers": "0.1.0",
+      "vers": "0.1.1",
       "git": "https://github.com/lin-community/vector-gpu",
       "description": "Pure-Lin Lyon/Vello-style 2D vector path geometry, adaptive de Casteljau flattening, stroke expansion, and NonZero/EvenOdd GPU triangle tessellation engine.",
       "description_zh": "纯 Lin 实现的 Lyon/Vello 风格二维矢量路径几何、自适应 de Casteljau 曲线扁平化、描边展开与 NonZero/EvenOdd GPU 三角剖分引擎。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T16:05:35Z",
+      "indexed_at": "2027-01-02T17:17:45Z",
       "pure": true
     },
     {
