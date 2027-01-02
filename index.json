@@ -1399,12 +1399,12 @@
     },
     {
       "name": "lin-community/net-pkt",
-      "vers": "0.1.3",
+      "vers": "0.2.0",
       "git": "https://github.com/lin-community/net-pkt",
-      "description": "Zero-GC pure-Lin L2-L4 network packet parser, builder, flow inspector, and RFC checksum kernel.",
-      "description_zh": "零 GC 纯 Lin L2-L4 网络数据包解析器、构造器、流五元组检查与 RFC 校验和核心库。",
+      "description": "Zero-GC pure-Lin L2-L4 network packet parser, builder, flow inspector, RFC checksum kernel, VRRP v3 (RFC 5798), GARP (RFC 5227), and IPv6 Unsolicited NA.",
+      "description_zh": "零 GC 纯 Lin L2-L4 网络数据包解析器、构造器、流五元组检查、RFC 校验和、VRRP v3（RFC 5798）、GARP（RFC 5227）与 IPv6 无请求邻居通告核心库。",
       "license": "Apache-2.0",
-      "indexed_at": "2027-01-02T11:11:27Z",
+      "indexed_at": "2027-01-02T12:19:22Z",
       "pure": true
     },
     {
