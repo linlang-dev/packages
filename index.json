@@ -1829,6 +1829,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/pki",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/pki",
+      "description": "Pure-Lin Internal CA and X.509 v3 PKI library with Ed25519, ECDSA P-256, and GM SM2 signing, PKCS#10 CSR validation, CRL v2, OCSP status codec, and SPIFFE X.509-SVID issuance and rotation.",
+      "description_zh": "纯 Lin 内部 CA 与 X.509 v3 PKI 库，支持 Ed25519、ECDSA P-256 与国密 SM2 签发、PKCS#10 CSR 校验、CRL v2 吊销列表、OCSP 状态编解码及 SPIFFE X.509-SVID 签发与轮换。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:26:17Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/player",
       "vers": "0.1.4",
       "git": "https://github.com/lin-community/player",
