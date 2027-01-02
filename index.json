@@ -1051,6 +1051,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/idc-upstream",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/idc-upstream",
+      "description": "Pure-Lin bidirectional IDC upstream/downstream supply and reseller protocol with HMAC-SHA256 replay-protected envelopes, exact-decimal double-entry ledger settlement, idempotent provisioning FSM, circuit-breaker retries, and signed webhook callbacks.",
+      "description_zh": "纯 Lin 双向 IDC 上下游对接与代理分销协议库：HMAC-SHA256 防重放签名信封、精确十进制复式记账预扣与冲正结算、幂等开通/续费/暂停/销毁状态机、熔断重试策略及签名异步回调验签。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:30:20Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/image",
       "vers": "0.2.8",
       "git": "https://github.com/lin-community/image",
