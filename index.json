@@ -593,6 +593,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/dsoftbus",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/dsoftbus",
+      "description": "Pure-Lin EveronOS DSoftBus distributed soft bus core: authenticated discovery beacons with replay/TTL/anti-flood caps, HiChain-style PIN+HPKE and SM2/SM3/SM4 device pairing with trust-group revocation, and multiplexed stream/message/byte sessions over smux and lin-link AEAD framing.",
+      "description_zh": "纯 Lin 实现的长青 OS（EveronOS）分布式软总线（DSoftBus）核心：防重放/TTL/抗洪泛设备发现信标、HiChain 风格 PIN+HPKE 与国密 SM2/SM3/SM4 设备配对及信任群撤销、基于 smux 与 lin-link 加密帧的多路复用流/消息/字节会话。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T15:34:27Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/dsp-ctrl",
       "vers": "0.1.0",
       "git": "https://github.com/lin-community/dsp-ctrl",
