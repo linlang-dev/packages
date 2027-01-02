@@ -817,6 +817,16 @@
       "pure": true
     },
     {
+      "name": "lin-community/everon-ve-controller",
+      "vers": "0.1.0",
+      "git": "https://github.com/lin-community/everon-ve-controller",
+      "description": "Pure-Lin Everon VE cluster control plane and HA orchestrator combining 3-node Raft + fenced VIP failover, anti-affinity VM bin-packing scheduler, dual-stack IPAM, SPIFFE X.509-SVID mTLS PKI, atomic xDS/WAF ingress publishing, and checkpointed DAG live-migration workflows.",
+      "description_zh": "纯 Lin Everon VE 集群控制面与高可用编排核心：集成三节点 Raft 与防脑裂 VIP 租约切换、反亲和虚拟机装箱调度器、双栈 IPAM、SPIFFE X.509-SVID 节点证书轮换、原子 xDS/WAF 入口快照发布及可断点回滚的 DAG 迁移工作流。",
+      "license": "Apache-2.0",
+      "indexed_at": "2027-01-02T16:05:07Z",
+      "pure": true
+    },
+    {
       "name": "lin-community/expr",
       "vers": "0.1.6",
       "git": "https://github.com/lin-community/expr",
